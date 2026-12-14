@@ -11,7 +11,8 @@
     "data": "tsx scripts/sources/ph-geography.ts && tsx scripts/sources/world.ts && tsx scripts/sources/malls.ts && tsx scripts/sources/raw-lists.ts && tsx scripts/sources/science.ts && tsx scripts/build-data.ts",
     "typecheck": "tsc --noEmit",
     "sql": "tsx scripts/bundle-sql.ts",
-    "test:integration": "vitest run tests/integration"
+    "test:integration": "vitest run tests/integration",
+    "e2e": "node tests/e2e/online.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",

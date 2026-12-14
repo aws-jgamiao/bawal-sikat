@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { Suspense, use, useEffect, useMemo, useRef, useState } from "react";
+import { browser } from "react-dom";
 import {
   AvatarPicker,
   FinalResults,
@@ -30,17 +31,19 @@ function useOfflinePack() {
   return pack;
 }
 
+function loadSaved(): G.LocalState {
+  try {
+    const raw = localStorage.getItem(G.STORAGE_KEY);
+    const parsed = raw ? (JSON.parse(raw) as G.LocalState) : null;
+    return parsed?.version === 1 ? parsed : G.newLocalState(DEFAULT_SETTINGS);
+  } catch {
+    return G.newLocalState(DEFAULT_SETTINGS);
+  }
+}
+
 function usePersistentState() {
-  const [state, setState] = useState<G.LocalState | null>(null);
-  useEffect(() => {
-    try {
-      const raw = localStorage.getItem(G.STORAGE_KEY);
-      const parsed = raw ? (JSON.parse(raw) as G.LocalState) : null;
-      setState(parsed?.version === 1 ? parsed : G.newLocalState(DEFAULT_SETTINGS));
-    } catch {
-      setState(G.newLocalState(DEFAULT_SETTINGS));
-    }
-  }, []);
+  use(browser("The local game is saved in localStorage."));
+  const [state, setState] = useState<G.LocalState | null>(loadSaved);
   useEffect(() => {
     if (state) localStorage.setItem(G.STORAGE_KEY, JSON.stringify(state));
   }, [state]);
@@ -57,7 +60,7 @@ function useNow(active: boolean) {
   return now;
 }
 
-export default function LocalGame() {
+function LocalGameInner() {
   const pack = useOfflinePack();
   const [s, setS] = usePersistentState();
   if (!s || !pack) {
@@ -69,6 +72,20 @@ export default function LocalGame() {
   }
   const update = (f: (x: G.LocalState) => G.LocalState) => setS((prev) => (prev ? f(prev) : prev));
   return <LocalScreens s={s} pack={pack} update={update} />;
+}
+
+const Loading = () => (
+  <Screen>
+    <p className="mt-20 text-center font-display text-2xl font-bold text-white">Sandali lang...</p>
+  </Screen>
+);
+
+export default function LocalGame() {
+  return (
+    <Suspense fallback={<Loading />}>
+      <LocalGameInner />
+    </Suspense>
+  );
 }
 
 function LocalScreens({
@@ -302,7 +319,7 @@ function RevealReview({ s, pack, update }: { s: G.LocalState; pack: OfflinePack;
     return true;
   });
   const others = q.answerIds.filter((id) => !rows.some((r) => r.answerId === id));
-  const sample = useMemo(() => others.sort(() => Math.random() - 0.5).slice(0, 6).map((id) => pack.answers[id]?.name), [q.id]); // eslint-disable-line react-hooks/exhaustive-deps
+  const sample = [...others].sort((a, b) => hash(a + s.round) - hash(b + s.round)).slice(0, 6).map((id) => pack.answers[id]?.name);
   return (
     <Screen>
       <TopBar s={s} />
@@ -373,4 +390,11 @@ function RevealReview({ s, pack, update }: { s: G.LocalState; pack: OfflinePack;
       )}
     </Screen>
   );
+}
+
+/** Stable pseudo-random order so the "other answers" list doesn't reshuffle on re-render. */
+function hash(x: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < x.length; i++) h = Math.imul(h ^ x.charCodeAt(i), 16777619);
+  return h >>> 0;
 }

@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Bawal Sikat!
 
-## Getting Started
+A Filipino party trivia game where only **unique** answers score. Everyone gets the same question
+("Name a supermarket in the Philippines"), types an answer in secret, and only answers nobody else
+gave are worth 100 points. Bawal sikat!
 
-First, run the development server:
+- **Online rooms** (2 to 20 players, private 6-digit code or invite link, no sign-up)
+- **Play Local** pass-and-play on one phone, works offline
+- 228 questions and 4,343 verified answers from cited, reusable sources (see `/about` and `data/REPORT.md`)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## How it works
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Part | What |
+| --- | --- |
+| App | Next.js 16, React 19, TypeScript, Tailwind v4 |
+| Online | Supabase anonymous sign-in, Postgres, Realtime |
+| Game rules | All in Postgres `bs_*` functions (`supabase/migrations`); players can only read their own room, and can only change anything through those functions |
+| Answers | Never sent to online players; checked on the server. Play Local loads a bundled copy built from the same source |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The browser uses only the Supabase **publishable** key. There is no service-role key anywhere.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Set up the database (once)
 
-## Learn More
+1. Supabase → SQL Editor → New query → paste `supabase/bawal-sikat-setup.sql` → Run.
+   It's safe to run again later to upgrade.
+2. Authentication → Sign In / Providers → turn on **Allow anonymous sign-ins**.
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Regenerate that file after changing the data or migrations: `npm run data && npm run sql`.
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Import the GitHub repo in Vercel (framework: Next.js, no settings needed). Optionally set
+`NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` to point at a different
+Supabase project; the defaults point at the production project.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Develop
+
+```bash
+npm install
+npm run dev            # http://localhost:3000
+npm test               # unit tests
+npm run typecheck && npm run lint && npm run build
+```
+
+### Against a local Supabase
+
+```bash
+npx supabase start     # needs Docker
+psql postgresql://postgres:postgres@127.0.0.1:54322/postgres -f supabase/bawal-sikat-setup.sql
+# .env.local
+NEXT_PUBLIC_SUPABASE_URL=http://127.0.0.1:54321
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=<publishable key printed by supabase start>
+
+# server tests with real anonymous players
+SUPABASE_TEST_URL=http://127.0.0.1:54321 SUPABASE_TEST_KEY=<key> \
+SUPABASE_TEST_DB=postgresql://postgres:postgres@127.0.0.1:54322/postgres npm run test:integration
+
+# three real browsers playing a full online game through the UI
+BASE=http://localhost:3000 DB=postgresql://postgres:postgres@127.0.0.1:54322/postgres npm run e2e
+```

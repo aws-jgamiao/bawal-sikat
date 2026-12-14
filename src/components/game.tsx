@@ -54,24 +54,8 @@ export function NicknameInput({ value, onChange, autoFocus }: { value: string; o
   );
 }
 
-export function SettingsForm({
-  value,
-  onChange,
-  showMaxPlayers,
-  disabled,
-}: {
-  value: GameSettings;
-  onChange: (s: GameSettings) => void;
-  showMaxPlayers?: boolean;
-  disabled?: boolean;
-}) {
-  const set = <K extends keyof GameSettings>(k: K, v: GameSettings[K]) => onChange({ ...value, [k]: v });
-  const toggleCat = (c: CategoryId) => {
-    const has = value.categories.includes(c);
-    const next = has ? value.categories.filter((x) => x !== c) : [...value.categories, c];
-    if (next.length) set("categories", next);
-  };
-  const Seg = <T extends string | number>({ label, options, current, on, fmt }: { label: string; options: T[]; current: T; on: (v: T) => void; fmt?: (v: T) => string }) => (
+function Seg<T extends string | number>({ label, options, current, on, fmt, disabled }: { label: string; options: T[]; current: T; on: (v: T) => void; fmt?: (v: T) => string; disabled?: boolean }) {
+  return (
     <div>
       <div className="mb-1 text-sm font-extrabold uppercase tracking-wide text-navy/60">{label}</div>
       <div className="flex flex-wrap gap-1.5">
@@ -89,11 +73,31 @@ export function SettingsForm({
       </div>
     </div>
   );
+}
+
+export function SettingsForm({
+  value,
+  onChange,
+  showMaxPlayers,
+  disabled,
+}: {
+  value: GameSettings;
+  onChange: (s: GameSettings) => void;
+  showMaxPlayers?: boolean;
+  disabled?: boolean;
+}) {
+  const set = <K extends keyof GameSettings>(k: K, v: GameSettings[K]) => onChange({ ...value, [k]: v });
+  const toggleCat = (c: CategoryId) => {
+    const has = value.categories.includes(c);
+    const next = has ? value.categories.filter((x) => x !== c) : [...value.categories, c];
+    if (next.length) set("categories", next);
+  };
   return (
     <div className="flex flex-col gap-3">
-      <Seg label="Rounds" options={ROUND_CHOICES} current={value.rounds} on={(v) => set("rounds", v)} />
-      <Seg label="Answer time" options={TIME_CHOICES} current={value.answerSeconds} on={(v) => set("answerSeconds", v)} fmt={(v) => `${v}s`} />
+      <Seg disabled={disabled} label="Rounds" options={ROUND_CHOICES} current={value.rounds} on={(v) => set("rounds", v)} />
+      <Seg disabled={disabled} label="Answer time" options={TIME_CHOICES} current={value.answerSeconds} on={(v) => set("answerSeconds", v)} fmt={(v) => `${v}s`} />
       <Seg
+        disabled={disabled}
         label="Difficulty"
         options={["mixed", "easy", "medium", "hard"] as GameSettings["difficulty"][]}
         current={value.difficulty}
@@ -101,7 +105,7 @@ export function SettingsForm({
         fmt={(v) => ({ mixed: "Halo-halo", easy: "Easy", medium: "Medium", hard: "Hard" })[v]}
       />
       {showMaxPlayers && (
-        <Seg label="Max players" options={[4, 6, 8, 12, 16, 20]} current={value.maxPlayers} on={(v) => set("maxPlayers", v)} />
+        <Seg disabled={disabled} label="Max players" options={[4, 6, 8, 12, 16, 20]} current={value.maxPlayers} on={(v) => set("maxPlayers", v)} />
       )}
       <div>
         <div className="mb-1 flex items-center justify-between text-sm font-extrabold uppercase tracking-wide text-navy/60">

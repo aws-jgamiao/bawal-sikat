@@ -212,6 +212,17 @@ if (process.argv[1]?.endsWith("build-data.ts")) {
   writeFileSync("src/generated/offline-pack.json", JSON.stringify(pack));
   writeFileSync("supabase/generated/seed-data.sql", toSeedSql(pack));
   writeFileSync("data/REPORT.md", report(pack, warnings, questionSources));
+  const srcs = new Map<string, { title: string; url: string; license: string }>();
+  for (const list of questionSources.values()) for (const s of list) srcs.set(s.url, s);
+  writeFileSync(
+    "src/generated/dataset-sources.json",
+    JSON.stringify({
+      version: pack.version,
+      questions: pack.questions.length,
+      answers: Object.keys(pack.answers).length,
+      sources: [...srcs.values()].sort((a, b) => a.title.localeCompare(b.title)),
+    }, null, 1),
+  );
   console.log(
     `dataset ${pack.version}: ${pack.questions.length} questions, ${Object.keys(pack.answers).length} answers, ${warnings.length} warnings`,
   );

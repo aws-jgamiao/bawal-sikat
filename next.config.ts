@@ -1,9 +1,11 @@
 import type { NextConfig } from "next";
 
+// Static export keeps the app deployable to Vercel or any static host:
+// there is no server code, every game rule runs inside Supabase.
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  output: process.env.STATIC_EXPORT === "1" ? "export" : undefined,
+  basePath: process.env.NEXT_PUBLIC_BASE_PATH || undefined,
+  images: { unoptimized: true },
   turbopack: {
     rules: {
       "*.css": {

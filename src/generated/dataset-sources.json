@@ -1,0 +1,327 @@
+{
+ "version": "eebe14a0e095",
+ "questions": 228,
+ "answers": 4343,
+ "sources": [
+  {
+   "title": "2025–26 PBA season (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_PBA_season",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Binturong (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Binturong",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Bushy-tailed cloud rat (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bushy-tailed_cloud_rat",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Calamian deer (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Calamian_deer",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Calayan rail (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Calayan_rail",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Calendar months, Western zodiac, continents, rainbow colors (common knowledge)",
+   "url": "https://en.wikipedia.org/wiki/Zodiac",
+   "license": "Facts (public domain)"
+  },
+  {
+   "title": "Carabao (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Carabao",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Chinese zodiac (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chinese_zodiac",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Disney Princess official lineup (disney.com)",
+   "url": "https://princess.disney.com/",
+   "license": "Facts (public domain)"
+  },
+  {
+   "title": "Dugong (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dugong",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Eurasian tree sparrow (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Eurasian_tree_sparrow",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Gray's monitor (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gray%27s_monitor",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "IAU: The Constellations",
+   "url": "https://www.iau.org/public/themes/constellations/",
+   "license": "Facts (public domain)"
+  },
+  {
+   "title": "IAU: The eight planets and the five recognised dwarf planets",
+   "url": "https://www.iau.org/public/themes/pluto/",
+   "license": "Facts (public domain)"
+  },
+  {
+   "title": "IUPAC Periodic Table of the Elements",
+   "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts (public domain)"
+  },
+  {
+   "title": "List of airlines of the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/List_of_airlines_of_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "List of banks in the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/List_of_banks_in_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "List of best-selling game consoles (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "List of dog breeds (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/List_of_dog_breeds",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "List of former Philippine Basketball Association teams (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/List_of_former_Philippine_Basketball_Association_teams",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "List of Olympic medalists for the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/List_of_Olympic_medalists_for_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "List of Philippine desserts (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/List_of_Philippine_desserts",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "List of Philippine dishes (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/List_of_Philippine_dishes",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "List of Philippine-based music groups (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/List_of_Pinoy_rock_groups",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "List of restaurant chains in the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/List_of_restaurant_chains_in_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "List of shopping malls in Metro Manila (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/List_of_shopping_malls_in_Metro_Manila",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "List of supermarket chains in the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/List_of_supermarket_chains_in_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Luzon bleeding-heart (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Luzon_bleeding-heart",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Milkfish (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Milkfish",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "National Artist of the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/National_Artist_of_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "National Basketball Association teams (NBA.com)",
+   "url": "https://www.nba.com/teams",
+   "license": "Facts (public domain)"
+  },
+  {
+   "title": "Pandaka pygmaea (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pandaka_pygmaea",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Paris 2024 Olympic sports (olympics.com)",
+   "url": "https://olympics.com/en/paris-2024/sports",
+   "license": "Facts (public domain)"
+  },
+  {
+   "title": "Philippine crocodile (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Philippine_crocodile",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Philippine deer (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Philippine_deer",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Philippine duck (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Philippine_duck",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Philippine eagle (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Philippine_eagle",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Philippine flying lemur (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Philippine_flying_lemur",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Philippine forest turtle (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Philippine_forest_turtle",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Philippine mouse-deer (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Philippine_mouse-deer",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Philippine pangolin (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Philippine_pangolin",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Philippine Standard Geographic Code (PSGC), Philippine Statistics Authority",
+   "url": "https://psa.gov.ph/classification/psgc",
+   "license": "Philippine government open data"
+  },
+  {
+   "title": "Philippine tarsier (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Philippine_tarsier",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Philippines at the Big Four international beauty pageants (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Philippines_at_the_Big_Four_international_beauty_pageants",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Pinoy pop (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pinoy_pop",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Pokédex, Kanto region #001–#151 (pokemon.com)",
+   "url": "https://www.pokemon.com/us/pokedex",
+   "license": "Facts (names are trademarks of Nintendo/Game Freak, used descriptively)"
+  },
+  {
+   "title": "President of the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/President_of_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "psgc-areas npm package",
+   "url": "https://www.npmjs.com/package/psgc-areas",
+   "license": "MIT"
+  },
+  {
+   "title": "Public holidays in the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Public_holidays_in_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Red-vented cockatoo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Red-vented_cockatoo",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Rufous hornbill (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rufous_hornbill",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Sardinella tawilis (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sardinella_tawilis",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "SM Supermalls (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/SM_Supermalls",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Tamaraw (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tamaraw",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Telecommunications in the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Telecommunications_in_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Television in the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Television_in_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Traditional games in the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Traditional_games_in_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "University Athletic Association of the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/University_Athletic_Association_of_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "USA.gov: States",
+   "url": "https://www.usa.gov/states-and-territories",
+   "license": "Facts (public domain)"
+  },
+  {
+   "title": "Visayan spotted deer (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Visayan_spotted_deer",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Visayan warty pig (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Visayan_warty_pig",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Whale shark (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Whale_shark",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Wildlife of the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fauna_of_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "world-countries (mledoze/countries)",
+   "url": "https://github.com/mledoze/countries",
+   "license": "ODbL 1.0"
+  }
+ ]
+}

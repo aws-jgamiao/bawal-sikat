@@ -9,7 +9,9 @@
     "lint": "eslint",
     "test": "vitest run",
     "data": "tsx scripts/sources/ph-geography.ts && tsx scripts/sources/world.ts && tsx scripts/sources/malls.ts && tsx scripts/sources/raw-lists.ts && tsx scripts/sources/science.ts && tsx scripts/build-data.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "sql": "tsx scripts/bundle-sql.ts",
+    "test:integration": "vitest run tests/integration"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",
@@ -27,6 +29,7 @@
     "eslint": "^10",
     "eslint-config-next": "16.5.1",
     "psgc-areas": "^1.0.0",
+    "supabase": "^3.6.0",
     "tailwindcss": "4.3.3",
     "tsx": "^4.23.16",
     "typescript": "^5",

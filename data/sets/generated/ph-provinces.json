@@ -1,0 +1,1124 @@
+{
+ "id": "ph-province",
+ "category": "ph-geography",
+ "sources": [
+  {
+   "title": "Philippine Standard Geographic Code (PSGC), Philippine Statistics Authority",
+   "url": "https://psa.gov.ph/classification/psgc",
+   "license": "Philippine government open data"
+  },
+  {
+   "title": "psgc-areas npm package",
+   "url": "https://www.npmjs.com/package/psgc-areas",
+   "license": "MIT"
+  }
+ ],
+ "items": [
+  {
+   "name": "Abra",
+   "aliases": [
+    "Abra Province"
+   ],
+   "tags": [
+    "region:14",
+    "group:luzon",
+    "letter:A"
+   ]
+  },
+  {
+   "name": "Benguet",
+   "aliases": [
+    "Benguet Province"
+   ],
+   "tags": [
+    "region:14",
+    "group:luzon",
+    "letter:B"
+   ]
+  },
+  {
+   "name": "Ifugao",
+   "aliases": [
+    "Ifugao Province"
+   ],
+   "tags": [
+    "region:14",
+    "group:luzon",
+    "letter:I"
+   ]
+  },
+  {
+   "name": "Kalinga",
+   "aliases": [
+    "Kalinga Province"
+   ],
+   "tags": [
+    "region:14",
+    "group:luzon",
+    "letter:K"
+   ]
+  },
+  {
+   "name": "Mountain Province",
+   "aliases": [
+    "Mt. Province",
+    "Mt Province",
+    "Bontoc",
+    "Mountain Province Province"
+   ],
+   "tags": [
+    "region:14",
+    "group:luzon",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Apayao",
+   "aliases": [
+    "Apayao Province"
+   ],
+   "tags": [
+    "region:14",
+    "group:luzon",
+    "letter:A"
+   ]
+  },
+  {
+   "name": "Ilocos Norte",
+   "aliases": [
+    "Ilocos Norte Province"
+   ],
+   "tags": [
+    "region:01",
+    "group:luzon",
+    "letter:I"
+   ]
+  },
+  {
+   "name": "Ilocos Sur",
+   "aliases": [
+    "Ilocos Sur Province"
+   ],
+   "tags": [
+    "region:01",
+    "group:luzon",
+    "letter:I"
+   ]
+  },
+  {
+   "name": "La Union",
+   "aliases": [
+    "La Union Province"
+   ],
+   "tags": [
+    "region:01",
+    "group:luzon",
+    "letter:L"
+   ]
+  },
+  {
+   "name": "Pangasinan",
+   "aliases": [
+    "Pangasinan Province"
+   ],
+   "tags": [
+    "region:01",
+    "group:luzon",
+    "letter:P"
+   ]
+  },
+  {
+   "name": "Batanes",
+   "aliases": [
+    "Batanes Province"
+   ],
+   "tags": [
+    "region:02",
+    "group:luzon",
+    "letter:B"
+   ]
+  },
+  {
+   "name": "Cagayan",
+   "aliases": [
+    "Cagayan Province"
+   ],
+   "tags": [
+    "region:02",
+    "group:luzon",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "Isabela",
+   "aliases": [
+    "Isabela Province"
+   ],
+   "tags": [
+    "region:02",
+    "group:luzon",
+    "letter:I"
+   ]
+  },
+  {
+   "name": "Nueva Vizcaya",
+   "aliases": [
+    "Nueva Vizcaya Province"
+   ],
+   "tags": [
+    "region:02",
+    "group:luzon",
+    "letter:N"
+   ]
+  },
+  {
+   "name": "Quirino",
+   "aliases": [
+    "Quirino Province"
+   ],
+   "tags": [
+    "region:02",
+    "group:luzon",
+    "letter:Q"
+   ]
+  },
+  {
+   "name": "Bataan",
+   "aliases": [
+    "Bataan Province"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:B"
+   ]
+  },
+  {
+   "name": "Bulacan",
+   "aliases": [
+    "Bulacan Province"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:B"
+   ]
+  },
+  {
+   "name": "Nueva Ecija",
+   "aliases": [
+    "Nueva Ecija Province"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:N"
+   ]
+  },
+  {
+   "name": "Pampanga",
+   "aliases": [
+    "Pampanga Province"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:P"
+   ]
+  },
+  {
+   "name": "Tarlac",
+   "aliases": [
+    "Tarlac Province"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:T"
+   ]
+  },
+  {
+   "name": "Zambales",
+   "aliases": [
+    "Zambales Province"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:Z"
+   ]
+  },
+  {
+   "name": "Aurora",
+   "aliases": [
+    "Aurora Province"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:A"
+   ]
+  },
+  {
+   "name": "Batangas",
+   "aliases": [
+    "Batangas Province"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:B"
+   ]
+  },
+  {
+   "name": "Cavite",
+   "aliases": [
+    "Cavite Province"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "Laguna",
+   "aliases": [
+    "Laguna Province"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:L"
+   ]
+  },
+  {
+   "name": "Quezon",
+   "aliases": [
+    "Quezon Province"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:Q"
+   ]
+  },
+  {
+   "name": "Rizal",
+   "aliases": [
+    "Rizal Province"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:R"
+   ]
+  },
+  {
+   "name": "Marinduque",
+   "aliases": [
+    "Marinduque Province"
+   ],
+   "tags": [
+    "region:17",
+    "group:luzon",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Occidental Mindoro",
+   "aliases": [
+    "Occidental Mindoro Province"
+   ],
+   "tags": [
+    "region:17",
+    "group:luzon",
+    "letter:O"
+   ]
+  },
+  {
+   "name": "Oriental Mindoro",
+   "aliases": [
+    "Oriental Mindoro Province"
+   ],
+   "tags": [
+    "region:17",
+    "group:luzon",
+    "letter:O"
+   ]
+  },
+  {
+   "name": "Palawan",
+   "aliases": [
+    "Palawan Province"
+   ],
+   "tags": [
+    "region:17",
+    "group:luzon",
+    "letter:P"
+   ]
+  },
+  {
+   "name": "Romblon",
+   "aliases": [
+    "Romblon Province"
+   ],
+   "tags": [
+    "region:17",
+    "group:luzon",
+    "letter:R"
+   ]
+  },
+  {
+   "name": "Albay",
+   "aliases": [
+    "Albay Province"
+   ],
+   "tags": [
+    "region:05",
+    "group:luzon",
+    "letter:A"
+   ]
+  },
+  {
+   "name": "Camarines Norte",
+   "aliases": [
+    "Camarines Norte Province"
+   ],
+   "tags": [
+    "region:05",
+    "group:luzon",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "Camarines Sur",
+   "aliases": [
+    "Camarines Sur Province"
+   ],
+   "tags": [
+    "region:05",
+    "group:luzon",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "Catanduanes",
+   "aliases": [
+    "Catanduanes Province"
+   ],
+   "tags": [
+    "region:05",
+    "group:luzon",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "Masbate",
+   "aliases": [
+    "Masbate Province"
+   ],
+   "tags": [
+    "region:05",
+    "group:luzon",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Sorsogon",
+   "aliases": [
+    "Sorsogon Province"
+   ],
+   "tags": [
+    "region:05",
+    "group:luzon",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Aklan",
+   "aliases": [
+    "Aklan Province"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:A"
+   ]
+  },
+  {
+   "name": "Antique",
+   "aliases": [
+    "Antique Province"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:A"
+   ]
+  },
+  {
+   "name": "Capiz",
+   "aliases": [
+    "Capiz Province"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "Iloilo",
+   "aliases": [
+    "Iloilo Province"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:I"
+   ]
+  },
+  {
+   "name": "Negros Occidental",
+   "aliases": [
+    "Negros Occidental Province"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:N"
+   ]
+  },
+  {
+   "name": "Guimaras",
+   "aliases": [
+    "Guimaras Province"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:G"
+   ]
+  },
+  {
+   "name": "Bohol",
+   "aliases": [
+    "Bohol Province"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:B"
+   ]
+  },
+  {
+   "name": "Cebu",
+   "aliases": [
+    "Cebu Province"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "Negros Oriental",
+   "aliases": [
+    "Negros Oriental Province"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:N"
+   ]
+  },
+  {
+   "name": "Siquijor",
+   "aliases": [
+    "Siquijor Province"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Eastern Samar",
+   "aliases": [
+    "Eastern Samar Province"
+   ],
+   "tags": [
+    "region:08",
+    "group:visayas",
+    "letter:E"
+   ]
+  },
+  {
+   "name": "Leyte",
+   "aliases": [
+    "Leyte Province"
+   ],
+   "tags": [
+    "region:08",
+    "group:visayas",
+    "letter:L"
+   ]
+  },
+  {
+   "name": "Northern Samar",
+   "aliases": [
+    "Northern Samar Province"
+   ],
+   "tags": [
+    "region:08",
+    "group:visayas",
+    "letter:N"
+   ]
+  },
+  {
+   "name": "Samar",
+   "aliases": [
+    "Western Samar",
+    "Samar Province"
+   ],
+   "tags": [
+    "region:08",
+    "group:visayas",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Southern Leyte",
+   "aliases": [
+    "Southern Leyte Province"
+   ],
+   "tags": [
+    "region:08",
+    "group:visayas",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Biliran",
+   "aliases": [
+    "Biliran Province"
+   ],
+   "tags": [
+    "region:08",
+    "group:visayas",
+    "letter:B"
+   ]
+  },
+  {
+   "name": "Zamboanga del Norte",
+   "aliases": [
+    "Zamboanga del Norte Province"
+   ],
+   "tags": [
+    "region:09",
+    "group:mindanao",
+    "letter:Z"
+   ]
+  },
+  {
+   "name": "Zamboanga del Sur",
+   "aliases": [
+    "Zamboanga del Sur Province"
+   ],
+   "tags": [
+    "region:09",
+    "group:mindanao",
+    "letter:Z"
+   ]
+  },
+  {
+   "name": "Zamboanga Sibugay",
+   "aliases": [
+    "Zamboanga Sibugay Province"
+   ],
+   "tags": [
+    "region:09",
+    "group:mindanao",
+    "letter:Z"
+   ]
+  },
+  {
+   "name": "Bukidnon",
+   "aliases": [
+    "Bukidnon Province"
+   ],
+   "tags": [
+    "region:10",
+    "group:mindanao",
+    "letter:B"
+   ]
+  },
+  {
+   "name": "Camiguin",
+   "aliases": [
+    "Camiguin Province"
+   ],
+   "tags": [
+    "region:10",
+    "group:mindanao",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "Lanao del Norte",
+   "aliases": [
+    "Lanao del Norte Province"
+   ],
+   "tags": [
+    "region:10",
+    "group:mindanao",
+    "letter:L"
+   ]
+  },
+  {
+   "name": "Misamis Occidental",
+   "aliases": [
+    "Misamis Occidental Province"
+   ],
+   "tags": [
+    "region:10",
+    "group:mindanao",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Misamis Oriental",
+   "aliases": [
+    "Misamis Oriental Province"
+   ],
+   "tags": [
+    "region:10",
+    "group:mindanao",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Davao del Norte",
+   "aliases": [
+    "Davao del Norte Province"
+   ],
+   "tags": [
+    "region:11",
+    "group:mindanao",
+    "letter:D"
+   ]
+  },
+  {
+   "name": "Davao del Sur",
+   "aliases": [
+    "Davao del Sur Province"
+   ],
+   "tags": [
+    "region:11",
+    "group:mindanao",
+    "letter:D"
+   ]
+  },
+  {
+   "name": "Davao Oriental",
+   "aliases": [
+    "Davao Oriental Province"
+   ],
+   "tags": [
+    "region:11",
+    "group:mindanao",
+    "letter:D"
+   ]
+  },
+  {
+   "name": "Davao de Oro",
+   "aliases": [
+    "Compostela Valley",
+    "ComVal",
+    "Davao de Oro Province"
+   ],
+   "tags": [
+    "region:11",
+    "group:mindanao",
+    "letter:D"
+   ]
+  },
+  {
+   "name": "Davao Occidental",
+   "aliases": [
+    "Davao Occidental Province"
+   ],
+   "tags": [
+    "region:11",
+    "group:mindanao",
+    "letter:D"
+   ]
+  },
+  {
+   "name": "Cotabato",
+   "aliases": [
+    "North Cotabato",
+    "Cotabato Province"
+   ],
+   "tags": [
+    "region:12",
+    "group:mindanao",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "South Cotabato",
+   "aliases": [
+    "South Cotabato Province"
+   ],
+   "tags": [
+    "region:12",
+    "group:mindanao",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Sultan Kudarat",
+   "aliases": [
+    "Sultan Kudarat Province"
+   ],
+   "tags": [
+    "region:12",
+    "group:mindanao",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Sarangani",
+   "aliases": [
+    "Sarangani Province"
+   ],
+   "tags": [
+    "region:12",
+    "group:mindanao",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Agusan del Norte",
+   "aliases": [
+    "Agusan del Norte Province"
+   ],
+   "tags": [
+    "region:16",
+    "group:mindanao",
+    "letter:A"
+   ]
+  },
+  {
+   "name": "Agusan del Sur",
+   "aliases": [
+    "Agusan del Sur Province"
+   ],
+   "tags": [
+    "region:16",
+    "group:mindanao",
+    "letter:A"
+   ]
+  },
+  {
+   "name": "Surigao del Norte",
+   "aliases": [
+    "Surigao del Norte Province"
+   ],
+   "tags": [
+    "region:16",
+    "group:mindanao",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Surigao del Sur",
+   "aliases": [
+    "Surigao del Sur Province"
+   ],
+   "tags": [
+    "region:16",
+    "group:mindanao",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Dinagat Islands",
+   "aliases": [
+    "Dinagat",
+    "Dinagat Islands Province"
+   ],
+   "tags": [
+    "region:16",
+    "group:mindanao",
+    "letter:D"
+   ]
+  },
+  {
+   "name": "Basilan",
+   "aliases": [
+    "Basilan Province"
+   ],
+   "tags": [
+    "region:19",
+    "group:mindanao",
+    "letter:B"
+   ]
+  },
+  {
+   "name": "Lanao del Sur",
+   "aliases": [
+    "Lanao del Sur Province"
+   ],
+   "tags": [
+    "region:19",
+    "group:mindanao",
+    "letter:L"
+   ]
+  },
+  {
+   "name": "Sulu",
+   "aliases": [
+    "Sulu Province"
+   ],
+   "tags": [
+    "region:19",
+    "group:mindanao",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Tawi-Tawi",
+   "aliases": [
+    "Tawi Tawi",
+    "Tawi-Tawi Province"
+   ],
+   "tags": [
+    "region:19",
+    "group:mindanao",
+    "letter:T"
+   ]
+  },
+  {
+   "name": "Maguindanao del Norte",
+   "aliases": [
+    "Maguindanao del Norte Province"
+   ],
+   "tags": [
+    "region:19",
+    "group:mindanao",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Maguindanao del Sur",
+   "aliases": [
+    "Maguindanao del Sur Province"
+   ],
+   "tags": [
+    "region:19",
+    "group:mindanao",
+    "letter:M"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "ph-province-any",
+   "prompt": "Name a province of the Philippines."
+  },
+  {
+   "id": "ph-province-luzon",
+   "prompt": "Name a province in Luzon.",
+   "tags": [
+    "group:luzon"
+   ]
+  },
+  {
+   "id": "ph-province-visayas",
+   "prompt": "Name a province in the Visayas.",
+   "tags": [
+    "group:visayas"
+   ]
+  },
+  {
+   "id": "ph-province-mindanao",
+   "prompt": "Name a province in Mindanao.",
+   "tags": [
+    "group:mindanao"
+   ]
+  },
+  {
+   "id": "ph-province-region-10",
+   "prompt": "Name a province in Northern Mindanao.",
+   "tags": [
+    "region:10"
+   ]
+  },
+  {
+   "id": "ph-province-region-11",
+   "prompt": "Name a province in the Davao Region.",
+   "tags": [
+    "region:11"
+   ]
+  },
+  {
+   "id": "ph-province-region-12",
+   "prompt": "Name a province in SOCCSKSARGEN.",
+   "tags": [
+    "region:12"
+   ]
+  },
+  {
+   "id": "ph-province-region-14",
+   "prompt": "Name a province in the Cordillera (CAR).",
+   "tags": [
+    "region:14"
+   ]
+  },
+  {
+   "id": "ph-province-region-16",
+   "prompt": "Name a province in Caraga.",
+   "tags": [
+    "region:16"
+   ]
+  },
+  {
+   "id": "ph-province-region-17",
+   "prompt": "Name a province in MIMAROPA.",
+   "tags": [
+    "region:17"
+   ]
+  },
+  {
+   "id": "ph-province-region-19",
+   "prompt": "Name a province in BARMM.",
+   "tags": [
+    "region:19"
+   ]
+  },
+  {
+   "id": "ph-province-region-01",
+   "prompt": "Name a province in the Ilocos Region.",
+   "tags": [
+    "region:01"
+   ]
+  },
+  {
+   "id": "ph-province-region-02",
+   "prompt": "Name a province in Cagayan Valley.",
+   "tags": [
+    "region:02"
+   ]
+  },
+  {
+   "id": "ph-province-region-03",
+   "prompt": "Name a province in Central Luzon.",
+   "tags": [
+    "region:03"
+   ]
+  },
+  {
+   "id": "ph-province-region-04",
+   "prompt": "Name a province in CALABARZON.",
+   "tags": [
+    "region:04"
+   ]
+  },
+  {
+   "id": "ph-province-region-05",
+   "prompt": "Name a province in the Bicol Region.",
+   "tags": [
+    "region:05"
+   ]
+  },
+  {
+   "id": "ph-province-region-06",
+   "prompt": "Name a province in Western Visayas.",
+   "tags": [
+    "region:06"
+   ]
+  },
+  {
+   "id": "ph-province-region-07",
+   "prompt": "Name a province in Central Visayas.",
+   "tags": [
+    "region:07"
+   ]
+  },
+  {
+   "id": "ph-province-region-08",
+   "prompt": "Name a province in Eastern Visayas.",
+   "tags": [
+    "region:08"
+   ]
+  },
+  {
+   "id": "ph-province-letter-A",
+   "prompt": "Name a Philippine province that starts with the letter A.",
+   "tags": [
+    "letter:A"
+   ]
+  },
+  {
+   "id": "ph-province-letter-B",
+   "prompt": "Name a Philippine province that starts with the letter B.",
+   "tags": [
+    "letter:B"
+   ]
+  },
+  {
+   "id": "ph-province-letter-C",
+   "prompt": "Name a Philippine province that starts with the letter C.",
+   "tags": [
+    "letter:C"
+   ]
+  },
+  {
+   "id": "ph-province-letter-D",
+   "prompt": "Name a Philippine province that starts with the letter D.",
+   "tags": [
+    "letter:D"
+   ]
+  },
+  {
+   "id": "ph-province-letter-I",
+   "prompt": "Name a Philippine province that starts with the letter I.",
+   "tags": [
+    "letter:I"
+   ]
+  },
+  {
+   "id": "ph-province-letter-L",
+   "prompt": "Name a Philippine province that starts with the letter L.",
+   "tags": [
+    "letter:L"
+   ]
+  },
+  {
+   "id": "ph-province-letter-M",
+   "prompt": "Name a Philippine province that starts with the letter M.",
+   "tags": [
+    "letter:M"
+   ]
+  },
+  {
+   "id": "ph-province-letter-N",
+   "prompt": "Name a Philippine province that starts with the letter N.",
+   "tags": [
+    "letter:N"
+   ]
+  },
+  {
+   "id": "ph-province-letter-S",
+   "prompt": "Name a Philippine province that starts with the letter S.",
+   "tags": [
+    "letter:S"
+   ]
+  }
+ ]
+}

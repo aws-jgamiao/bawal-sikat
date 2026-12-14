@@ -1,0 +1,25 @@
+{
+ "id": "ph-president",
+ "category": "celebrities",
+ "sources": [{"title": "President of the Philippines (Wikipedia)", "url": "https://en.wikipedia.org/wiki/President_of_the_Philippines", "license": "CC BY-SA 4.0"}],
+ "items": [
+  ["Emilio Aguinaldo", "Aguinaldo"],
+  ["Manuel L. Quezon", "Manuel Quezon", "Quezon"],
+  ["José P. Laurel", "Jose Laurel", "Laurel"],
+  ["Sergio Osmeña", "Sergio Osmena", "Osmeña"],
+  ["Manuel Roxas", "Roxas"],
+  ["Elpidio Quirino", "Quirino"],
+  ["Ramon Magsaysay", "Magsaysay"],
+  ["Carlos P. Garcia", "Carlos Garcia"],
+  ["Diosdado Macapagal", "Macapagal"],
+  ["Ferdinand Marcos", "Ferdinand Marcos Sr.", "Marcos Sr."],
+  ["Corazon Aquino", "Cory Aquino", "Cory"],
+  ["Fidel V. Ramos", "Fidel Ramos", "FVR", "Ramos"],
+  ["Joseph Estrada", "Erap", "Erap Estrada"],
+  ["Gloria Macapagal Arroyo", "Gloria Arroyo", "GMA", "Arroyo"],
+  ["Benigno Aquino III", "Noynoy Aquino", "Noynoy", "PNoy"],
+  ["Rodrigo Duterte", "Duterte", "Digong", "PRRD"],
+  ["Bongbong Marcos", "Ferdinand Marcos Jr.", "BBM", "Marcos Jr."]
+ ],
+ "questions": [{"id": "ph-president-any", "prompt": "Name a President of the Philippines."}]
+}

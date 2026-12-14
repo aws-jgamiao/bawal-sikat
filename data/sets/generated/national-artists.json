@@ -1,0 +1,882 @@
+{
+ "id": "national-artist",
+ "category": "celebrities",
+ "sources": [
+  {
+   "title": "National Artist of the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/National_Artist_of_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "items": [
+  {
+   "name": "Francisca Reyes-Aquino",
+   "aliases": [
+    "Francisca Reyes Aquino"
+   ],
+   "tags": [
+    "field:dance"
+   ],
+   "key": "francisca-reyes-aquino"
+  },
+  {
+   "name": "Fernando Amorsolo",
+   "aliases": [
+    "Fernando Amorsolo"
+   ],
+   "tags": [
+    "field:visual"
+   ],
+   "key": "fernando-amorsolo"
+  },
+  {
+   "name": "Carlos \"Botong\" Francisco",
+   "aliases": [
+    "Botong Francisco",
+    "Carlos Francisco"
+   ],
+   "tags": [
+    "field:visual"
+   ],
+   "key": "carlos-botong-francisco"
+  },
+  {
+   "name": "Amado V. Hernandez",
+   "aliases": [
+    "Amado Hernandez"
+   ],
+   "tags": [
+    "field:lit"
+   ],
+   "key": "amado-v-hernandez"
+  },
+  {
+   "name": "Antonio Molina",
+   "aliases": [
+    "Antonio Molina"
+   ],
+   "tags": [
+    "field:music"
+   ],
+   "key": "antonio-molina"
+  },
+  {
+   "name": "Juan Nakpil",
+   "aliases": [
+    "Juan Nakpil"
+   ],
+   "tags": [
+    "field:arch"
+   ],
+   "key": "juan-nakpil"
+  },
+  {
+   "name": "Guillermo Tolentino",
+   "aliases": [
+    "Guillermo Tolentino"
+   ],
+   "tags": [
+    "field:visual"
+   ],
+   "key": "guillermo-tolentino"
+  },
+  {
+   "name": "José García Villa",
+   "aliases": [
+    "Jose Garcia Villa"
+   ],
+   "tags": [
+    "field:lit"
+   ],
+   "key": "jos-garc-a-villa"
+  },
+  {
+   "name": "Napoleon Abueva",
+   "aliases": [
+    "Billy Abueva",
+    "Napoleon Abueva"
+   ],
+   "tags": [
+    "field:visual"
+   ],
+   "key": "napoleon-abueva"
+  },
+  {
+   "name": "Leonor Orosa-Goquingco",
+   "aliases": [
+    "Leonor Goquingco"
+   ],
+   "tags": [
+    "field:dance"
+   ],
+   "key": "leonor-orosa-goquingco"
+  },
+  {
+   "name": "Lamberto Avellana",
+   "aliases": [
+    "Lamberto Avellana"
+   ],
+   "tags": [
+    "field:film",
+    "field:theater"
+   ],
+   "key": "lamberto-avellana"
+  },
+  {
+   "name": "Nick Joaquin",
+   "aliases": [
+    "Nick Joaquin",
+    "Nicomedes Joaquin"
+   ],
+   "tags": [
+    "field:lit"
+   ],
+   "key": "nick-joaquin"
+  },
+  {
+   "name": "Jovita Fuentes",
+   "aliases": [
+    "Jovita Fuentes"
+   ],
+   "tags": [
+    "field:music"
+   ],
+   "key": "jovita-fuentes"
+  },
+  {
+   "name": "Victorio Edades",
+   "aliases": [
+    "Victorio Edades"
+   ],
+   "tags": [
+    "field:visual"
+   ],
+   "key": "victorio-edades"
+  },
+  {
+   "name": "Pablo Antonio",
+   "aliases": [
+    "Pablo Antonio"
+   ],
+   "tags": [
+    "field:arch"
+   ],
+   "key": "pablo-antonio"
+  },
+  {
+   "name": "Vicente Manansala",
+   "aliases": [
+    "Vicente Manansala"
+   ],
+   "tags": [
+    "field:visual"
+   ],
+   "key": "vicente-manansala"
+  },
+  {
+   "name": "Gerardo de Leon",
+   "aliases": [
+    "Gerry de Leon"
+   ],
+   "tags": [
+    "field:film"
+   ],
+   "key": "gerardo-de-leon"
+  },
+  {
+   "name": "Carlos P. Romulo",
+   "aliases": [
+    "Carlos Romulo"
+   ],
+   "tags": [
+    "field:lit"
+   ],
+   "key": "carlos-p-romulo"
+  },
+  {
+   "name": "Atang de la Rama",
+   "aliases": [
+    "Atang dela Rama",
+    "Honorata de la Rama"
+   ],
+   "tags": [
+    "field:music",
+    "field:theater"
+   ],
+   "key": "atang-de-la-rama"
+  },
+  {
+   "name": "Antonino Buenaventura",
+   "aliases": [
+    "Antonino Buenaventura"
+   ],
+   "tags": [
+    "field:music"
+   ],
+   "key": "antonino-buenaventura"
+  },
+  {
+   "name": "Lucrecia Reyes-Urtula",
+   "aliases": [
+    "Lucrecia Urtula"
+   ],
+   "tags": [
+    "field:dance"
+   ],
+   "key": "lucrecia-reyes-urtula"
+  },
+  {
+   "name": "Lucrecia Kasilag",
+   "aliases": [
+    "Lucrecia Kasilag",
+    "King Kasilag"
+   ],
+   "tags": [
+    "field:music"
+   ],
+   "key": "lucrecia-kasilag"
+  },
+  {
+   "name": "Francisco Arcellana",
+   "aliases": [
+    "Franz Arcellana"
+   ],
+   "tags": [
+    "field:lit"
+   ],
+   "key": "francisco-arcellana"
+  },
+  {
+   "name": "Cesar Legaspi",
+   "aliases": [
+    "Cesar Legaspi"
+   ],
+   "tags": [
+    "field:visual"
+   ],
+   "key": "cesar-legaspi"
+  },
+  {
+   "name": "Leandro Locsin",
+   "aliases": [
+    "Leandro Locsin"
+   ],
+   "tags": [
+    "field:arch"
+   ],
+   "key": "leandro-locsin"
+  },
+  {
+   "name": "Hernando R. Ocampo",
+   "aliases": [
+    "H.R. Ocampo",
+    "Hernando Ocampo"
+   ],
+   "tags": [
+    "field:visual"
+   ],
+   "key": "hernando-r-ocampo"
+  },
+  {
+   "name": "Lucio San Pedro",
+   "aliases": [
+    "Lucio San Pedro"
+   ],
+   "tags": [
+    "field:music"
+   ],
+   "key": "lucio-san-pedro"
+  },
+  {
+   "name": "Lino Brocka",
+   "aliases": [
+    "Lino Brocka",
+    "Catalino Brocka"
+   ],
+   "tags": [
+    "field:film"
+   ],
+   "key": "lino-brocka"
+  },
+  {
+   "name": "Felipe Padilla de Leon",
+   "aliases": [
+    "Felipe de Leon"
+   ],
+   "tags": [
+    "field:music"
+   ],
+   "key": "felipe-padilla-de-leon"
+  },
+  {
+   "name": "Wilfrido Ma. Guerrero",
+   "aliases": [
+    "Wilfrido Guerrero"
+   ],
+   "tags": [
+    "field:theater"
+   ],
+   "key": "wilfrido-ma-guerrero"
+  },
+  {
+   "name": "Rolando Tinio",
+   "aliases": [
+    "Rolando Tinio"
+   ],
+   "tags": [
+    "field:lit",
+    "field:theater"
+   ],
+   "key": "rolando-tinio"
+  },
+  {
+   "name": "N. V. M. Gonzalez",
+   "aliases": [
+    "NVM Gonzalez",
+    "Nestor Gonzalez"
+   ],
+   "tags": [
+    "field:lit"
+   ],
+   "key": "n-v-m-gonzalez"
+  },
+  {
+   "name": "Levi Celerio",
+   "aliases": [
+    "Levi Celerio"
+   ],
+   "tags": [
+    "field:lit",
+    "field:music"
+   ],
+   "key": "levi-celerio"
+  },
+  {
+   "name": "Arturo Luz",
+   "aliases": [
+    "Arturo Luz"
+   ],
+   "tags": [
+    "field:visual"
+   ],
+   "key": "arturo-luz"
+  },
+  {
+   "name": "José Maceda",
+   "aliases": [
+    "Jose Maceda"
+   ],
+   "tags": [
+    "field:music"
+   ],
+   "key": "jos-maceda"
+  },
+  {
+   "name": "Carlos Quirino",
+   "aliases": [
+    "Carlos Quirino"
+   ],
+   "tags": [
+    "field:lit"
+   ],
+   "key": "carlos-quirino"
+  },
+  {
+   "name": "Jerry Elizalde Navarro",
+   "aliases": [
+    "Jerry Navarro",
+    "Jerry Elizalde Navarro"
+   ],
+   "tags": [
+    "field:visual"
+   ],
+   "key": "jerry-elizalde-navarro"
+  },
+  {
+   "name": "Ernani Cuenco",
+   "aliases": [
+    "Ernani Cuenco"
+   ],
+   "tags": [
+    "field:music"
+   ],
+   "key": "ernani-cuenco"
+  },
+  {
+   "name": "Andrea Veneracion",
+   "aliases": [
+    "Andrea Veneracion"
+   ],
+   "tags": [
+    "field:music"
+   ],
+   "key": "andrea-veneracion"
+  },
+  {
+   "name": "Edith Tiempo",
+   "aliases": [
+    "Edith Tiempo"
+   ],
+   "tags": [
+    "field:lit"
+   ],
+   "key": "edith-tiempo"
+  },
+  {
+   "name": "Daisy Avellana",
+   "aliases": [
+    "Daisy Avellana"
+   ],
+   "tags": [
+    "field:theater"
+   ],
+   "key": "daisy-avellana"
+  },
+  {
+   "name": "Ishmael Bernal",
+   "aliases": [
+    "Ishmael Bernal"
+   ],
+   "tags": [
+    "field:film"
+   ],
+   "key": "ishmael-bernal"
+  },
+  {
+   "name": "Severino Montano",
+   "aliases": [
+    "Severino Montano"
+   ],
+   "tags": [
+    "field:theater"
+   ],
+   "key": "severino-montano"
+  },
+  {
+   "name": "F. Sionil José",
+   "aliases": [
+    "F Sionil Jose",
+    "Frankie Sionil Jose",
+    "Francisco Sionil Jose"
+   ],
+   "tags": [
+    "field:lit"
+   ],
+   "key": "f-sionil-jos-"
+  },
+  {
+   "name": "Ang Kiukok",
+   "aliases": [
+    "Ang Kiukok"
+   ],
+   "tags": [
+    "field:visual"
+   ],
+   "key": "ang-kiukok"
+  },
+  {
+   "name": "José Joya",
+   "aliases": [
+    "Jose Joya"
+   ],
+   "tags": [
+    "field:visual"
+   ],
+   "key": "jos-joya"
+  },
+  {
+   "name": "Virgilio Almario",
+   "aliases": [
+    "Rio Alma",
+    "Virgilio Almario"
+   ],
+   "tags": [
+    "field:lit"
+   ],
+   "key": "virgilio-almario"
+  },
+  {
+   "name": "Alejandro Roces",
+   "aliases": [
+    "Alejandro Roces"
+   ],
+   "tags": [
+    "field:lit"
+   ],
+   "key": "alejandro-roces"
+  },
+  {
+   "name": "Eddie Romero",
+   "aliases": [
+    "Eddie Romero",
+    "Edgar Romero"
+   ],
+   "tags": [
+    "field:film"
+   ],
+   "key": "eddie-romero"
+  },
+  {
+   "name": "Salvador Bernal",
+   "aliases": [
+    "Salvador Bernal"
+   ],
+   "tags": [
+    "field:theater"
+   ],
+   "key": "salvador-bernal"
+  },
+  {
+   "name": "Ben Cabrera",
+   "aliases": [
+    "BenCab",
+    "Benedicto Cabrera"
+   ],
+   "tags": [
+    "field:visual"
+   ],
+   "key": "ben-cabrera"
+  },
+  {
+   "name": "Abdulmari Imao",
+   "aliases": [
+    "Abdulmari Imao"
+   ],
+   "tags": [
+    "field:visual"
+   ],
+   "key": "abdulmari-imao"
+  },
+  {
+   "name": "Bienvenido Lumbera",
+   "aliases": [
+    "Bienvenido Lumbera"
+   ],
+   "tags": [
+    "field:lit"
+   ],
+   "key": "bienvenido-lumbera"
+  },
+  {
+   "name": "Ramon Obusan",
+   "aliases": [
+    "Ramon Obusan"
+   ],
+   "tags": [
+    "field:dance"
+   ],
+   "key": "ramon-obusan"
+  },
+  {
+   "name": "Ildefonso P. Santos Jr.",
+   "aliases": [
+    "IP Santos",
+    "Ildefonso Santos"
+   ],
+   "tags": [
+    "field:arch"
+   ],
+   "key": "ildefonso-p-santos-jr-"
+  },
+  {
+   "name": "Fernando Poe Jr.",
+   "aliases": [
+    "FPJ",
+    "Fernando Poe Jr",
+    "Da King"
+   ],
+   "tags": [
+    "field:film"
+   ],
+   "key": "fernando-poe-jr-"
+  },
+  {
+   "name": "Ramon Valera",
+   "aliases": [
+    "Ramon Valera"
+   ],
+   "tags": [],
+   "key": "ramon-valera"
+  },
+  {
+   "name": "Manuel Conde",
+   "aliases": [
+    "Manuel Conde"
+   ],
+   "tags": [
+    "field:film"
+   ],
+   "key": "manuel-conde"
+  },
+  {
+   "name": "Lazaro Francisco",
+   "aliases": [
+    "Lazaro Francisco"
+   ],
+   "tags": [
+    "field:lit"
+   ],
+   "key": "lazaro-francisco"
+  },
+  {
+   "name": "Federico Aguilar Alcuaz",
+   "aliases": [
+    "Federico Alcuaz"
+   ],
+   "tags": [
+    "field:visual"
+   ],
+   "key": "federico-aguilar-alcuaz"
+  },
+  {
+   "name": "Alice Reyes",
+   "aliases": [
+    "Alice Reyes"
+   ],
+   "tags": [
+    "field:dance"
+   ],
+   "key": "alice-reyes"
+  },
+  {
+   "name": "Francisco Coching",
+   "aliases": [
+    "Francisco Coching",
+    "Francisco V. Coching"
+   ],
+   "tags": [
+    "field:visual"
+   ],
+   "key": "francisco-coching"
+  },
+  {
+   "name": "Cirilo Bautista",
+   "aliases": [
+    "Cirilo Bautista"
+   ],
+   "tags": [
+    "field:lit"
+   ],
+   "key": "cirilo-bautista"
+  },
+  {
+   "name": "Francisco Feliciano",
+   "aliases": [
+    "Francisco Feliciano"
+   ],
+   "tags": [
+    "field:music"
+   ],
+   "key": "francisco-feliciano"
+  },
+  {
+   "name": "Ramon Santos",
+   "aliases": [
+    "Ramon Santos"
+   ],
+   "tags": [
+    "field:music"
+   ],
+   "key": "ramon-santos"
+  },
+  {
+   "name": "José María Zaragoza",
+   "aliases": [
+    "Jose Maria Zaragoza"
+   ],
+   "tags": [
+    "field:arch"
+   ],
+   "key": "jos-mar-a-zaragoza"
+  },
+  {
+   "name": "Ryan Cayabyab",
+   "aliases": [
+    "Ryan Cayabyab",
+    "Mr. C"
+   ],
+   "tags": [
+    "field:music"
+   ],
+   "key": "ryan-cayabyab"
+  },
+  {
+   "name": "Francisco Mañosa",
+   "aliases": [
+    "Bobby Mañosa",
+    "Francisco Manosa"
+   ],
+   "tags": [
+    "field:arch"
+   ],
+   "key": "francisco-ma-osa"
+  },
+  {
+   "name": "Ramon Muzones",
+   "aliases": [
+    "Ramon Muzones"
+   ],
+   "tags": [
+    "field:lit"
+   ],
+   "key": "ramon-muzones"
+  },
+  {
+   "name": "Resil Mojares",
+   "aliases": [
+    "Resil Mojares"
+   ],
+   "tags": [
+    "field:lit"
+   ],
+   "key": "resil-mojares"
+  },
+  {
+   "name": "Larry Alcala",
+   "aliases": [
+    "Larry Alcala",
+    "Lauro Alcala"
+   ],
+   "tags": [
+    "field:visual"
+   ],
+   "key": "larry-alcala"
+  },
+  {
+   "name": "Amelia Lapeña-Bonifacio",
+   "aliases": [
+    "Amelia Lapena Bonifacio"
+   ],
+   "tags": [
+    "field:theater"
+   ],
+   "key": "amelia-lape-a-bonifacio"
+  },
+  {
+   "name": "Kidlat Tahimik",
+   "aliases": [
+    "Kidlat Tahimik",
+    "Eric de Guia"
+   ],
+   "tags": [
+    "field:film"
+   ],
+   "key": "kidlat-tahimik"
+  },
+  {
+   "name": "Nora Aunor",
+   "aliases": [
+    "Nora Aunor",
+    "Ate Guy"
+   ],
+   "tags": [
+    "field:film"
+   ],
+   "key": "nora-aunor"
+  },
+  {
+   "name": "Agnes Locsin",
+   "aliases": [
+    "Agnes Locsin"
+   ],
+   "tags": [
+    "field:dance"
+   ],
+   "key": "agnes-locsin"
+  },
+  {
+   "name": "Fides Cuyugan-Asensio",
+   "aliases": [
+    "Fides Cuyugan Asensio"
+   ],
+   "tags": [
+    "field:music"
+   ],
+   "key": "fides-cuyugan-asensio"
+  },
+  {
+   "name": "Ricky Lee",
+   "aliases": [
+    "Ricky Lee"
+   ],
+   "tags": [
+    "field:film"
+   ],
+   "key": "ricky-lee"
+  },
+  {
+   "name": "Gémino Abad",
+   "aliases": [
+    "Gemino Abad",
+    "Gemino H. Abad"
+   ],
+   "tags": [
+    "field:lit"
+   ],
+   "key": "g-mino-abad"
+  },
+  {
+   "name": "Tony Mabesa",
+   "aliases": [
+    "Tony Mabesa"
+   ],
+   "tags": [
+    "field:theater"
+   ],
+   "key": "tony-mabesa"
+  },
+  {
+   "name": "Marilou Díaz-Abaya",
+   "aliases": [
+    "Marilou Diaz Abaya"
+   ],
+   "tags": [
+    "field:film"
+   ],
+   "key": "marilou-d-az-abaya"
+  },
+  {
+   "name": "Salvacion Lim-Higgins",
+   "aliases": [
+    "Slim's",
+    "Salvacion Higgins"
+   ],
+   "tags": [],
+   "key": "salvacion-lim-higgins"
+  }
+ ],
+ "questions": [
+  {
+   "id": "national-artist-any",
+   "prompt": "Name a National Artist of the Philippines."
+  },
+  {
+   "id": "national-artist-lit",
+   "prompt": "Name a National Artist for Literature.",
+   "tags": [
+    "field:lit"
+   ]
+  },
+  {
+   "id": "national-artist-music",
+   "prompt": "Name a National Artist for Music.",
+   "tags": [
+    "field:music"
+   ]
+  },
+  {
+   "id": "national-artist-visual",
+   "prompt": "Name a National Artist for Visual Arts.",
+   "tags": [
+    "field:visual"
+   ]
+  },
+  {
+   "id": "national-artist-film",
+   "prompt": "Name a National Artist for Film.",
+   "tags": [
+    "field:film"
+   ]
+  }
+ ]
+}

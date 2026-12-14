@@ -1,0 +1,24 @@
+{
+ "id": "ph-queen",
+ "category": "celebrities",
+ "description": "Filipinas who won one of the Big Four international beauty pageants.",
+ "sources": [{"title": "Philippines at the Big Four international beauty pageants (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Philippines_at_the_Big_Four_international_beauty_pageants", "license": "CC BY-SA 4.0"}],
+ "items": [
+  {"name": "Gloria Diaz", "tags": ["universe"]},
+  {"name": "Margie Moran", "aliases": ["Margarita Moran"], "tags": ["universe"]},
+  {"name": "Pia Wurtzbach", "aliases": ["Pia Alonzo Wurtzbach", "Pia"], "tags": ["universe"]},
+  {"name": "Catriona Gray", "aliases": ["Catriona", "Cat Gray"], "tags": ["universe"]},
+  {"name": "Megan Young", "tags": ["world"]},
+  {"name": "Gemma Cruz", "aliases": ["Gemma Cruz-Araneta", "Gemma Cruz Araneta"], "tags": ["international"]},
+  {"name": "Aurora Pijuan", "tags": ["international"]},
+  {"name": "Melanie Marquez", "tags": ["international"]},
+  {"name": "Precious Lara Quigaman", "aliases": ["Lara Quigaman"], "tags": ["international"]},
+  {"name": "Bea Rose Santiago", "tags": ["international"]},
+  {"name": "Kylie Verzosa", "tags": ["international"]},
+  {"name": "Karla Henry", "tags": ["earth"]},
+  {"name": "Jamie Herrell", "tags": ["earth"]},
+  {"name": "Angelia Ong", "tags": ["earth"]},
+  {"name": "Karen Ibasco", "tags": ["earth"]}
+ ],
+ "questions": [{"id": "ph-queen-any", "prompt": "Name a Filipina who won Miss Universe, Miss World, Miss International or Miss Earth.", "difficulty": "hard"}]
+}

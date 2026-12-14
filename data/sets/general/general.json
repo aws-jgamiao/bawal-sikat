@@ -1,0 +1,937 @@
+{
+ "id": "general",
+ "category": "general",
+ "sources": [
+  {
+   "title": "Calendar months, Western zodiac, continents, rainbow colors (common knowledge)",
+   "url": "https://en.wikipedia.org/wiki/Zodiac",
+   "license": "Facts (public domain)"
+  },
+  {
+   "title": "USA.gov: States",
+   "url": "https://www.usa.gov/states-and-territories",
+   "license": "Facts (public domain)"
+  },
+  {
+   "title": "Public holidays in the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Public_holidays_in_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "items": [
+  {
+   "name": "January",
+   "aliases": [
+    "Enero"
+   ],
+   "tags": [
+    "month"
+   ]
+  },
+  {
+   "name": "February",
+   "aliases": [
+    "Pebrero"
+   ],
+   "tags": [
+    "month"
+   ]
+  },
+  {
+   "name": "March",
+   "aliases": [
+    "Marso"
+   ],
+   "tags": [
+    "month"
+   ]
+  },
+  {
+   "name": "April",
+   "aliases": [
+    "Abril"
+   ],
+   "tags": [
+    "month"
+   ]
+  },
+  {
+   "name": "May",
+   "aliases": [
+    "Mayo"
+   ],
+   "tags": [
+    "month"
+   ]
+  },
+  {
+   "name": "June",
+   "aliases": [
+    "Hunyo"
+   ],
+   "tags": [
+    "month"
+   ]
+  },
+  {
+   "name": "July",
+   "aliases": [
+    "Hulyo"
+   ],
+   "tags": [
+    "month"
+   ]
+  },
+  {
+   "name": "August",
+   "aliases": [
+    "Agosto"
+   ],
+   "tags": [
+    "month"
+   ]
+  },
+  {
+   "name": "September",
+   "aliases": [
+    "Setyembre",
+    "Septiyembre"
+   ],
+   "tags": [
+    "month"
+   ]
+  },
+  {
+   "name": "October",
+   "aliases": [
+    "Oktubre"
+   ],
+   "tags": [
+    "month"
+   ]
+  },
+  {
+   "name": "November",
+   "aliases": [
+    "Nobyembre"
+   ],
+   "tags": [
+    "month"
+   ]
+  },
+  {
+   "name": "December",
+   "aliases": [
+    "Disyembre"
+   ],
+   "tags": [
+    "month"
+   ]
+  },
+  {
+   "name": "Aries",
+   "aliases": [],
+   "tags": [
+    "zodiac"
+   ]
+  },
+  {
+   "name": "Taurus",
+   "aliases": [],
+   "tags": [
+    "zodiac"
+   ]
+  },
+  {
+   "name": "Gemini",
+   "aliases": [],
+   "tags": [
+    "zodiac"
+   ]
+  },
+  {
+   "name": "Cancer",
+   "aliases": [],
+   "tags": [
+    "zodiac"
+   ]
+  },
+  {
+   "name": "Leo",
+   "aliases": [],
+   "tags": [
+    "zodiac"
+   ]
+  },
+  {
+   "name": "Virgo",
+   "aliases": [],
+   "tags": [
+    "zodiac"
+   ]
+  },
+  {
+   "name": "Libra",
+   "aliases": [],
+   "tags": [
+    "zodiac"
+   ]
+  },
+  {
+   "name": "Scorpio",
+   "aliases": [
+    "Scorpius"
+   ],
+   "tags": [
+    "zodiac"
+   ]
+  },
+  {
+   "name": "Sagittarius",
+   "aliases": [],
+   "tags": [
+    "zodiac"
+   ]
+  },
+  {
+   "name": "Capricorn",
+   "aliases": [
+    "Capricornus"
+   ],
+   "tags": [
+    "zodiac"
+   ]
+  },
+  {
+   "name": "Aquarius",
+   "aliases": [],
+   "tags": [
+    "zodiac"
+   ]
+  },
+  {
+   "name": "Pisces",
+   "aliases": [],
+   "tags": [
+    "zodiac"
+   ]
+  },
+  {
+   "name": "Africa",
+   "aliases": [
+    "Aprika"
+   ],
+   "tags": [
+    "continent"
+   ]
+  },
+  {
+   "name": "Antarctica",
+   "aliases": [],
+   "tags": [
+    "continent"
+   ]
+  },
+  {
+   "name": "Asia",
+   "aliases": [
+    "Asya"
+   ],
+   "tags": [
+    "continent"
+   ]
+  },
+  {
+   "name": "Australia",
+   "aliases": [
+    "Oceania",
+    "Australia/Oceania"
+   ],
+   "tags": [
+    "continent"
+   ]
+  },
+  {
+   "name": "Europe",
+   "aliases": [
+    "Europa"
+   ],
+   "tags": [
+    "continent"
+   ]
+  },
+  {
+   "name": "North America",
+   "aliases": [],
+   "tags": [
+    "continent"
+   ]
+  },
+  {
+   "name": "South America",
+   "aliases": [],
+   "tags": [
+    "continent"
+   ]
+  },
+  {
+   "name": "Red",
+   "aliases": [
+    "Pula"
+   ],
+   "tags": [
+    "rainbow"
+   ]
+  },
+  {
+   "name": "Orange",
+   "aliases": [
+    "Kahel"
+   ],
+   "tags": [
+    "rainbow"
+   ]
+  },
+  {
+   "name": "Yellow",
+   "aliases": [
+    "Dilaw"
+   ],
+   "tags": [
+    "rainbow"
+   ]
+  },
+  {
+   "name": "Green",
+   "aliases": [
+    "Berde",
+    "Luntian"
+   ],
+   "tags": [
+    "rainbow"
+   ]
+  },
+  {
+   "name": "Blue",
+   "aliases": [
+    "Asul",
+    "Bughaw"
+   ],
+   "tags": [
+    "rainbow"
+   ]
+  },
+  {
+   "name": "Indigo",
+   "aliases": [],
+   "tags": [
+    "rainbow"
+   ]
+  },
+  {
+   "name": "Violet",
+   "aliases": [
+    "Lila",
+    "Purple",
+    "Ube"
+   ],
+   "tags": [
+    "rainbow"
+   ]
+  },
+  {
+   "name": "Alabama",
+   "key": "us-alabama",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Alaska",
+   "key": "us-alaska",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Arizona",
+   "key": "us-arizona",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Arkansas",
+   "key": "us-arkansas",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "California",
+   "key": "us-california",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Colorado",
+   "key": "us-colorado",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Connecticut",
+   "key": "us-connecticut",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Delaware",
+   "key": "us-delaware",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Florida",
+   "key": "us-florida",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Georgia",
+   "key": "us-georgia",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Hawaii",
+   "key": "us-hawaii",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Idaho",
+   "key": "us-idaho",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Illinois",
+   "key": "us-illinois",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Indiana",
+   "key": "us-indiana",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Iowa",
+   "key": "us-iowa",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Kansas",
+   "key": "us-kansas",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Kentucky",
+   "key": "us-kentucky",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Louisiana",
+   "key": "us-louisiana",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Maine",
+   "key": "us-maine",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Maryland",
+   "key": "us-maryland",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Massachusetts",
+   "key": "us-massachusetts",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Michigan",
+   "key": "us-michigan",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Minnesota",
+   "key": "us-minnesota",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Mississippi",
+   "key": "us-mississippi",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Missouri",
+   "key": "us-missouri",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Montana",
+   "key": "us-montana",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Nebraska",
+   "key": "us-nebraska",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Nevada",
+   "key": "us-nevada",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "New Hampshire",
+   "key": "us-new_hampshire",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "New Jersey",
+   "key": "us-new_jersey",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "New Mexico",
+   "key": "us-new_mexico",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "New York",
+   "key": "us-new_york",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "North Carolina",
+   "key": "us-north_carolina",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "North Dakota",
+   "key": "us-north_dakota",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Ohio",
+   "key": "us-ohio",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Oklahoma",
+   "key": "us-oklahoma",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Oregon",
+   "key": "us-oregon",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Pennsylvania",
+   "key": "us-pennsylvania",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Rhode Island",
+   "key": "us-rhode_island",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "South Carolina",
+   "key": "us-south_carolina",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "South Dakota",
+   "key": "us-south_dakota",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Tennessee",
+   "key": "us-tennessee",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Texas",
+   "key": "us-texas",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Utah",
+   "key": "us-utah",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Vermont",
+   "key": "us-vermont",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Virginia",
+   "key": "us-virginia",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Washington",
+   "key": "us-washington",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "West Virginia",
+   "key": "us-west_virginia",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Wisconsin",
+   "key": "us-wisconsin",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "Wyoming",
+   "key": "us-wyoming",
+   "tags": [
+    "us-state"
+   ]
+  },
+  {
+   "name": "New Year's Day",
+   "aliases": [
+    "New Year",
+    "Bagong Taon"
+   ],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "Chinese New Year",
+   "aliases": [
+    "Lunar New Year"
+   ],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "EDSA People Power Revolution Anniversary",
+   "aliases": [
+    "EDSA Anniversary",
+    "EDSA",
+    "People Power"
+   ],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "Araw ng Kagitingan",
+   "aliases": [
+    "Day of Valor",
+    "Bataan Day"
+   ],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "Maundy Thursday",
+   "aliases": [
+    "Huwebes Santo",
+    "Holy Thursday"
+   ],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "Good Friday",
+   "aliases": [
+    "Biyernes Santo"
+   ],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "Black Saturday",
+   "aliases": [
+    "Sabado de Gloria",
+    "Holy Saturday"
+   ],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "Labor Day",
+   "aliases": [
+    "Araw ng Paggawa",
+    "Labour Day"
+   ],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "Independence Day",
+   "aliases": [
+    "Araw ng Kalayaan",
+    "June 12"
+   ],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "Eid al-Fitr",
+   "aliases": [
+    "Eid'l Fitr",
+    "Hari Raya Puasa"
+   ],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "Eid al-Adha",
+   "aliases": [
+    "Eid'l Adha",
+    "Hari Raya Haji"
+   ],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "Ninoy Aquino Day",
+   "aliases": [],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "National Heroes Day",
+   "aliases": [
+    "Araw ng mga Bayani"
+   ],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "All Saints' Day",
+   "aliases": [
+    "Undas",
+    "Araw ng mga Patay",
+    "All Saints Day"
+   ],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "All Souls' Day",
+   "aliases": [
+    "All Souls Day"
+   ],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "Bonifacio Day",
+   "aliases": [
+    "Andres Bonifacio Day"
+   ],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "Feast of the Immaculate Conception",
+   "aliases": [
+    "Immaculate Conception"
+   ],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "Christmas Eve",
+   "aliases": [
+    "Noche Buena",
+    "Bisperas ng Pasko"
+   ],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "Christmas Day",
+   "aliases": [
+    "Christmas",
+    "Pasko"
+   ],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "Rizal Day",
+   "aliases": [],
+   "tags": [
+    "ph-holiday"
+   ]
+  },
+  {
+   "name": "New Year's Eve",
+   "aliases": [
+    "Bisperas ng Bagong Taon"
+   ],
+   "tags": [
+    "ph-holiday"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "month-any",
+   "prompt": "Name a month of the year (English or Filipino).",
+   "tags": [
+    "month"
+   ]
+  },
+  {
+   "id": "zodiac-any",
+   "prompt": "Name a zodiac sign.",
+   "tags": [
+    "zodiac"
+   ]
+  },
+  {
+   "id": "continent-any",
+   "prompt": "Name a continent.",
+   "tags": [
+    "continent"
+   ]
+  },
+  {
+   "id": "rainbow-any",
+   "prompt": "Name a color of the rainbow.",
+   "tags": [
+    "rainbow"
+   ]
+  },
+  {
+   "id": "us-state-any",
+   "prompt": "Name a US state.",
+   "tags": [
+    "us-state"
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "id": "ph-holiday-any",
+   "prompt": "Name a Philippine holiday (regular or special).",
+   "tags": [
+    "ph-holiday"
+   ]
+  }
+ ]
+}

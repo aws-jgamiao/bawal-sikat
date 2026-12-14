@@ -1,0 +1,1833 @@
+{
+ "id": "world-capital",
+ "category": "world",
+ "sources": [
+  {
+   "title": "world-countries (mledoze/countries)",
+   "url": "https://github.com/mledoze/countries",
+   "license": "ODbL 1.0"
+  }
+ ],
+ "items": [
+  {
+   "name": "Kabul",
+   "key": "capital-afg-kabul",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Southern Asia"
+   ]
+  },
+  {
+   "name": "Luanda",
+   "key": "capital-ago-luanda",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa"
+   ]
+  },
+  {
+   "name": "Tirana",
+   "key": "capital-alb-tirana",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Southeast Europe"
+   ]
+  },
+  {
+   "name": "Andorra la Vella",
+   "key": "capital-and-andorra-la-vella",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Southern Europe"
+   ]
+  },
+  {
+   "name": "Abu Dhabi",
+   "key": "capital-are-abu-dhabi",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia"
+   ]
+  },
+  {
+   "name": "Buenos Aires",
+   "key": "capital-arg-buenos-aires",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:South America"
+   ]
+  },
+  {
+   "name": "Yerevan",
+   "key": "capital-arm-yerevan",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia"
+   ]
+  },
+  {
+   "name": "Saint John's",
+   "key": "capital-atg-saint-john-s",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean"
+   ]
+  },
+  {
+   "name": "Canberra",
+   "key": "capital-aus-canberra",
+   "aliases": [],
+   "tags": [
+    "region:Oceania",
+    "subregion:Australia and New Zealand"
+   ]
+  },
+  {
+   "name": "Vienna",
+   "key": "capital-aut-vienna",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Central Europe"
+   ]
+  },
+  {
+   "name": "Baku",
+   "key": "capital-aze-baku",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia"
+   ]
+  },
+  {
+   "name": "Gitega",
+   "key": "capital-bdi-gitega",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa"
+   ]
+  },
+  {
+   "name": "Brussels",
+   "key": "capital-bel-brussels",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Western Europe"
+   ]
+  },
+  {
+   "name": "Porto-Novo",
+   "key": "capital-ben-porto-novo",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa"
+   ]
+  },
+  {
+   "name": "Ouagadougou",
+   "key": "capital-bfa-ouagadougou",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa"
+   ]
+  },
+  {
+   "name": "Dhaka",
+   "key": "capital-bgd-dhaka",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Southern Asia"
+   ]
+  },
+  {
+   "name": "Sofia",
+   "key": "capital-bgr-sofia",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Southeast Europe"
+   ]
+  },
+  {
+   "name": "Manama",
+   "key": "capital-bhr-manama",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia"
+   ]
+  },
+  {
+   "name": "Nassau",
+   "key": "capital-bhs-nassau",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean"
+   ]
+  },
+  {
+   "name": "Sarajevo",
+   "key": "capital-bih-sarajevo",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Southeast Europe"
+   ]
+  },
+  {
+   "name": "Minsk",
+   "key": "capital-blr-minsk",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Eastern Europe"
+   ]
+  },
+  {
+   "name": "Belmopan",
+   "key": "capital-blz-belmopan",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Central America"
+   ]
+  },
+  {
+   "name": "Sucre",
+   "key": "capital-bol-sucre",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:South America"
+   ]
+  },
+  {
+   "name": "Brasília",
+   "key": "capital-bra-bras-lia",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:South America"
+   ]
+  },
+  {
+   "name": "Bridgetown",
+   "key": "capital-brb-bridgetown",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean"
+   ]
+  },
+  {
+   "name": "Bandar Seri Begawan",
+   "key": "capital-brn-bandar-seri-begawan",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia"
+   ]
+  },
+  {
+   "name": "Thimphu",
+   "key": "capital-btn-thimphu",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Southern Asia"
+   ]
+  },
+  {
+   "name": "Gaborone",
+   "key": "capital-bwa-gaborone",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Southern Africa"
+   ]
+  },
+  {
+   "name": "Bangui",
+   "key": "capital-caf-bangui",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa"
+   ]
+  },
+  {
+   "name": "Ottawa",
+   "key": "capital-can-ottawa",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:North America"
+   ]
+  },
+  {
+   "name": "Bern",
+   "key": "capital-che-bern",
+   "aliases": [
+    "Berne"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Western Europe"
+   ]
+  },
+  {
+   "name": "Santiago",
+   "key": "capital-chl-santiago",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:South America"
+   ]
+  },
+  {
+   "name": "Beijing",
+   "key": "capital-chn-beijing",
+   "aliases": [
+    "Peking"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Eastern Asia"
+   ]
+  },
+  {
+   "name": "Yamoussoukro",
+   "key": "capital-civ-yamoussoukro",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa"
+   ]
+  },
+  {
+   "name": "Yaoundé",
+   "key": "capital-cmr-yaound-",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa"
+   ]
+  },
+  {
+   "name": "Kinshasa",
+   "key": "capital-cod-kinshasa",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa"
+   ]
+  },
+  {
+   "name": "Brazzaville",
+   "key": "capital-cog-brazzaville",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa"
+   ]
+  },
+  {
+   "name": "Bogotá",
+   "key": "capital-col-bogot-",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:South America"
+   ]
+  },
+  {
+   "name": "Moroni",
+   "key": "capital-com-moroni",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa"
+   ]
+  },
+  {
+   "name": "Praia",
+   "key": "capital-cpv-praia",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa"
+   ]
+  },
+  {
+   "name": "San José",
+   "key": "capital-cri-san-jos-",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Central America"
+   ]
+  },
+  {
+   "name": "Havana",
+   "key": "capital-cub-havana",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean"
+   ]
+  },
+  {
+   "name": "Nicosia",
+   "key": "capital-cyp-nicosia",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Southern Europe"
+   ]
+  },
+  {
+   "name": "Prague",
+   "key": "capital-cze-prague",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Central Europe"
+   ]
+  },
+  {
+   "name": "Berlin",
+   "key": "capital-deu-berlin",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Western Europe"
+   ]
+  },
+  {
+   "name": "Djibouti",
+   "key": "capital-dji-djibouti",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa"
+   ]
+  },
+  {
+   "name": "Roseau",
+   "key": "capital-dma-roseau",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean"
+   ]
+  },
+  {
+   "name": "Copenhagen",
+   "key": "capital-dnk-copenhagen",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe"
+   ]
+  },
+  {
+   "name": "Santo Domingo",
+   "key": "capital-dom-santo-domingo",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean"
+   ]
+  },
+  {
+   "name": "Algiers",
+   "key": "capital-dza-algiers",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Northern Africa"
+   ]
+  },
+  {
+   "name": "Quito",
+   "key": "capital-ecu-quito",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:South America"
+   ]
+  },
+  {
+   "name": "Cairo",
+   "key": "capital-egy-cairo",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Northern Africa"
+   ]
+  },
+  {
+   "name": "Asmara",
+   "key": "capital-eri-asmara",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa"
+   ]
+  },
+  {
+   "name": "Madrid",
+   "key": "capital-esp-madrid",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Southern Europe"
+   ]
+  },
+  {
+   "name": "Tallinn",
+   "key": "capital-est-tallinn",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe"
+   ]
+  },
+  {
+   "name": "Addis Ababa",
+   "key": "capital-eth-addis-ababa",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa"
+   ]
+  },
+  {
+   "name": "Helsinki",
+   "key": "capital-fin-helsinki",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe"
+   ]
+  },
+  {
+   "name": "Suva",
+   "key": "capital-fji-suva",
+   "aliases": [],
+   "tags": [
+    "region:Oceania",
+    "subregion:Melanesia"
+   ]
+  },
+  {
+   "name": "Paris",
+   "key": "capital-fra-paris",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Western Europe"
+   ]
+  },
+  {
+   "name": "Palikir",
+   "key": "capital-fsm-palikir",
+   "aliases": [],
+   "tags": [
+    "region:Oceania",
+    "subregion:Micronesia"
+   ]
+  },
+  {
+   "name": "Libreville",
+   "key": "capital-gab-libreville",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa"
+   ]
+  },
+  {
+   "name": "London",
+   "key": "capital-gbr-london",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe"
+   ]
+  },
+  {
+   "name": "Tbilisi",
+   "key": "capital-geo-tbilisi",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia"
+   ]
+  },
+  {
+   "name": "Accra",
+   "key": "capital-gha-accra",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa"
+   ]
+  },
+  {
+   "name": "Conakry",
+   "key": "capital-gin-conakry",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa"
+   ]
+  },
+  {
+   "name": "Banjul",
+   "key": "capital-gmb-banjul",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa"
+   ]
+  },
+  {
+   "name": "Bissau",
+   "key": "capital-gnb-bissau",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa"
+   ]
+  },
+  {
+   "name": "Malabo",
+   "key": "capital-gnq-malabo",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa"
+   ]
+  },
+  {
+   "name": "Athens",
+   "key": "capital-grc-athens",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Southern Europe"
+   ]
+  },
+  {
+   "name": "St. George's",
+   "key": "capital-grd-st-george-s",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean"
+   ]
+  },
+  {
+   "name": "Guatemala City",
+   "key": "capital-gtm-guatemala-city",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Central America"
+   ]
+  },
+  {
+   "name": "Georgetown",
+   "key": "capital-guy-georgetown",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:South America"
+   ]
+  },
+  {
+   "name": "Tegucigalpa",
+   "key": "capital-hnd-tegucigalpa",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Central America"
+   ]
+  },
+  {
+   "name": "Zagreb",
+   "key": "capital-hrv-zagreb",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Southeast Europe"
+   ]
+  },
+  {
+   "name": "Port-au-Prince",
+   "key": "capital-hti-port-au-prince",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean"
+   ]
+  },
+  {
+   "name": "Budapest",
+   "key": "capital-hun-budapest",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Central Europe"
+   ]
+  },
+  {
+   "name": "Jakarta",
+   "key": "capital-idn-jakarta",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia"
+   ]
+  },
+  {
+   "name": "New Delhi",
+   "key": "capital-ind-new-delhi",
+   "aliases": [
+    "Delhi"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Southern Asia"
+   ]
+  },
+  {
+   "name": "Dublin",
+   "key": "capital-irl-dublin",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe"
+   ]
+  },
+  {
+   "name": "Tehran",
+   "key": "capital-irn-tehran",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Southern Asia"
+   ]
+  },
+  {
+   "name": "Baghdad",
+   "key": "capital-irq-baghdad",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia"
+   ]
+  },
+  {
+   "name": "Reykjavik",
+   "key": "capital-isl-reykjavik",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe"
+   ]
+  },
+  {
+   "name": "Jerusalem",
+   "key": "capital-isr-jerusalem",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia"
+   ]
+  },
+  {
+   "name": "Rome",
+   "key": "capital-ita-rome",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Southern Europe"
+   ]
+  },
+  {
+   "name": "Kingston",
+   "key": "capital-jam-kingston",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean"
+   ]
+  },
+  {
+   "name": "Amman",
+   "key": "capital-jor-amman",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia"
+   ]
+  },
+  {
+   "name": "Tokyo",
+   "key": "capital-jpn-tokyo",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Eastern Asia"
+   ]
+  },
+  {
+   "name": "Astana",
+   "key": "capital-kaz-astana",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Central Asia"
+   ]
+  },
+  {
+   "name": "Nairobi",
+   "key": "capital-ken-nairobi",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa"
+   ]
+  },
+  {
+   "name": "Bishkek",
+   "key": "capital-kgz-bishkek",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Central Asia"
+   ]
+  },
+  {
+   "name": "Phnom Penh",
+   "key": "capital-khm-phnom-penh",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia"
+   ]
+  },
+  {
+   "name": "South Tarawa",
+   "key": "capital-kir-south-tarawa",
+   "aliases": [],
+   "tags": [
+    "region:Oceania",
+    "subregion:Micronesia"
+   ]
+  },
+  {
+   "name": "Basseterre",
+   "key": "capital-kna-basseterre",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean"
+   ]
+  },
+  {
+   "name": "Seoul",
+   "key": "capital-kor-seoul",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Eastern Asia"
+   ]
+  },
+  {
+   "name": "Kuwait City",
+   "key": "capital-kwt-kuwait-city",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia"
+   ]
+  },
+  {
+   "name": "Vientiane",
+   "key": "capital-lao-vientiane",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia"
+   ]
+  },
+  {
+   "name": "Beirut",
+   "key": "capital-lbn-beirut",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia"
+   ]
+  },
+  {
+   "name": "Monrovia",
+   "key": "capital-lbr-monrovia",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa"
+   ]
+  },
+  {
+   "name": "Tripoli",
+   "key": "capital-lby-tripoli",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Northern Africa"
+   ]
+  },
+  {
+   "name": "Castries",
+   "key": "capital-lca-castries",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean"
+   ]
+  },
+  {
+   "name": "Vaduz",
+   "key": "capital-lie-vaduz",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Western Europe"
+   ]
+  },
+  {
+   "name": "Colombo",
+   "key": "capital-lka-colombo",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Southern Asia"
+   ]
+  },
+  {
+   "name": "Maseru",
+   "key": "capital-lso-maseru",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Southern Africa"
+   ]
+  },
+  {
+   "name": "Vilnius",
+   "key": "capital-ltu-vilnius",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe"
+   ]
+  },
+  {
+   "name": "Luxembourg",
+   "key": "capital-lux-luxembourg",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Western Europe"
+   ]
+  },
+  {
+   "name": "Riga",
+   "key": "capital-lva-riga",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe"
+   ]
+  },
+  {
+   "name": "Rabat",
+   "key": "capital-mar-rabat",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Northern Africa"
+   ]
+  },
+  {
+   "name": "Monaco",
+   "key": "capital-mco-monaco",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Western Europe"
+   ]
+  },
+  {
+   "name": "Chișinău",
+   "key": "capital-mda-chi-in-u",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Eastern Europe"
+   ]
+  },
+  {
+   "name": "Antananarivo",
+   "key": "capital-mdg-antananarivo",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa"
+   ]
+  },
+  {
+   "name": "Malé",
+   "key": "capital-mdv-mal-",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Southern Asia"
+   ]
+  },
+  {
+   "name": "Mexico City",
+   "key": "capital-mex-mexico-city",
+   "aliases": [
+    "Ciudad de Mexico",
+    "CDMX"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:North America"
+   ]
+  },
+  {
+   "name": "Majuro",
+   "key": "capital-mhl-majuro",
+   "aliases": [],
+   "tags": [
+    "region:Oceania",
+    "subregion:Micronesia"
+   ]
+  },
+  {
+   "name": "Skopje",
+   "key": "capital-mkd-skopje",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Southeast Europe"
+   ]
+  },
+  {
+   "name": "Bamako",
+   "key": "capital-mli-bamako",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa"
+   ]
+  },
+  {
+   "name": "Valletta",
+   "key": "capital-mlt-valletta",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Southern Europe"
+   ]
+  },
+  {
+   "name": "Naypyidaw",
+   "key": "capital-mmr-naypyidaw",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia"
+   ]
+  },
+  {
+   "name": "Podgorica",
+   "key": "capital-mne-podgorica",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Southeast Europe"
+   ]
+  },
+  {
+   "name": "Ulan Bator",
+   "key": "capital-mng-ulan-bator",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Eastern Asia"
+   ]
+  },
+  {
+   "name": "Maputo",
+   "key": "capital-moz-maputo",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa"
+   ]
+  },
+  {
+   "name": "Nouakchott",
+   "key": "capital-mrt-nouakchott",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa"
+   ]
+  },
+  {
+   "name": "Port Louis",
+   "key": "capital-mus-port-louis",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa"
+   ]
+  },
+  {
+   "name": "Lilongwe",
+   "key": "capital-mwi-lilongwe",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa"
+   ]
+  },
+  {
+   "name": "Kuala Lumpur",
+   "key": "capital-mys-kuala-lumpur",
+   "aliases": [
+    "KL"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia"
+   ]
+  },
+  {
+   "name": "Windhoek",
+   "key": "capital-nam-windhoek",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Southern Africa"
+   ]
+  },
+  {
+   "name": "Niamey",
+   "key": "capital-ner-niamey",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa"
+   ]
+  },
+  {
+   "name": "Abuja",
+   "key": "capital-nga-abuja",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa"
+   ]
+  },
+  {
+   "name": "Managua",
+   "key": "capital-nic-managua",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Central America"
+   ]
+  },
+  {
+   "name": "Amsterdam",
+   "key": "capital-nld-amsterdam",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Western Europe"
+   ]
+  },
+  {
+   "name": "Oslo",
+   "key": "capital-nor-oslo",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe"
+   ]
+  },
+  {
+   "name": "Kathmandu",
+   "key": "capital-npl-kathmandu",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Southern Asia"
+   ]
+  },
+  {
+   "name": "Yaren",
+   "key": "capital-nru-yaren",
+   "aliases": [],
+   "tags": [
+    "region:Oceania",
+    "subregion:Micronesia"
+   ]
+  },
+  {
+   "name": "Wellington",
+   "key": "capital-nzl-wellington",
+   "aliases": [],
+   "tags": [
+    "region:Oceania",
+    "subregion:Australia and New Zealand"
+   ]
+  },
+  {
+   "name": "Muscat",
+   "key": "capital-omn-muscat",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia"
+   ]
+  },
+  {
+   "name": "Islamabad",
+   "key": "capital-pak-islamabad",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Southern Asia"
+   ]
+  },
+  {
+   "name": "Panama City",
+   "key": "capital-pan-panama-city",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Central America"
+   ]
+  },
+  {
+   "name": "Lima",
+   "key": "capital-per-lima",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:South America"
+   ]
+  },
+  {
+   "name": "Manila",
+   "key": "capital-phl-manila",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia"
+   ]
+  },
+  {
+   "name": "Ngerulmud",
+   "key": "capital-plw-ngerulmud",
+   "aliases": [],
+   "tags": [
+    "region:Oceania",
+    "subregion:Micronesia"
+   ]
+  },
+  {
+   "name": "Port Moresby",
+   "key": "capital-png-port-moresby",
+   "aliases": [],
+   "tags": [
+    "region:Oceania",
+    "subregion:Melanesia"
+   ]
+  },
+  {
+   "name": "Warsaw",
+   "key": "capital-pol-warsaw",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Central Europe"
+   ]
+  },
+  {
+   "name": "Pyongyang",
+   "key": "capital-prk-pyongyang",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Eastern Asia"
+   ]
+  },
+  {
+   "name": "Lisbon",
+   "key": "capital-prt-lisbon",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Southern Europe"
+   ]
+  },
+  {
+   "name": "Asunción",
+   "key": "capital-pry-asunci-n",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:South America"
+   ]
+  },
+  {
+   "name": "Ramallah",
+   "key": "capital-pse-ramallah",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia"
+   ]
+  },
+  {
+   "name": "Doha",
+   "key": "capital-qat-doha",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia"
+   ]
+  },
+  {
+   "name": "Bucharest",
+   "key": "capital-rou-bucharest",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Southeast Europe"
+   ]
+  },
+  {
+   "name": "Moscow",
+   "key": "capital-rus-moscow",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Eastern Europe"
+   ]
+  },
+  {
+   "name": "Kigali",
+   "key": "capital-rwa-kigali",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa"
+   ]
+  },
+  {
+   "name": "Riyadh",
+   "key": "capital-sau-riyadh",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia"
+   ]
+  },
+  {
+   "name": "Khartoum",
+   "key": "capital-sdn-khartoum",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Northern Africa"
+   ]
+  },
+  {
+   "name": "Dakar",
+   "key": "capital-sen-dakar",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa"
+   ]
+  },
+  {
+   "name": "Singapore",
+   "key": "capital-sgp-singapore",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia"
+   ]
+  },
+  {
+   "name": "Honiara",
+   "key": "capital-slb-honiara",
+   "aliases": [],
+   "tags": [
+    "region:Oceania",
+    "subregion:Melanesia"
+   ]
+  },
+  {
+   "name": "Freetown",
+   "key": "capital-sle-freetown",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa"
+   ]
+  },
+  {
+   "name": "San Salvador",
+   "key": "capital-slv-san-salvador",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Central America"
+   ]
+  },
+  {
+   "name": "City of San Marino",
+   "key": "capital-smr-city-of-san-marino",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Southern Europe"
+   ]
+  },
+  {
+   "name": "Mogadishu",
+   "key": "capital-som-mogadishu",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa"
+   ]
+  },
+  {
+   "name": "Belgrade",
+   "key": "capital-srb-belgrade",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Southeast Europe"
+   ]
+  },
+  {
+   "name": "Juba",
+   "key": "capital-ssd-juba",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa"
+   ]
+  },
+  {
+   "name": "São Tomé",
+   "key": "capital-stp-s-o-tom-",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa"
+   ]
+  },
+  {
+   "name": "Paramaribo",
+   "key": "capital-sur-paramaribo",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:South America"
+   ]
+  },
+  {
+   "name": "Bratislava",
+   "key": "capital-svk-bratislava",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Central Europe"
+   ]
+  },
+  {
+   "name": "Ljubljana",
+   "key": "capital-svn-ljubljana",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Central Europe"
+   ]
+  },
+  {
+   "name": "Stockholm",
+   "key": "capital-swe-stockholm",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe"
+   ]
+  },
+  {
+   "name": "Lobamba",
+   "key": "capital-swz-lobamba",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Southern Africa"
+   ]
+  },
+  {
+   "name": "Victoria",
+   "key": "capital-syc-victoria",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa"
+   ]
+  },
+  {
+   "name": "Damascus",
+   "key": "capital-syr-damascus",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia"
+   ]
+  },
+  {
+   "name": "N'Djamena",
+   "key": "capital-tcd-n-djamena",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa"
+   ]
+  },
+  {
+   "name": "Lomé",
+   "key": "capital-tgo-lom-",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa"
+   ]
+  },
+  {
+   "name": "Bangkok",
+   "key": "capital-tha-bangkok",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia"
+   ]
+  },
+  {
+   "name": "Dushanbe",
+   "key": "capital-tjk-dushanbe",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Central Asia"
+   ]
+  },
+  {
+   "name": "Ashgabat",
+   "key": "capital-tkm-ashgabat",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Central Asia"
+   ]
+  },
+  {
+   "name": "Dili",
+   "key": "capital-tls-dili",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia"
+   ]
+  },
+  {
+   "name": "Nuku'alofa",
+   "key": "capital-ton-nuku-alofa",
+   "aliases": [],
+   "tags": [
+    "region:Oceania",
+    "subregion:Polynesia"
+   ]
+  },
+  {
+   "name": "Port of Spain",
+   "key": "capital-tto-port-of-spain",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean"
+   ]
+  },
+  {
+   "name": "Tunis",
+   "key": "capital-tun-tunis",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Northern Africa"
+   ]
+  },
+  {
+   "name": "Ankara",
+   "key": "capital-tur-ankara",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia"
+   ]
+  },
+  {
+   "name": "Funafuti",
+   "key": "capital-tuv-funafuti",
+   "aliases": [],
+   "tags": [
+    "region:Oceania",
+    "subregion:Polynesia"
+   ]
+  },
+  {
+   "name": "Dodoma",
+   "key": "capital-tza-dodoma",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa"
+   ]
+  },
+  {
+   "name": "Kampala",
+   "key": "capital-uga-kampala",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa"
+   ]
+  },
+  {
+   "name": "Kyiv",
+   "key": "capital-ukr-kyiv",
+   "aliases": [
+    "Kiev"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Eastern Europe"
+   ]
+  },
+  {
+   "name": "Montevideo",
+   "key": "capital-ury-montevideo",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:South America"
+   ]
+  },
+  {
+   "name": "Washington D.C.",
+   "key": "capital-usa-washington-d-c-",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:North America"
+   ]
+  },
+  {
+   "name": "Tashkent",
+   "key": "capital-uzb-tashkent",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Central Asia"
+   ]
+  },
+  {
+   "name": "Vatican City",
+   "key": "capital-vat-vatican-city",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Southern Europe"
+   ]
+  },
+  {
+   "name": "Kingstown",
+   "key": "capital-vct-kingstown",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean"
+   ]
+  },
+  {
+   "name": "Caracas",
+   "key": "capital-ven-caracas",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:South America"
+   ]
+  },
+  {
+   "name": "Hanoi",
+   "key": "capital-vnm-hanoi",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia"
+   ]
+  },
+  {
+   "name": "Port Vila",
+   "key": "capital-vut-port-vila",
+   "aliases": [],
+   "tags": [
+    "region:Oceania",
+    "subregion:Melanesia"
+   ]
+  },
+  {
+   "name": "Apia",
+   "key": "capital-wsm-apia",
+   "aliases": [],
+   "tags": [
+    "region:Oceania",
+    "subregion:Polynesia"
+   ]
+  },
+  {
+   "name": "Sana'a",
+   "key": "capital-yem-sana-a",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia"
+   ]
+  },
+  {
+   "name": "Pretoria",
+   "key": "capital-zaf-pretoria",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Southern Africa"
+   ]
+  },
+  {
+   "name": "Bloemfontein",
+   "key": "capital-zaf-bloemfontein",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Southern Africa"
+   ]
+  },
+  {
+   "name": "Cape Town",
+   "key": "capital-zaf-cape-town",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Southern Africa"
+   ]
+  },
+  {
+   "name": "Lusaka",
+   "key": "capital-zmb-lusaka",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa"
+   ]
+  },
+  {
+   "name": "Harare",
+   "key": "capital-zwe-harare",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "world-capital-any",
+   "prompt": "Name a capital city of any country."
+  },
+  {
+   "id": "world-capital-africa",
+   "prompt": "Name the capital city of a country in Africa.",
+   "tags": [
+    "region:Africa"
+   ]
+  },
+  {
+   "id": "world-capital-asia",
+   "prompt": "Name the capital city of a country in Asia.",
+   "tags": [
+    "region:Asia"
+   ]
+  },
+  {
+   "id": "world-capital-europe",
+   "prompt": "Name the capital city of a country in Europe.",
+   "tags": [
+    "region:Europe"
+   ]
+  },
+  {
+   "id": "world-capital-americas",
+   "prompt": "Name the capital city of a country in the Americas.",
+   "tags": [
+    "region:Americas"
+   ]
+  }
+ ]
+}

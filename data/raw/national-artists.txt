@@ -1,0 +1,83 @@
+# Source: https://en.wikipedia.org/wiki/National_Artist_of_the_Philippines (CC BY-SA 4.0), retrieved 2026-12-14.
+# full name | field | year | common name(s) ;-separated
+Francisca Reyes-Aquino | Dance | 1973 | Francisca Reyes Aquino
+Fernando Amorsolo | Visual Arts | 1972 | Fernando Amorsolo
+Carlos "Botong" Francisco | Visual Arts | 1973 | Botong Francisco;Carlos Francisco
+Amado V. Hernandez | Literature | 1973 | Amado Hernandez
+Antonio Molina | Music | 1973 | Antonio Molina
+Juan Nakpil | Architecture | 1973 | Juan Nakpil
+Guillermo Tolentino | Visual Arts | 1973 | Guillermo Tolentino
+José García Villa | Literature | 1973 | Jose Garcia Villa
+Napoleon Abueva | Visual Arts | 1976 | Billy Abueva;Napoleon Abueva
+Leonor Orosa-Goquingco | Dance | 1976 | Leonor Goquingco
+Lamberto Avellana | Film and Theater | 1976 | Lamberto Avellana
+Nick Joaquin | Literature | 1976 | Nick Joaquin;Nicomedes Joaquin
+Jovita Fuentes | Music | 1976 | Jovita Fuentes
+Victorio Edades | Visual Arts | 1976 | Victorio Edades
+Pablo Antonio | Architecture | 1976 | Pablo Antonio
+Vicente Manansala | Visual Arts | 1981 | Vicente Manansala
+Gerardo de Leon | Film | 1982 | Gerry de Leon
+Carlos P. Romulo | Literature | 1982 | Carlos Romulo
+Atang de la Rama | Theater and Music | 1987 | Atang dela Rama;Honorata de la Rama
+Antonino Buenaventura | Music | 1988 | Antonino Buenaventura
+Lucrecia Reyes-Urtula | Dance | 1988 | Lucrecia Urtula
+Lucrecia Kasilag | Music | 1989 | Lucrecia Kasilag;King Kasilag
+Francisco Arcellana | Literature | 1990 | Franz Arcellana
+Cesar Legaspi | Visual Arts | 1990 | Cesar Legaspi
+Leandro Locsin | Architecture | 1990 | Leandro Locsin
+Hernando R. Ocampo | Visual Arts | 1991 | H.R. Ocampo;Hernando Ocampo
+Lucio San Pedro | Music | 1991 | Lucio San Pedro
+Lino Brocka | Film | 1997 | Lino Brocka;Catalino Brocka
+Felipe Padilla de Leon | Music | 1997 | Felipe de Leon
+Wilfrido Ma. Guerrero | Theater | 1997 | Wilfrido Guerrero
+Rolando Tinio | Theater and Literature | 1997 | Rolando Tinio
+N. V. M. Gonzalez | Literature | 1997 | NVM Gonzalez;Nestor Gonzalez
+Levi Celerio | Music and Literature | 1997 | Levi Celerio
+Arturo Luz | Visual Arts | 1997 | Arturo Luz
+José Maceda | Music | 1997 | Jose Maceda
+Carlos Quirino | Literature | 1997 | Carlos Quirino
+Jerry Elizalde Navarro | Visual Arts | 1999 | Jerry Navarro;Jerry Elizalde Navarro
+Ernani Cuenco | Music | 1999 | Ernani Cuenco
+Andrea Veneracion | Music | 1999 | Andrea Veneracion
+Edith Tiempo | Literature | 1999 | Edith Tiempo
+Daisy Avellana | Theater | 1999 | Daisy Avellana
+Ishmael Bernal | Film | 2001 | Ishmael Bernal
+Severino Montano | Theater | 2001 | Severino Montano
+F. Sionil José | Literature | 2001 | F Sionil Jose;Frankie Sionil Jose;Francisco Sionil Jose
+Ang Kiukok | Visual Arts | 2001 | Ang Kiukok
+José Joya | Visual Arts | 2003 | Jose Joya
+Virgilio Almario | Literature | 2003 | Rio Alma;Virgilio Almario
+Alejandro Roces | Literature | 2003 | Alejandro Roces
+Eddie Romero | Film | 2003 | Eddie Romero;Edgar Romero
+Salvador Bernal | Theater | 2003 | Salvador Bernal
+Ben Cabrera | Visual Arts | 2006 | BenCab;Benedicto Cabrera
+Abdulmari Imao | Visual Arts | 2006 | Abdulmari Imao
+Bienvenido Lumbera | Literature | 2006 | Bienvenido Lumbera
+Ramon Obusan | Dance | 2006 | Ramon Obusan
+Ildefonso P. Santos Jr. | Architecture | 2006 | IP Santos;Ildefonso Santos
+Fernando Poe Jr. | Film | 2006 | FPJ;Fernando Poe Jr;Da King
+Ramon Valera | Fashion Design | 2006 | Ramon Valera
+Manuel Conde | Film | 2009 | Manuel Conde
+Lazaro Francisco | Literature | 2009 | Lazaro Francisco
+Federico Aguilar Alcuaz | Visual Arts | 2009 | Federico Alcuaz
+Alice Reyes | Dance | 2014 | Alice Reyes
+Francisco Coching | Visual Arts | 2014 | Francisco Coching;Francisco V. Coching
+Cirilo Bautista | Literature | 2014 | Cirilo Bautista
+Francisco Feliciano | Music | 2014 | Francisco Feliciano
+Ramon Santos | Music | 2014 | Ramon Santos
+José María Zaragoza | Architecture | 2014 | Jose Maria Zaragoza
+Ryan Cayabyab | Music | 2018 | Ryan Cayabyab;Mr. C
+Francisco Mañosa | Architecture | 2018 | Bobby Mañosa;Francisco Manosa
+Ramon Muzones | Literature | 2018 | Ramon Muzones
+Resil Mojares | Literature | 2018 | Resil Mojares
+Larry Alcala | Visual Arts | 2018 | Larry Alcala;Lauro Alcala
+Amelia Lapeña-Bonifacio | Theater | 2018 | Amelia Lapena Bonifacio
+Kidlat Tahimik | Film | 2018 | Kidlat Tahimik;Eric de Guia
+Nora Aunor | Film | 2022 | Nora Aunor;Ate Guy
+Agnes Locsin | Dance | 2022 | Agnes Locsin
+Fides Cuyugan-Asensio | Music | 2022 | Fides Cuyugan Asensio
+Ricky Lee | Film | 2022 | Ricky Lee
+Gémino Abad | Literature | 2022 | Gemino Abad;Gemino H. Abad
+Tony Mabesa | Theater | 2022 | Tony Mabesa
+Marilou Díaz-Abaya | Film | 2022 | Marilou Diaz Abaya
+Salvacion Lim-Higgins | Fashion Design | 2022 | Slim's;Salvacion Higgins

@@ -1,0 +1,454 @@
+{
+ "id": "console",
+ "category": "gaming",
+ "sources": [
+  {
+   "title": "List of best-selling game consoles (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "items": [
+  {
+   "name": "PlayStation 2",
+   "aliases": [
+    "PS2"
+   ],
+   "tags": [
+    "home",
+    "sony"
+   ]
+  },
+  {
+   "name": "Nintendo Switch",
+   "aliases": [
+    "Switch"
+   ],
+   "tags": [
+    "hybrid",
+    "nintendo"
+   ]
+  },
+  {
+   "name": "Nintendo DS",
+   "aliases": [
+    "DS"
+   ],
+   "tags": [
+    "handheld",
+    "nintendo"
+   ]
+  },
+  {
+   "name": "Game Boy",
+   "aliases": [
+    "Gameboy",
+    "Game Boy Color",
+    "GBC"
+   ],
+   "tags": [
+    "handheld",
+    "nintendo"
+   ]
+  },
+  {
+   "name": "PlayStation 4",
+   "aliases": [
+    "PS4"
+   ],
+   "tags": [
+    "home",
+    "sony"
+   ]
+  },
+  {
+   "name": "PlayStation",
+   "aliases": [
+    "PS1",
+    "PSX",
+    "PSOne"
+   ],
+   "tags": [
+    "home",
+    "sony"
+   ]
+  },
+  {
+   "name": "Wii",
+   "aliases": [
+    "Nintendo Wii"
+   ],
+   "tags": [
+    "home",
+    "nintendo"
+   ]
+  },
+  {
+   "name": "PlayStation 5",
+   "aliases": [
+    "PS5"
+   ],
+   "tags": [
+    "home",
+    "sony"
+   ]
+  },
+  {
+   "name": "PlayStation 3",
+   "aliases": [
+    "PS3"
+   ],
+   "tags": [
+    "home",
+    "sony"
+   ]
+  },
+  {
+   "name": "Xbox 360",
+   "aliases": [],
+   "tags": [
+    "home",
+    "microsoft"
+   ]
+  },
+  {
+   "name": "Game Boy Advance",
+   "aliases": [
+    "GBA"
+   ],
+   "tags": [
+    "handheld",
+    "nintendo"
+   ]
+  },
+  {
+   "name": "PlayStation Portable",
+   "aliases": [
+    "PSP"
+   ],
+   "tags": [
+    "handheld",
+    "sony"
+   ]
+  },
+  {
+   "name": "Nintendo 3DS",
+   "aliases": [
+    "3DS"
+   ],
+   "tags": [
+    "handheld",
+    "nintendo"
+   ]
+  },
+  {
+   "name": "Family Computer",
+   "aliases": [
+    "Famicom",
+    "NES",
+    "Nintendo Entertainment System",
+    "Family"
+   ],
+   "tags": [
+    "home",
+    "nintendo"
+   ]
+  },
+  {
+   "name": "Xbox One",
+   "aliases": [],
+   "tags": [
+    "home",
+    "microsoft"
+   ]
+  },
+  {
+   "name": "Super Nintendo",
+   "aliases": [
+    "SNES",
+    "Super Famicom",
+    "Super Nintendo Entertainment System"
+   ],
+   "tags": [
+    "home",
+    "nintendo"
+   ]
+  },
+  {
+   "name": "Xbox Series X/S",
+   "aliases": [
+    "Xbox Series X",
+    "Xbox Series S"
+   ],
+   "tags": [
+    "home",
+    "microsoft"
+   ]
+  },
+  {
+   "name": "Nintendo 64",
+   "aliases": [
+    "N64"
+   ],
+   "tags": [
+    "home",
+    "nintendo"
+   ]
+  },
+  {
+   "name": "Sega Genesis",
+   "aliases": [
+    "Mega Drive",
+    "Sega Mega Drive",
+    "Genesis"
+   ],
+   "tags": [
+    "home",
+    "sega"
+   ]
+  },
+  {
+   "name": "Atari 2600",
+   "aliases": [],
+   "tags": [
+    "home",
+    "other"
+   ]
+  },
+  {
+   "name": "Xbox",
+   "aliases": [
+    "Original Xbox"
+   ],
+   "tags": [
+    "home",
+    "microsoft"
+   ]
+  },
+  {
+   "name": "Nintendo Switch 2",
+   "aliases": [
+    "Switch 2"
+   ],
+   "tags": [
+    "hybrid",
+    "nintendo"
+   ]
+  },
+  {
+   "name": "Nintendo GameCube",
+   "aliases": [
+    "GameCube"
+   ],
+   "tags": [
+    "home",
+    "nintendo"
+   ]
+  },
+  {
+   "name": "Meta Quest 2",
+   "aliases": [
+    "Quest 2",
+    "Oculus Quest 2"
+   ],
+   "tags": [
+    "vr",
+    "other"
+   ]
+  },
+  {
+   "name": "PlayStation Vita",
+   "aliases": [
+    "PS Vita",
+    "Vita"
+   ],
+   "tags": [
+    "handheld",
+    "sony"
+   ]
+  },
+  {
+   "name": "Game Gear",
+   "aliases": [
+    "Sega Game Gear"
+   ],
+   "tags": [
+    "handheld",
+    "sega"
+   ]
+  },
+  {
+   "name": "Wii U",
+   "aliases": [],
+   "tags": [
+    "home",
+    "nintendo"
+   ]
+  },
+  {
+   "name": "Sega Master System",
+   "aliases": [
+    "Master System"
+   ],
+   "tags": [
+    "home",
+    "sega"
+   ]
+  },
+  {
+   "name": "TurboGrafx-16",
+   "aliases": [
+    "PC Engine"
+   ],
+   "tags": [
+    "home",
+    "other"
+   ]
+  },
+  {
+   "name": "Sega Saturn",
+   "aliases": [
+    "Saturn"
+   ],
+   "tags": [
+    "home",
+    "sega"
+   ]
+  },
+  {
+   "name": "Dreamcast",
+   "aliases": [
+    "Sega Dreamcast"
+   ],
+   "tags": [
+    "home",
+    "sega"
+   ]
+  },
+  {
+   "name": "Intellivision",
+   "aliases": [],
+   "tags": [
+    "home",
+    "other"
+   ]
+  },
+  {
+   "name": "WonderSwan",
+   "aliases": [],
+   "tags": [
+    "handheld",
+    "other"
+   ]
+  },
+  {
+   "name": "N-Gage",
+   "aliases": [
+    "Nokia N-Gage"
+   ],
+   "tags": [
+    "handheld",
+    "other"
+   ]
+  },
+  {
+   "name": "ColecoVision",
+   "aliases": [],
+   "tags": [
+    "home",
+    "other"
+   ]
+  },
+  {
+   "name": "Atari Lynx",
+   "aliases": [],
+   "tags": [
+    "handheld",
+    "other"
+   ]
+  },
+  {
+   "name": "3DO",
+   "aliases": [],
+   "tags": [
+    "home",
+    "other"
+   ]
+  },
+  {
+   "name": "Neo Geo Pocket",
+   "aliases": [],
+   "tags": [
+    "handheld",
+    "other"
+   ]
+  },
+  {
+   "name": "Meta Quest 3",
+   "aliases": [
+    "Quest 3"
+   ],
+   "tags": [
+    "vr",
+    "other"
+   ]
+  },
+  {
+   "name": "Atari 7800",
+   "aliases": [],
+   "tags": [
+    "home",
+    "other"
+   ]
+  },
+  {
+   "name": "Atari 5200",
+   "aliases": [],
+   "tags": [
+    "home",
+    "other"
+   ]
+  },
+  {
+   "name": "Philips CD-i",
+   "aliases": [
+    "CD-i"
+   ],
+   "tags": [
+    "home",
+    "other"
+   ]
+  },
+  {
+   "name": "Magnavox Odyssey 2",
+   "aliases": [
+    "Odyssey 2"
+   ],
+   "tags": [
+    "home",
+    "other"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "console-any",
+   "prompt": "Name a video game console.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "console-nintendo",
+   "prompt": "Name a Nintendo game console.",
+   "tags": [
+    "nintendo"
+   ]
+  },
+  {
+   "id": "console-handheld",
+   "prompt": "Name a handheld game console.",
+   "tags": [
+    "handheld"
+   ]
+  }
+ ]
+}

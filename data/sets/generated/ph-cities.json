@@ -1,0 +1,2565 @@
+{
+ "id": "ph-city",
+ "category": "ph-geography",
+ "sources": [
+  {
+   "title": "Philippine Standard Geographic Code (PSGC), Philippine Statistics Authority",
+   "url": "https://psa.gov.ph/classification/psgc",
+   "license": "Philippine government open data"
+  },
+  {
+   "title": "psgc-areas npm package",
+   "url": "https://www.npmjs.com/package/psgc-areas",
+   "license": "MIT"
+  }
+ ],
+ "items": [
+  {
+   "name": "Caloocan City",
+   "key": "city-1380100000",
+   "aliases": [
+    "City of Caloocan",
+    "Caloocan",
+    "Caloocan City",
+    "City of Caloocan"
+   ],
+   "tags": [
+    "region:13",
+    "group:luzon",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "Las Piñas City",
+   "key": "city-1380200000",
+   "aliases": [
+    "City of Las Piñas",
+    "Las Piñas",
+    "Las Piñas City",
+    "City of Las Piñas"
+   ],
+   "tags": [
+    "region:13",
+    "group:luzon",
+    "letter:L"
+   ]
+  },
+  {
+   "name": "Makati City",
+   "key": "city-1380300000",
+   "aliases": [
+    "City of Makati",
+    "Makati",
+    "Makati City",
+    "City of Makati"
+   ],
+   "tags": [
+    "region:13",
+    "group:luzon",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Malabon City",
+   "key": "city-1380400000",
+   "aliases": [
+    "City of Malabon",
+    "Malabon",
+    "Malabon City",
+    "City of Malabon"
+   ],
+   "tags": [
+    "region:13",
+    "group:luzon",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Mandaluyong City",
+   "key": "city-1380500000",
+   "aliases": [
+    "City of Mandaluyong",
+    "Mandaluyong",
+    "Mandaluyong City",
+    "City of Mandaluyong"
+   ],
+   "tags": [
+    "region:13",
+    "group:luzon",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Manila City",
+   "key": "city-1380600000",
+   "aliases": [
+    "City of Manila",
+    "Manila",
+    "Manila City",
+    "City of Manila",
+    "Maynila"
+   ],
+   "tags": [
+    "region:13",
+    "group:luzon",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Marikina City",
+   "key": "city-1380700000",
+   "aliases": [
+    "City of Marikina",
+    "Marikina",
+    "Marikina City",
+    "City of Marikina"
+   ],
+   "tags": [
+    "region:13",
+    "group:luzon",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Muntinlupa City",
+   "key": "city-1380800000",
+   "aliases": [
+    "City of Muntinlupa",
+    "Muntinlupa",
+    "Muntinlupa City",
+    "City of Muntinlupa"
+   ],
+   "tags": [
+    "region:13",
+    "group:luzon",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Navotas City",
+   "key": "city-1380900000",
+   "aliases": [
+    "City of Navotas",
+    "Navotas",
+    "Navotas City",
+    "City of Navotas"
+   ],
+   "tags": [
+    "region:13",
+    "group:luzon",
+    "letter:N"
+   ]
+  },
+  {
+   "name": "Parañaque City",
+   "key": "city-1381000000",
+   "aliases": [
+    "City of Parañaque",
+    "Parañaque",
+    "Parañaque City",
+    "City of Parañaque"
+   ],
+   "tags": [
+    "region:13",
+    "group:luzon",
+    "letter:P"
+   ]
+  },
+  {
+   "name": "Pasay City",
+   "key": "city-1381100000",
+   "aliases": [
+    "Pasay City",
+    "Pasay",
+    "Pasay City",
+    "City of Pasay"
+   ],
+   "tags": [
+    "region:13",
+    "group:luzon",
+    "letter:P"
+   ]
+  },
+  {
+   "name": "Pasig City",
+   "key": "city-1381200000",
+   "aliases": [
+    "City of Pasig",
+    "Pasig",
+    "Pasig City",
+    "City of Pasig"
+   ],
+   "tags": [
+    "region:13",
+    "group:luzon",
+    "letter:P"
+   ]
+  },
+  {
+   "name": "Quezon City",
+   "key": "city-1381300000",
+   "aliases": [
+    "Quezon City",
+    "Quezon",
+    "Quezon City",
+    "City of Quezon",
+    "QC",
+    "Kyusi"
+   ],
+   "tags": [
+    "region:13",
+    "group:luzon",
+    "letter:Q"
+   ]
+  },
+  {
+   "name": "San Juan City",
+   "key": "city-1381400000",
+   "aliases": [
+    "City of San Juan",
+    "San Juan",
+    "San Juan City",
+    "City of San Juan"
+   ],
+   "tags": [
+    "region:13",
+    "group:luzon",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Taguig City",
+   "key": "city-1381500000",
+   "aliases": [
+    "City of Taguig",
+    "Taguig",
+    "Taguig City",
+    "City of Taguig"
+   ],
+   "tags": [
+    "region:13",
+    "group:luzon",
+    "letter:T"
+   ]
+  },
+  {
+   "name": "Valenzuela City",
+   "key": "city-1381600000",
+   "aliases": [
+    "City of Valenzuela",
+    "Valenzuela",
+    "Valenzuela City",
+    "City of Valenzuela"
+   ],
+   "tags": [
+    "region:13",
+    "group:luzon",
+    "letter:V"
+   ]
+  },
+  {
+   "name": "Tabuk City",
+   "key": "city-1403213000",
+   "aliases": [
+    "City of Tabuk",
+    "Tabuk",
+    "Tabuk City",
+    "City of Tabuk"
+   ],
+   "tags": [
+    "region:14",
+    "group:luzon",
+    "letter:T",
+    "province:1403200000"
+   ]
+  },
+  {
+   "name": "Baguio City",
+   "key": "city-1430300000",
+   "aliases": [
+    "City of Baguio",
+    "Baguio",
+    "Baguio City",
+    "City of Baguio"
+   ],
+   "tags": [
+    "region:14",
+    "group:luzon",
+    "letter:B",
+    "province:1408100000"
+   ]
+  },
+  {
+   "name": "Batac City",
+   "key": "city-0102805000",
+   "aliases": [
+    "City of Batac",
+    "Batac",
+    "Batac City",
+    "City of Batac"
+   ],
+   "tags": [
+    "region:01",
+    "group:luzon",
+    "letter:B",
+    "province:0102800000"
+   ]
+  },
+  {
+   "name": "Laoag City",
+   "key": "city-0102812000",
+   "aliases": [
+    "City of Laoag",
+    "Laoag",
+    "Laoag City",
+    "City of Laoag"
+   ],
+   "tags": [
+    "region:01",
+    "group:luzon",
+    "letter:L",
+    "province:0102800000"
+   ]
+  },
+  {
+   "name": "Candon City",
+   "key": "city-0102906000",
+   "aliases": [
+    "City of Candon",
+    "Candon",
+    "Candon City",
+    "City of Candon"
+   ],
+   "tags": [
+    "region:01",
+    "group:luzon",
+    "letter:C",
+    "province:0102900000"
+   ]
+  },
+  {
+   "name": "Vigan City",
+   "key": "city-0102934000",
+   "aliases": [
+    "City of Vigan",
+    "Vigan",
+    "Vigan City",
+    "City of Vigan"
+   ],
+   "tags": [
+    "region:01",
+    "group:luzon",
+    "letter:V",
+    "province:0102900000"
+   ]
+  },
+  {
+   "name": "San Fernando City (La Union)",
+   "key": "city-0103314000",
+   "aliases": [
+    "City of San Fernando",
+    "San Fernando",
+    "San Fernando City",
+    "City of San Fernando"
+   ],
+   "tags": [
+    "region:01",
+    "group:luzon",
+    "letter:S",
+    "province:0103300000"
+   ]
+  },
+  {
+   "name": "Alaminos City",
+   "key": "city-0105503000",
+   "aliases": [
+    "City of Alaminos",
+    "Alaminos",
+    "Alaminos City",
+    "City of Alaminos"
+   ],
+   "tags": [
+    "region:01",
+    "group:luzon",
+    "letter:A",
+    "province:0105500000"
+   ]
+  },
+  {
+   "name": "Dagupan City",
+   "key": "city-0105518000",
+   "aliases": [
+    "City of Dagupan",
+    "Dagupan",
+    "Dagupan City",
+    "City of Dagupan"
+   ],
+   "tags": [
+    "region:01",
+    "group:luzon",
+    "letter:D",
+    "province:0105500000"
+   ]
+  },
+  {
+   "name": "San Carlos City (Pangasinan)",
+   "key": "city-0105532000",
+   "aliases": [
+    "City of San Carlos",
+    "San Carlos",
+    "San Carlos City",
+    "City of San Carlos"
+   ],
+   "tags": [
+    "region:01",
+    "group:luzon",
+    "letter:S",
+    "province:0105500000"
+   ]
+  },
+  {
+   "name": "Urdaneta City",
+   "key": "city-0105546000",
+   "aliases": [
+    "City of Urdaneta",
+    "Urdaneta",
+    "Urdaneta City",
+    "City of Urdaneta"
+   ],
+   "tags": [
+    "region:01",
+    "group:luzon",
+    "letter:U",
+    "province:0105500000"
+   ]
+  },
+  {
+   "name": "Tuguegarao City",
+   "key": "city-0201529000",
+   "aliases": [
+    "Tuguegarao City",
+    "Tuguegarao",
+    "Tuguegarao City",
+    "City of Tuguegarao"
+   ],
+   "tags": [
+    "region:02",
+    "group:luzon",
+    "letter:T",
+    "province:0201500000"
+   ]
+  },
+  {
+   "name": "Cauayan City",
+   "key": "city-0203108000",
+   "aliases": [
+    "City of Cauayan",
+    "Cauayan",
+    "Cauayan City",
+    "City of Cauayan"
+   ],
+   "tags": [
+    "region:02",
+    "group:luzon",
+    "letter:C",
+    "province:0203100000"
+   ]
+  },
+  {
+   "name": "Ilagan City",
+   "key": "city-0203114000",
+   "aliases": [
+    "City of Ilagan",
+    "Ilagan",
+    "Ilagan City",
+    "City of Ilagan"
+   ],
+   "tags": [
+    "region:02",
+    "group:luzon",
+    "letter:I",
+    "province:0203100000"
+   ]
+  },
+  {
+   "name": "Santiago City",
+   "key": "city-0203135000",
+   "aliases": [
+    "City of Santiago",
+    "Santiago",
+    "Santiago City",
+    "City of Santiago"
+   ],
+   "tags": [
+    "region:02",
+    "group:luzon",
+    "letter:S",
+    "province:0203100000"
+   ]
+  },
+  {
+   "name": "Balanga City",
+   "key": "city-0300803000",
+   "aliases": [
+    "City of Balanga",
+    "Balanga",
+    "Balanga City",
+    "City of Balanga"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:B",
+    "province:0300800000"
+   ]
+  },
+  {
+   "name": "Baliwag City",
+   "key": "city-0301403000",
+   "aliases": [
+    "City of Baliwag",
+    "Baliwag",
+    "Baliwag City",
+    "City of Baliwag"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:B",
+    "province:0301400000"
+   ]
+  },
+  {
+   "name": "Malolos City",
+   "key": "city-0301410000",
+   "aliases": [
+    "City of Malolos",
+    "Malolos",
+    "Malolos City",
+    "City of Malolos"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:M",
+    "province:0301400000"
+   ]
+  },
+  {
+   "name": "Meycauayan City",
+   "key": "city-0301412000",
+   "aliases": [
+    "City of Meycauayan",
+    "Meycauayan",
+    "Meycauayan City",
+    "City of Meycauayan"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:M",
+    "province:0301400000"
+   ]
+  },
+  {
+   "name": "San Jose Del Monte City",
+   "key": "city-0301420000",
+   "aliases": [
+    "City of San Jose Del Monte",
+    "San Jose Del Monte",
+    "San Jose Del Monte City",
+    "City of San Jose Del Monte"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:S",
+    "province:0301400000"
+   ]
+  },
+  {
+   "name": "Cabanatuan City",
+   "key": "city-0304903000",
+   "aliases": [
+    "City of Cabanatuan",
+    "Cabanatuan",
+    "Cabanatuan City",
+    "City of Cabanatuan"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:C",
+    "province:0304900000"
+   ]
+  },
+  {
+   "name": "Gapan City",
+   "key": "city-0304908000",
+   "aliases": [
+    "City of Gapan",
+    "Gapan",
+    "Gapan City",
+    "City of Gapan"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:G",
+    "province:0304900000"
+   ]
+  },
+  {
+   "name": "Science City of Muñoz",
+   "key": "city-0304917000",
+   "aliases": [
+    "Science City of Muñoz",
+    "Muñoz",
+    "Muñoz City",
+    "City of Muñoz"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:M",
+    "province:0304900000"
+   ]
+  },
+  {
+   "name": "Palayan City",
+   "key": "city-0304919000",
+   "aliases": [
+    "City of Palayan",
+    "Palayan",
+    "Palayan City",
+    "City of Palayan"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:P",
+    "province:0304900000"
+   ]
+  },
+  {
+   "name": "San Jose City",
+   "key": "city-0304926000",
+   "aliases": [
+    "San Jose City",
+    "San Jose",
+    "San Jose City",
+    "City of San Jose"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:S",
+    "province:0304900000"
+   ]
+  },
+  {
+   "name": "Mabalacat City",
+   "key": "city-0305409000",
+   "aliases": [
+    "Mabalacat City",
+    "Mabalacat",
+    "Mabalacat City",
+    "City of Mabalacat"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:M",
+    "province:0305400000"
+   ]
+  },
+  {
+   "name": "San Fernando City (Pampanga)",
+   "key": "city-0305416000",
+   "aliases": [
+    "City of San Fernando",
+    "San Fernando",
+    "San Fernando City",
+    "City of San Fernando"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:S",
+    "province:0305400000"
+   ]
+  },
+  {
+   "name": "Tarlac City",
+   "key": "city-0306916000",
+   "aliases": [
+    "City of Tarlac",
+    "Tarlac",
+    "Tarlac City",
+    "City of Tarlac"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:T",
+    "province:0306900000"
+   ]
+  },
+  {
+   "name": "Angeles City",
+   "key": "city-0330100000",
+   "aliases": [
+    "City of Angeles",
+    "Angeles",
+    "Angeles City",
+    "City of Angeles"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:A",
+    "province:0307700000"
+   ]
+  },
+  {
+   "name": "Olongapo City",
+   "key": "city-0331400000",
+   "aliases": [
+    "City of Olongapo",
+    "Olongapo",
+    "Olongapo City",
+    "City of Olongapo"
+   ],
+   "tags": [
+    "region:03",
+    "group:luzon",
+    "letter:O",
+    "province:0307700000"
+   ]
+  },
+  {
+   "name": "Batangas City",
+   "key": "city-0401005000",
+   "aliases": [
+    "Batangas City",
+    "Batangas",
+    "Batangas City",
+    "City of Batangas"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:B",
+    "province:0401000000"
+   ]
+  },
+  {
+   "name": "Calaca City",
+   "key": "city-0401007000",
+   "aliases": [
+    "City of Calaca",
+    "Calaca",
+    "Calaca City",
+    "City of Calaca"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:C",
+    "province:0401000000"
+   ]
+  },
+  {
+   "name": "Lipa City",
+   "key": "city-0401014000",
+   "aliases": [
+    "City of Lipa",
+    "Lipa",
+    "Lipa City",
+    "City of Lipa"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:L",
+    "province:0401000000"
+   ]
+  },
+  {
+   "name": "Sto. Tomas City",
+   "key": "city-0401028000",
+   "aliases": [
+    "City of Sto. Tomas",
+    "Sto. Tomas",
+    "Sto. Tomas City",
+    "City of Sto. Tomas"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:S",
+    "province:0401000000"
+   ]
+  },
+  {
+   "name": "Tanauan City",
+   "key": "city-0401031000",
+   "aliases": [
+    "City of Tanauan",
+    "Tanauan",
+    "Tanauan City",
+    "City of Tanauan"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:T",
+    "province:0401000000"
+   ]
+  },
+  {
+   "name": "Bacoor City",
+   "key": "city-0402103000",
+   "aliases": [
+    "City of Bacoor",
+    "Bacoor",
+    "Bacoor City",
+    "City of Bacoor"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:B",
+    "province:0402100000"
+   ]
+  },
+  {
+   "name": "Carmona City",
+   "key": "city-0402104000",
+   "aliases": [
+    "City of Carmona",
+    "Carmona",
+    "Carmona City",
+    "City of Carmona"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:C",
+    "province:0402100000"
+   ]
+  },
+  {
+   "name": "Cavite City",
+   "key": "city-0402105000",
+   "aliases": [
+    "City of Cavite",
+    "Cavite",
+    "Cavite City",
+    "City of Cavite"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:C",
+    "province:0402100000"
+   ]
+  },
+  {
+   "name": "Dasmariñas City",
+   "key": "city-0402106000",
+   "aliases": [
+    "City of Dasmariñas",
+    "Dasmariñas",
+    "Dasmariñas City",
+    "City of Dasmariñas"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:D",
+    "province:0402100000"
+   ]
+  },
+  {
+   "name": "General Trias City",
+   "key": "city-0402108000",
+   "aliases": [
+    "City of General Trias",
+    "General Trias",
+    "General Trias City",
+    "City of General Trias"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:G",
+    "province:0402100000"
+   ]
+  },
+  {
+   "name": "Imus City",
+   "key": "city-0402109000",
+   "aliases": [
+    "City of Imus",
+    "Imus",
+    "Imus City",
+    "City of Imus"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:I",
+    "province:0402100000"
+   ]
+  },
+  {
+   "name": "Tagaytay City",
+   "key": "city-0402119000",
+   "aliases": [
+    "City of Tagaytay",
+    "Tagaytay",
+    "Tagaytay City",
+    "City of Tagaytay"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:T",
+    "province:0402100000"
+   ]
+  },
+  {
+   "name": "Trece Martires City",
+   "key": "city-0402122000",
+   "aliases": [
+    "City of Trece Martires",
+    "Trece Martires",
+    "Trece Martires City",
+    "City of Trece Martires"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:T",
+    "province:0402100000"
+   ]
+  },
+  {
+   "name": "Biñan City",
+   "key": "city-0403403000",
+   "aliases": [
+    "City of Biñan",
+    "Biñan",
+    "Biñan City",
+    "City of Biñan"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:B",
+    "province:0403400000"
+   ]
+  },
+  {
+   "name": "Cabuyao City",
+   "key": "city-0403404000",
+   "aliases": [
+    "City of Cabuyao",
+    "Cabuyao",
+    "Cabuyao City",
+    "City of Cabuyao"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:C",
+    "province:0403400000"
+   ]
+  },
+  {
+   "name": "Calamba City",
+   "key": "city-0403405000",
+   "aliases": [
+    "City of Calamba",
+    "Calamba",
+    "Calamba City",
+    "City of Calamba"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:C",
+    "province:0403400000"
+   ]
+  },
+  {
+   "name": "San Pablo City",
+   "key": "city-0403424000",
+   "aliases": [
+    "City of San Pablo",
+    "San Pablo",
+    "San Pablo City",
+    "City of San Pablo"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:S",
+    "province:0403400000"
+   ]
+  },
+  {
+   "name": "San Pedro City",
+   "key": "city-0403425000",
+   "aliases": [
+    "City of San Pedro",
+    "San Pedro",
+    "San Pedro City",
+    "City of San Pedro"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:S",
+    "province:0403400000"
+   ]
+  },
+  {
+   "name": "Santa Rosa City",
+   "key": "city-0403428000",
+   "aliases": [
+    "City of Santa Rosa",
+    "Santa Rosa",
+    "Santa Rosa City",
+    "City of Santa Rosa"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:S",
+    "province:0403400000"
+   ]
+  },
+  {
+   "name": "Tayabas City",
+   "key": "city-0405647000",
+   "aliases": [
+    "City of Tayabas",
+    "Tayabas",
+    "Tayabas City",
+    "City of Tayabas"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:T",
+    "province:0405600000"
+   ]
+  },
+  {
+   "name": "Antipolo City",
+   "key": "city-0405802000",
+   "aliases": [
+    "City of Antipolo",
+    "Antipolo",
+    "Antipolo City",
+    "City of Antipolo"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:A",
+    "province:0405800000"
+   ]
+  },
+  {
+   "name": "Lucena City",
+   "key": "city-0431200000",
+   "aliases": [
+    "City of Lucena",
+    "Lucena",
+    "Lucena City",
+    "City of Lucena"
+   ],
+   "tags": [
+    "region:04",
+    "group:luzon",
+    "letter:L",
+    "province:0405800000"
+   ]
+  },
+  {
+   "name": "Calapan City",
+   "key": "city-1705205000",
+   "aliases": [
+    "City of Calapan",
+    "Calapan",
+    "Calapan City",
+    "City of Calapan"
+   ],
+   "tags": [
+    "region:17",
+    "group:luzon",
+    "letter:C",
+    "province:1705200000"
+   ]
+  },
+  {
+   "name": "Puerto Princesa City",
+   "key": "city-1731500000",
+   "aliases": [
+    "City of Puerto Princesa",
+    "Puerto Princesa",
+    "Puerto Princesa City",
+    "City of Puerto Princesa"
+   ],
+   "tags": [
+    "region:17",
+    "group:luzon",
+    "letter:P",
+    "province:1705900000"
+   ]
+  },
+  {
+   "name": "Legazpi City",
+   "key": "city-0500506000",
+   "aliases": [
+    "City of Legazpi",
+    "Legazpi",
+    "Legazpi City",
+    "City of Legazpi"
+   ],
+   "tags": [
+    "region:05",
+    "group:luzon",
+    "letter:L",
+    "province:0500500000"
+   ]
+  },
+  {
+   "name": "Ligao City",
+   "key": "city-0500508000",
+   "aliases": [
+    "City of Ligao",
+    "Ligao",
+    "Ligao City",
+    "City of Ligao"
+   ],
+   "tags": [
+    "region:05",
+    "group:luzon",
+    "letter:L",
+    "province:0500500000"
+   ]
+  },
+  {
+   "name": "Tabaco City",
+   "key": "city-0500517000",
+   "aliases": [
+    "City of Tabaco",
+    "Tabaco",
+    "Tabaco City",
+    "City of Tabaco"
+   ],
+   "tags": [
+    "region:05",
+    "group:luzon",
+    "letter:T",
+    "province:0500500000"
+   ]
+  },
+  {
+   "name": "Iriga City",
+   "key": "city-0501716000",
+   "aliases": [
+    "City of Iriga",
+    "Iriga",
+    "Iriga City",
+    "City of Iriga"
+   ],
+   "tags": [
+    "region:05",
+    "group:luzon",
+    "letter:I",
+    "province:0501700000"
+   ]
+  },
+  {
+   "name": "Naga City (Camarines Sur)",
+   "key": "city-0501724000",
+   "aliases": [
+    "City of Naga",
+    "Naga",
+    "Naga City",
+    "City of Naga"
+   ],
+   "tags": [
+    "region:05",
+    "group:luzon",
+    "letter:N",
+    "province:0501700000"
+   ]
+  },
+  {
+   "name": "Masbate City",
+   "key": "city-0504111000",
+   "aliases": [
+    "City of Masbate",
+    "Masbate",
+    "Masbate City",
+    "City of Masbate"
+   ],
+   "tags": [
+    "region:05",
+    "group:luzon",
+    "letter:M",
+    "province:0504100000"
+   ]
+  },
+  {
+   "name": "Sorsogon City",
+   "key": "city-0506216000",
+   "aliases": [
+    "City of Sorsogon",
+    "Sorsogon",
+    "Sorsogon City",
+    "City of Sorsogon"
+   ],
+   "tags": [
+    "region:05",
+    "group:luzon",
+    "letter:S",
+    "province:0506200000"
+   ]
+  },
+  {
+   "name": "Roxas City",
+   "key": "city-0601914000",
+   "aliases": [
+    "City of Roxas",
+    "Roxas",
+    "Roxas City",
+    "City of Roxas"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:R",
+    "province:0601900000"
+   ]
+  },
+  {
+   "name": "Passi City",
+   "key": "city-0603035000",
+   "aliases": [
+    "City of Passi",
+    "Passi",
+    "Passi City",
+    "City of Passi"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:P",
+    "province:0603000000"
+   ]
+  },
+  {
+   "name": "Bago City",
+   "key": "city-0604502000",
+   "aliases": [
+    "City of Bago",
+    "Bago",
+    "Bago City",
+    "City of Bago"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:B",
+    "province:0604500000"
+   ]
+  },
+  {
+   "name": "Cadiz City",
+   "key": "city-0604504000",
+   "aliases": [
+    "City of Cadiz",
+    "Cadiz",
+    "Cadiz City",
+    "City of Cadiz"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:C",
+    "province:0604500000"
+   ]
+  },
+  {
+   "name": "Escalante City",
+   "key": "city-0604509000",
+   "aliases": [
+    "City of Escalante",
+    "Escalante",
+    "Escalante City",
+    "City of Escalante"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:E",
+    "province:0604500000"
+   ]
+  },
+  {
+   "name": "Himamaylan City",
+   "key": "city-0604510000",
+   "aliases": [
+    "City of Himamaylan",
+    "Himamaylan",
+    "Himamaylan City",
+    "City of Himamaylan"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:H",
+    "province:0604500000"
+   ]
+  },
+  {
+   "name": "Kabankalan City",
+   "key": "city-0604515000",
+   "aliases": [
+    "City of Kabankalan",
+    "Kabankalan",
+    "Kabankalan City",
+    "City of Kabankalan"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:K",
+    "province:0604500000"
+   ]
+  },
+  {
+   "name": "La Carlota City",
+   "key": "city-0604516000",
+   "aliases": [
+    "City of La Carlota",
+    "La Carlota",
+    "La Carlota City",
+    "City of La Carlota"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:L",
+    "province:0604500000"
+   ]
+  },
+  {
+   "name": "Sagay City",
+   "key": "city-0604523000",
+   "aliases": [
+    "City of Sagay",
+    "Sagay",
+    "Sagay City",
+    "City of Sagay"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:S",
+    "province:0604500000"
+   ]
+  },
+  {
+   "name": "San Carlos City (Negros Occidental)",
+   "key": "city-0604524000",
+   "aliases": [
+    "City of San Carlos",
+    "San Carlos",
+    "San Carlos City",
+    "City of San Carlos"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:S",
+    "province:0604500000"
+   ]
+  },
+  {
+   "name": "Silay City",
+   "key": "city-0604526000",
+   "aliases": [
+    "City of Silay",
+    "Silay",
+    "Silay City",
+    "City of Silay"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:S",
+    "province:0604500000"
+   ]
+  },
+  {
+   "name": "Sipalay City",
+   "key": "city-0604527000",
+   "aliases": [
+    "City of Sipalay",
+    "Sipalay",
+    "Sipalay City",
+    "City of Sipalay"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:S",
+    "province:0604500000"
+   ]
+  },
+  {
+   "name": "Talisay City (Negros Occidental)",
+   "key": "city-0604528000",
+   "aliases": [
+    "City of Talisay",
+    "Talisay",
+    "Talisay City",
+    "City of Talisay"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:T",
+    "province:0604500000"
+   ]
+  },
+  {
+   "name": "Victorias City",
+   "key": "city-0604531000",
+   "aliases": [
+    "City of Victorias",
+    "Victorias",
+    "Victorias City",
+    "City of Victorias"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:V",
+    "province:0604500000"
+   ]
+  },
+  {
+   "name": "Bacolod City",
+   "key": "city-0630200000",
+   "aliases": [
+    "City of Bacolod",
+    "Bacolod",
+    "Bacolod City",
+    "City of Bacolod"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:B",
+    "province:0607900000"
+   ]
+  },
+  {
+   "name": "Iloilo City",
+   "key": "city-0631000000",
+   "aliases": [
+    "City of Iloilo",
+    "Iloilo",
+    "Iloilo City",
+    "City of Iloilo"
+   ],
+   "tags": [
+    "region:06",
+    "group:visayas",
+    "letter:I",
+    "province:0607900000"
+   ]
+  },
+  {
+   "name": "Tagbilaran City",
+   "key": "city-0701242000",
+   "aliases": [
+    "City of Tagbilaran",
+    "Tagbilaran",
+    "Tagbilaran City",
+    "City of Tagbilaran"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:T",
+    "province:0701200000"
+   ]
+  },
+  {
+   "name": "Bogo City",
+   "key": "city-0702211000",
+   "aliases": [
+    "City of Bogo",
+    "Bogo",
+    "Bogo City",
+    "City of Bogo"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:B",
+    "province:0702200000"
+   ]
+  },
+  {
+   "name": "Carcar City",
+   "key": "city-0702214000",
+   "aliases": [
+    "City of Carcar",
+    "Carcar",
+    "Carcar City",
+    "City of Carcar"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:C",
+    "province:0702200000"
+   ]
+  },
+  {
+   "name": "Danao City",
+   "key": "city-0702223000",
+   "aliases": [
+    "Danao City",
+    "Danao",
+    "Danao City",
+    "City of Danao"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:D",
+    "province:0702200000"
+   ]
+  },
+  {
+   "name": "Naga City (Cebu)",
+   "key": "city-0702234000",
+   "aliases": [
+    "City of Naga",
+    "Naga",
+    "Naga City",
+    "City of Naga"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:N",
+    "province:0702200000"
+   ]
+  },
+  {
+   "name": "Talisay City (Cebu)",
+   "key": "city-0702250000",
+   "aliases": [
+    "City of Talisay",
+    "Talisay",
+    "Talisay City",
+    "City of Talisay"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:T",
+    "province:0702200000"
+   ]
+  },
+  {
+   "name": "Toledo City",
+   "key": "city-0702251000",
+   "aliases": [
+    "City of Toledo",
+    "Toledo",
+    "Toledo City",
+    "City of Toledo"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:T",
+    "province:0702200000"
+   ]
+  },
+  {
+   "name": "Bais City",
+   "key": "city-0704604000",
+   "aliases": [
+    "City of Bais",
+    "Bais",
+    "Bais City",
+    "City of Bais"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:B",
+    "province:0704600000"
+   ]
+  },
+  {
+   "name": "Bayawan City",
+   "key": "city-0704606000",
+   "aliases": [
+    "City of Bayawan",
+    "Bayawan",
+    "Bayawan City",
+    "City of Bayawan"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:B",
+    "province:0704600000"
+   ]
+  },
+  {
+   "name": "Canlaon City",
+   "key": "city-0704608000",
+   "aliases": [
+    "City of Canlaon",
+    "Canlaon",
+    "Canlaon City",
+    "City of Canlaon"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:C",
+    "province:0704600000"
+   ]
+  },
+  {
+   "name": "Dumaguete City",
+   "key": "city-0704610000",
+   "aliases": [
+    "City of Dumaguete",
+    "Dumaguete",
+    "Dumaguete City",
+    "City of Dumaguete"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:D",
+    "province:0704600000"
+   ]
+  },
+  {
+   "name": "Guihulngan City",
+   "key": "city-0704611000",
+   "aliases": [
+    "City of Guihulngan",
+    "Guihulngan",
+    "Guihulngan City",
+    "City of Guihulngan"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:G",
+    "province:0704600000"
+   ]
+  },
+  {
+   "name": "Tanjay City",
+   "key": "city-0704621000",
+   "aliases": [
+    "City of Tanjay",
+    "Tanjay",
+    "Tanjay City",
+    "City of Tanjay"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:T",
+    "province:0704600000"
+   ]
+  },
+  {
+   "name": "Cebu City",
+   "key": "city-0730600000",
+   "aliases": [
+    "City of Cebu",
+    "Cebu",
+    "Cebu City",
+    "City of Cebu",
+    "Sugbo"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:C",
+    "province:0706100000"
+   ]
+  },
+  {
+   "name": "Lapu-Lapu City",
+   "key": "city-0731100000",
+   "aliases": [
+    "City of Lapu-Lapu",
+    "Lapu-Lapu",
+    "Lapu-Lapu City",
+    "City of Lapu-Lapu"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:L",
+    "province:0706100000"
+   ]
+  },
+  {
+   "name": "Mandaue City",
+   "key": "city-0731300000",
+   "aliases": [
+    "City of Mandaue",
+    "Mandaue",
+    "Mandaue City",
+    "City of Mandaue"
+   ],
+   "tags": [
+    "region:07",
+    "group:visayas",
+    "letter:M",
+    "province:0706100000"
+   ]
+  },
+  {
+   "name": "Borongan City",
+   "key": "city-0802604000",
+   "aliases": [
+    "City of Borongan",
+    "Borongan",
+    "Borongan City",
+    "City of Borongan"
+   ],
+   "tags": [
+    "region:08",
+    "group:visayas",
+    "letter:B",
+    "province:0802600000"
+   ]
+  },
+  {
+   "name": "Baybay City",
+   "key": "city-0803708000",
+   "aliases": [
+    "City of Baybay",
+    "Baybay",
+    "Baybay City",
+    "City of Baybay"
+   ],
+   "tags": [
+    "region:08",
+    "group:visayas",
+    "letter:B",
+    "province:0803700000"
+   ]
+  },
+  {
+   "name": "Ormoc City",
+   "key": "city-0803738000",
+   "aliases": [
+    "Ormoc City",
+    "Ormoc",
+    "Ormoc City",
+    "City of Ormoc"
+   ],
+   "tags": [
+    "region:08",
+    "group:visayas",
+    "letter:O",
+    "province:0803700000"
+   ]
+  },
+  {
+   "name": "Calbayog City",
+   "key": "city-0806003000",
+   "aliases": [
+    "City of Calbayog",
+    "Calbayog",
+    "Calbayog City",
+    "City of Calbayog"
+   ],
+   "tags": [
+    "region:08",
+    "group:visayas",
+    "letter:C",
+    "province:0806000000"
+   ]
+  },
+  {
+   "name": "Catbalogan City",
+   "key": "city-0806005000",
+   "aliases": [
+    "City of Catbalogan",
+    "Catbalogan",
+    "Catbalogan City",
+    "City of Catbalogan"
+   ],
+   "tags": [
+    "region:08",
+    "group:visayas",
+    "letter:C",
+    "province:0806000000"
+   ]
+  },
+  {
+   "name": "Maasin City",
+   "key": "city-0806407000",
+   "aliases": [
+    "City of Maasin",
+    "Maasin",
+    "Maasin City",
+    "City of Maasin"
+   ],
+   "tags": [
+    "region:08",
+    "group:visayas",
+    "letter:M",
+    "province:0806400000"
+   ]
+  },
+  {
+   "name": "Tacloban City",
+   "key": "city-0831600000",
+   "aliases": [
+    "City of Tacloban",
+    "Tacloban",
+    "Tacloban City",
+    "City of Tacloban"
+   ],
+   "tags": [
+    "region:08",
+    "group:visayas",
+    "letter:T",
+    "province:0807800000"
+   ]
+  },
+  {
+   "name": "Dapitan City",
+   "key": "city-0907201000",
+   "aliases": [
+    "City of Dapitan",
+    "Dapitan",
+    "Dapitan City",
+    "City of Dapitan"
+   ],
+   "tags": [
+    "region:09",
+    "group:mindanao",
+    "letter:D",
+    "province:0907200000"
+   ]
+  },
+  {
+   "name": "Dipolog City",
+   "key": "city-0907202000",
+   "aliases": [
+    "City of Dipolog",
+    "Dipolog",
+    "Dipolog City",
+    "City of Dipolog"
+   ],
+   "tags": [
+    "region:09",
+    "group:mindanao",
+    "letter:D",
+    "province:0907200000"
+   ]
+  },
+  {
+   "name": "Pagadian City",
+   "key": "city-0907322000",
+   "aliases": [
+    "City of Pagadian",
+    "Pagadian",
+    "Pagadian City",
+    "City of Pagadian"
+   ],
+   "tags": [
+    "region:09",
+    "group:mindanao",
+    "letter:P",
+    "province:0907300000"
+   ]
+  },
+  {
+   "name": "Isabela City",
+   "key": "city-0990101000",
+   "aliases": [
+    "City of Isabela",
+    "Isabela",
+    "Isabela City",
+    "City of Isabela"
+   ],
+   "tags": [
+    "region:09",
+    "group:mindanao",
+    "letter:I",
+    "province:0990100000"
+   ]
+  },
+  {
+   "name": "Zamboanga City",
+   "key": "city-0931700000",
+   "aliases": [
+    "City of Zamboanga",
+    "Zamboanga",
+    "Zamboanga City",
+    "City of Zamboanga"
+   ],
+   "tags": [
+    "region:09",
+    "group:mindanao",
+    "letter:Z",
+    "province:0990100000"
+   ]
+  },
+  {
+   "name": "Malaybalay City",
+   "key": "city-1001312000",
+   "aliases": [
+    "City of Malaybalay",
+    "Malaybalay",
+    "Malaybalay City",
+    "City of Malaybalay"
+   ],
+   "tags": [
+    "region:10",
+    "group:mindanao",
+    "letter:M",
+    "province:1001300000"
+   ]
+  },
+  {
+   "name": "Valencia City",
+   "key": "city-1001321000",
+   "aliases": [
+    "City of Valencia",
+    "Valencia",
+    "Valencia City",
+    "City of Valencia"
+   ],
+   "tags": [
+    "region:10",
+    "group:mindanao",
+    "letter:V",
+    "province:1001300000"
+   ]
+  },
+  {
+   "name": "Oroquieta City",
+   "key": "city-1004209000",
+   "aliases": [
+    "City of Oroquieta",
+    "Oroquieta",
+    "Oroquieta City",
+    "City of Oroquieta"
+   ],
+   "tags": [
+    "region:10",
+    "group:mindanao",
+    "letter:O",
+    "province:1004200000"
+   ]
+  },
+  {
+   "name": "Ozamiz City",
+   "key": "city-1004210000",
+   "aliases": [
+    "City of Ozamiz",
+    "Ozamiz",
+    "Ozamiz City",
+    "City of Ozamiz"
+   ],
+   "tags": [
+    "region:10",
+    "group:mindanao",
+    "letter:O",
+    "province:1004200000"
+   ]
+  },
+  {
+   "name": "Tangub City",
+   "key": "city-1004215000",
+   "aliases": [
+    "City of Tangub",
+    "Tangub",
+    "Tangub City",
+    "City of Tangub"
+   ],
+   "tags": [
+    "region:10",
+    "group:mindanao",
+    "letter:T",
+    "province:1004200000"
+   ]
+  },
+  {
+   "name": "El Salvador City",
+   "key": "city-1004307000",
+   "aliases": [
+    "City of El Salvador",
+    "El Salvador",
+    "El Salvador City",
+    "City of El Salvador"
+   ],
+   "tags": [
+    "region:10",
+    "group:mindanao",
+    "letter:E",
+    "province:1004300000"
+   ]
+  },
+  {
+   "name": "Gingoog City",
+   "key": "city-1004308000",
+   "aliases": [
+    "City of Gingoog",
+    "Gingoog",
+    "Gingoog City",
+    "City of Gingoog"
+   ],
+   "tags": [
+    "region:10",
+    "group:mindanao",
+    "letter:G",
+    "province:1004300000"
+   ]
+  },
+  {
+   "name": "Cagayan De Oro City",
+   "key": "city-1030500000",
+   "aliases": [
+    "City of Cagayan De Oro",
+    "Cagayan De Oro",
+    "Cagayan De Oro City",
+    "City of Cagayan De Oro"
+   ],
+   "tags": [
+    "region:10",
+    "group:mindanao",
+    "letter:C",
+    "province:1004300000"
+   ]
+  },
+  {
+   "name": "Iligan City",
+   "key": "city-1030900000",
+   "aliases": [
+    "City of Iligan",
+    "Iligan",
+    "Iligan City",
+    "City of Iligan"
+   ],
+   "tags": [
+    "region:10",
+    "group:mindanao",
+    "letter:I",
+    "province:1004300000"
+   ]
+  },
+  {
+   "name": "Panabo City",
+   "key": "city-1102315000",
+   "aliases": [
+    "City of Panabo",
+    "Panabo",
+    "Panabo City",
+    "City of Panabo"
+   ],
+   "tags": [
+    "region:11",
+    "group:mindanao",
+    "letter:P",
+    "province:1102300000"
+   ]
+  },
+  {
+   "name": "Island Garden City of Samal",
+   "key": "city-1102317000",
+   "aliases": [
+    "Island Garden City of Samal",
+    "Samal",
+    "Samal City",
+    "City of Samal",
+    "IGACOS"
+   ],
+   "tags": [
+    "region:11",
+    "group:mindanao",
+    "letter:S",
+    "province:1102300000"
+   ]
+  },
+  {
+   "name": "Tagum City",
+   "key": "city-1102319000",
+   "aliases": [
+    "City of Tagum",
+    "Tagum",
+    "Tagum City",
+    "City of Tagum"
+   ],
+   "tags": [
+    "region:11",
+    "group:mindanao",
+    "letter:T",
+    "province:1102300000"
+   ]
+  },
+  {
+   "name": "Digos City",
+   "key": "city-1102403000",
+   "aliases": [
+    "City of Digos",
+    "Digos",
+    "Digos City",
+    "City of Digos"
+   ],
+   "tags": [
+    "region:11",
+    "group:mindanao",
+    "letter:D",
+    "province:1102400000"
+   ]
+  },
+  {
+   "name": "Mati City",
+   "key": "city-1102509000",
+   "aliases": [
+    "City of Mati",
+    "Mati",
+    "Mati City",
+    "City of Mati"
+   ],
+   "tags": [
+    "region:11",
+    "group:mindanao",
+    "letter:M",
+    "province:1102500000"
+   ]
+  },
+  {
+   "name": "Davao City",
+   "key": "city-1130700000",
+   "aliases": [
+    "City of Davao",
+    "Davao",
+    "Davao City",
+    "City of Davao"
+   ],
+   "tags": [
+    "region:11",
+    "group:mindanao",
+    "letter:D",
+    "province:1108600000"
+   ]
+  },
+  {
+   "name": "Kidapawan City",
+   "key": "city-1204704000",
+   "aliases": [
+    "City of Kidapawan",
+    "Kidapawan",
+    "Kidapawan City",
+    "City of Kidapawan"
+   ],
+   "tags": [
+    "region:12",
+    "group:mindanao",
+    "letter:K",
+    "province:1204700000"
+   ]
+  },
+  {
+   "name": "Koronadal City",
+   "key": "city-1206306000",
+   "aliases": [
+    "City of Koronadal",
+    "Koronadal",
+    "Koronadal City",
+    "City of Koronadal"
+   ],
+   "tags": [
+    "region:12",
+    "group:mindanao",
+    "letter:K",
+    "province:1206300000"
+   ]
+  },
+  {
+   "name": "Tacurong City",
+   "key": "city-1206511000",
+   "aliases": [
+    "City of Tacurong",
+    "Tacurong",
+    "Tacurong City",
+    "City of Tacurong"
+   ],
+   "tags": [
+    "region:12",
+    "group:mindanao",
+    "letter:T",
+    "province:1206500000"
+   ]
+  },
+  {
+   "name": "General Santos City",
+   "key": "city-1230800000",
+   "aliases": [
+    "City of General Santos",
+    "General Santos",
+    "General Santos City",
+    "City of General Santos"
+   ],
+   "tags": [
+    "region:12",
+    "group:mindanao",
+    "letter:G",
+    "province:1208000000"
+   ]
+  },
+  {
+   "name": "Cabadbaran City",
+   "key": "city-1600203000",
+   "aliases": [
+    "City of Cabadbaran",
+    "Cabadbaran",
+    "Cabadbaran City",
+    "City of Cabadbaran"
+   ],
+   "tags": [
+    "region:16",
+    "group:mindanao",
+    "letter:C",
+    "province:1600200000"
+   ]
+  },
+  {
+   "name": "Bayugan City",
+   "key": "city-1600301000",
+   "aliases": [
+    "City of Bayugan",
+    "Bayugan",
+    "Bayugan City",
+    "City of Bayugan"
+   ],
+   "tags": [
+    "region:16",
+    "group:mindanao",
+    "letter:B",
+    "province:1600300000"
+   ]
+  },
+  {
+   "name": "Surigao City",
+   "key": "city-1606724000",
+   "aliases": [
+    "City of Surigao",
+    "Surigao",
+    "Surigao City",
+    "City of Surigao"
+   ],
+   "tags": [
+    "region:16",
+    "group:mindanao",
+    "letter:S",
+    "province:1606700000"
+   ]
+  },
+  {
+   "name": "Bislig City",
+   "key": "city-1606803000",
+   "aliases": [
+    "City of Bislig",
+    "Bislig",
+    "Bislig City",
+    "City of Bislig"
+   ],
+   "tags": [
+    "region:16",
+    "group:mindanao",
+    "letter:B",
+    "province:1606800000"
+   ]
+  },
+  {
+   "name": "Tandag City",
+   "key": "city-1606819000",
+   "aliases": [
+    "City of Tandag",
+    "Tandag",
+    "Tandag City",
+    "City of Tandag"
+   ],
+   "tags": [
+    "region:16",
+    "group:mindanao",
+    "letter:T",
+    "province:1606800000"
+   ]
+  },
+  {
+   "name": "Butuan City",
+   "key": "city-1630400000",
+   "aliases": [
+    "City of Butuan",
+    "Butuan",
+    "Butuan City",
+    "City of Butuan"
+   ],
+   "tags": [
+    "region:16",
+    "group:mindanao",
+    "letter:B",
+    "province:1608500000"
+   ]
+  },
+  {
+   "name": "Lamitan City",
+   "key": "city-1900702000",
+   "aliases": [
+    "City of Lamitan",
+    "Lamitan",
+    "Lamitan City",
+    "City of Lamitan"
+   ],
+   "tags": [
+    "region:19",
+    "group:mindanao",
+    "letter:L",
+    "province:1900700000"
+   ]
+  },
+  {
+   "name": "Marawi City",
+   "key": "city-1903617000",
+   "aliases": [
+    "City of Marawi",
+    "Marawi",
+    "Marawi City",
+    "City of Marawi"
+   ],
+   "tags": [
+    "region:19",
+    "group:mindanao",
+    "letter:M",
+    "province:1903600000"
+   ]
+  },
+  {
+   "name": "Cotabato City",
+   "key": "city-1908703000",
+   "aliases": [
+    "City of Cotabato",
+    "Cotabato",
+    "Cotabato City",
+    "City of Cotabato"
+   ],
+   "tags": [
+    "region:19",
+    "group:mindanao",
+    "letter:C",
+    "province:1908700000"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "ph-city-any",
+   "prompt": "Name a city in the Philippines."
+  },
+  {
+   "id": "ph-city-luzon",
+   "prompt": "Name a city in Luzon.",
+   "tags": [
+    "group:luzon"
+   ]
+  },
+  {
+   "id": "ph-city-visayas",
+   "prompt": "Name a city in the Visayas.",
+   "tags": [
+    "group:visayas"
+   ]
+  },
+  {
+   "id": "ph-city-mindanao",
+   "prompt": "Name a city in Mindanao.",
+   "tags": [
+    "group:mindanao"
+   ]
+  },
+  {
+   "id": "ph-city-region-10",
+   "prompt": "Name a city in Northern Mindanao.",
+   "tags": [
+    "region:10"
+   ]
+  },
+  {
+   "id": "ph-city-region-11",
+   "prompt": "Name a city in the Davao Region.",
+   "tags": [
+    "region:11"
+   ]
+  },
+  {
+   "id": "ph-city-region-13",
+   "prompt": "Name a city in Metro Manila.",
+   "tags": [
+    "region:13"
+   ]
+  },
+  {
+   "id": "ph-city-region-16",
+   "prompt": "Name a city in Caraga.",
+   "tags": [
+    "region:16"
+   ]
+  },
+  {
+   "id": "ph-city-region-01",
+   "prompt": "Name a city in the Ilocos Region.",
+   "tags": [
+    "region:01"
+   ]
+  },
+  {
+   "id": "ph-city-region-03",
+   "prompt": "Name a city in Central Luzon.",
+   "tags": [
+    "region:03"
+   ]
+  },
+  {
+   "id": "ph-city-region-04",
+   "prompt": "Name a city in CALABARZON.",
+   "tags": [
+    "region:04"
+   ]
+  },
+  {
+   "id": "ph-city-region-05",
+   "prompt": "Name a city in the Bicol Region.",
+   "tags": [
+    "region:05"
+   ]
+  },
+  {
+   "id": "ph-city-region-06",
+   "prompt": "Name a city in Western Visayas.",
+   "tags": [
+    "region:06"
+   ]
+  },
+  {
+   "id": "ph-city-region-07",
+   "prompt": "Name a city in Central Visayas.",
+   "tags": [
+    "region:07"
+   ]
+  },
+  {
+   "id": "ph-city-region-08",
+   "prompt": "Name a city in Eastern Visayas.",
+   "tags": [
+    "region:08"
+   ]
+  },
+  {
+   "id": "ph-city-region-09",
+   "prompt": "Name a city in the Zamboanga Peninsula.",
+   "tags": [
+    "region:09"
+   ]
+  },
+  {
+   "id": "ph-city-letter-B",
+   "prompt": "Name a Philippine city that starts with the letter B.",
+   "tags": [
+    "letter:B"
+   ]
+  },
+  {
+   "id": "ph-city-letter-C",
+   "prompt": "Name a Philippine city that starts with the letter C.",
+   "tags": [
+    "letter:C"
+   ]
+  },
+  {
+   "id": "ph-city-letter-D",
+   "prompt": "Name a Philippine city that starts with the letter D.",
+   "tags": [
+    "letter:D"
+   ]
+  },
+  {
+   "id": "ph-city-letter-I",
+   "prompt": "Name a Philippine city that starts with the letter I.",
+   "tags": [
+    "letter:I"
+   ]
+  },
+  {
+   "id": "ph-city-letter-L",
+   "prompt": "Name a Philippine city that starts with the letter L.",
+   "tags": [
+    "letter:L"
+   ]
+  },
+  {
+   "id": "ph-city-letter-M",
+   "prompt": "Name a Philippine city that starts with the letter M.",
+   "tags": [
+    "letter:M"
+   ]
+  },
+  {
+   "id": "ph-city-letter-P",
+   "prompt": "Name a Philippine city that starts with the letter P.",
+   "tags": [
+    "letter:P"
+   ]
+  },
+  {
+   "id": "ph-city-letter-S",
+   "prompt": "Name a Philippine city that starts with the letter S.",
+   "tags": [
+    "letter:S"
+   ]
+  },
+  {
+   "id": "ph-city-letter-T",
+   "prompt": "Name a Philippine city that starts with the letter T.",
+   "tags": [
+    "letter:T"
+   ]
+  }
+ ]
+}

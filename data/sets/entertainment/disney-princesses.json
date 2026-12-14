@@ -1,0 +1,80 @@
+{
+ "id": "disney-princess",
+ "category": "entertainment",
+ "sources": [
+  {
+   "title": "Disney Princess official lineup (disney.com)",
+   "url": "https://princess.disney.com/",
+   "license": "Facts (public domain)"
+  }
+ ],
+ "items": [
+  {
+   "name": "Snow White",
+   "aliases": []
+  },
+  {
+   "name": "Cinderella",
+   "aliases": []
+  },
+  {
+   "name": "Aurora",
+   "aliases": [
+    "Sleeping Beauty",
+    "Briar Rose"
+   ]
+  },
+  {
+   "name": "Ariel",
+   "aliases": [
+    "The Little Mermaid"
+   ]
+  },
+  {
+   "name": "Belle",
+   "aliases": []
+  },
+  {
+   "name": "Jasmine",
+   "aliases": [
+    "Princess Jasmine"
+   ]
+  },
+  {
+   "name": "Pocahontas",
+   "aliases": []
+  },
+  {
+   "name": "Mulan",
+   "aliases": [
+    "Fa Mulan"
+   ]
+  },
+  {
+   "name": "Tiana",
+   "aliases": []
+  },
+  {
+   "name": "Rapunzel",
+   "aliases": []
+  },
+  {
+   "name": "Merida",
+   "aliases": []
+  },
+  {
+   "name": "Moana",
+   "aliases": []
+  },
+  {
+   "name": "Raya",
+   "aliases": []
+  }
+ ],
+ "questions": [
+  {
+   "id": "disney-princess",
+   "prompt": "Name an official Disney Princess."
+  }
+ ]
+}

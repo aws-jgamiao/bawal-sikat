@@ -1,0 +1,2462 @@
+{
+ "id": "ph-mall",
+ "category": "malls",
+ "sources": [
+  {
+   "title": "List of shopping malls in Metro Manila (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/List_of_shopping_malls_in_Metro_Manila",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "SM Supermalls (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/SM_Supermalls",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "items": [
+  {
+   "name": "Ayala Malls Manila Bay",
+   "aliases": [
+    "Ayala Manila Bay"
+   ],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:paranaque"
+   ]
+  },
+  {
+   "name": "Festival Alabang",
+   "aliases": [
+    "Festival Mall",
+    "Festival Supermall"
+   ],
+   "tags": [
+    "metro",
+    "city:muntinlupa"
+   ]
+  },
+  {
+   "name": "Gateway Mall",
+   "aliases": [
+    "Gateway",
+    "Gateway Mall Araneta"
+   ],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Glorietta",
+   "aliases": [
+    "Glorietta Mall"
+   ],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:makati"
+   ]
+  },
+  {
+   "name": "Greenbelt",
+   "aliases": [
+    "Greenbelt Mall"
+   ],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:makati"
+   ]
+  },
+  {
+   "name": "Robinsons Galleria",
+   "aliases": [
+    "Galleria",
+    "Robinsons Galleria Ortigas"
+   ],
+   "tags": [
+    "op:robinsons",
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Robinsons Manila",
+   "aliases": [],
+   "tags": [
+    "op:robinsons",
+    "metro",
+    "city:manila"
+   ]
+  },
+  {
+   "name": "SM Mall of Asia",
+   "aliases": [
+    "MOA",
+    "Mall of Asia",
+    "SM MOA"
+   ],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:pasay"
+   ]
+  },
+  {
+   "name": "SM Megamall",
+   "aliases": [
+    "Megamall",
+    "Mega Mall"
+   ],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:mandaluyong"
+   ]
+  },
+  {
+   "name": "SM North EDSA",
+   "aliases": [
+    "SM North",
+    "SM City North EDSA",
+    "North EDSA"
+   ],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "500 Shaw Zentrum",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:mandaluyong"
+   ]
+  },
+  {
+   "name": "Agora Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:san-juan"
+   ]
+  },
+  {
+   "name": "Ali Mall",
+   "aliases": [
+    "Ali Mall Cubao"
+   ],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Anonas City Center",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Araneta Square",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:caloocan"
+   ]
+  },
+  {
+   "name": "Berkeley Square",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Cash & Carry Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:makati"
+   ]
+  },
+  {
+   "name": "Circle C Center",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Colours Town Center",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:las-pinas"
+   ]
+  },
+  {
+   "name": "Deca Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:manila"
+   ]
+  },
+  {
+   "name": "Ever Gotesco Mall Commonwealth Center",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Fairview Center Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Farmers Plaza",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Fisher Mall Malabon",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:malabon"
+   ]
+  },
+  {
+   "name": "Fisher Mall Quezon Avenue",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Graceland Plaza",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:marikina"
+   ]
+  },
+  {
+   "name": "Guadalupe Commercial Center",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:makati"
+   ]
+  },
+  {
+   "name": "Happy Go Shopping Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:valenzuela"
+   ]
+  },
+  {
+   "name": "Hemady Square",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "HK Sun Plaza",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:pasay"
+   ]
+  },
+  {
+   "name": "Il Terrazzo Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Isetann Carriedo",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:manila"
+   ]
+  },
+  {
+   "name": "Isetann Cinerama Recto",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:manila"
+   ]
+  },
+  {
+   "name": "Isetann Cubao",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Jackman Plaza",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Lucky Gold Plaza",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:pasig"
+   ]
+  },
+  {
+   "name": "Makati Square",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:makati"
+   ]
+  },
+  {
+   "name": "Malabon Citisquare",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:malabon"
+   ]
+  },
+  {
+   "name": "Metro Point Mall",
+   "aliases": [],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:pasay"
+   ]
+  },
+  {
+   "name": "Metro Towne Center",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:las-pinas"
+   ]
+  },
+  {
+   "name": "Novaliches Plaza Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "One Mall Valenzuela",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:valenzuela"
+   ]
+  },
+  {
+   "name": "Pearl Plaza",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:paranaque"
+   ]
+  },
+  {
+   "name": "Riverbanks Center",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:marikina"
+   ]
+  },
+  {
+   "name": "RMR Square",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Robinsons Metro East",
+   "aliases": [],
+   "tags": [
+    "op:robinsons",
+    "metro",
+    "city:pasig"
+   ]
+  },
+  {
+   "name": "Robinsons Novaliches",
+   "aliases": [],
+   "tags": [
+    "op:robinsons",
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Robinsons Otis",
+   "aliases": [],
+   "tags": [
+    "op:robinsons",
+    "metro",
+    "city:manila"
+   ]
+  },
+  {
+   "name": "Robinsons Las Piñas",
+   "aliases": [],
+   "tags": [
+    "op:robinsons",
+    "metro",
+    "city:las-pinas"
+   ]
+  },
+  {
+   "name": "Robinsons Malabon",
+   "aliases": [],
+   "tags": [
+    "op:robinsons",
+    "metro",
+    "city:malabon"
+   ]
+  },
+  {
+   "name": "Robinsons Townville Regalado",
+   "aliases": [],
+   "tags": [
+    "op:robinsons",
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Shaw Center Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:mandaluyong"
+   ]
+  },
+  {
+   "name": "SM Center Congressional",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "SM Center Las Piñas",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:las-pinas"
+   ]
+  },
+  {
+   "name": "SM Center Muntinlupa",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:muntinlupa"
+   ]
+  },
+  {
+   "name": "SM Center Pasig",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:pasig"
+   ]
+  },
+  {
+   "name": "SM Center Sangandaan",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:caloocan"
+   ]
+  },
+  {
+   "name": "SM Center Shaw",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:mandaluyong"
+   ]
+  },
+  {
+   "name": "SM City BF Parañaque",
+   "aliases": [
+    "SM BF Parañaque"
+   ],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:paranaque"
+   ]
+  },
+  {
+   "name": "SM City Bicutan",
+   "aliases": [
+    "SM Bicutan"
+   ],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:paranaque"
+   ]
+  },
+  {
+   "name": "SM City Caloocan",
+   "aliases": [
+    "SM Caloocan"
+   ],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:caloocan"
+   ]
+  },
+  {
+   "name": "SM City East Ortigas",
+   "aliases": [
+    "SM East Ortigas"
+   ],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:pasig"
+   ]
+  },
+  {
+   "name": "SM City Fairview",
+   "aliases": [
+    "SM Fairview"
+   ],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "SM City Grand Central",
+   "aliases": [
+    "SM Grand Central"
+   ],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:caloocan"
+   ]
+  },
+  {
+   "name": "SM City Manila",
+   "aliases": [
+    "SM Manila"
+   ],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:manila"
+   ]
+  },
+  {
+   "name": "SM City Marikina",
+   "aliases": [
+    "SM Marikina"
+   ],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:marikina"
+   ]
+  },
+  {
+   "name": "SM City Novaliches",
+   "aliases": [
+    "SM Novaliches"
+   ],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "SM City San Lazaro",
+   "aliases": [
+    "SM San Lazaro"
+   ],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:manila"
+   ]
+  },
+  {
+   "name": "SM City Santa Mesa",
+   "aliases": [
+    "SM Sta Mesa",
+    "SM Santa Mesa",
+    "SM Centerpoint"
+   ],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "SM City Sucat",
+   "aliases": [
+    "SM Sucat"
+   ],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:paranaque"
+   ]
+  },
+  {
+   "name": "SM City Valenzuela",
+   "aliases": [
+    "SM Valenzuela"
+   ],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:valenzuela"
+   ]
+  },
+  {
+   "name": "SM Southmall",
+   "aliases": [
+    "Southmall",
+    "SM South Mall"
+   ],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:las-pinas"
+   ]
+  },
+  {
+   "name": "South Station",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:muntinlupa"
+   ]
+  },
+  {
+   "name": "Star J Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:malabon"
+   ]
+  },
+  {
+   "name": "Starmall EDSA Shaw",
+   "aliases": [],
+   "tags": [
+    "op:vista",
+    "metro",
+    "city:mandaluyong"
+   ]
+  },
+  {
+   "name": "Starmall Las Piñas Annex",
+   "aliases": [],
+   "tags": [
+    "op:vista",
+    "metro",
+    "city:las-pinas"
+   ]
+  },
+  {
+   "name": "The Marketplace Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:mandaluyong"
+   ]
+  },
+  {
+   "name": "Tutuban Center",
+   "aliases": [
+    "Tutuban"
+   ],
+   "tags": [
+    "metro",
+    "city:manila"
+   ]
+  },
+  {
+   "name": "UNITOP Santa Mesa",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:manila"
+   ]
+  },
+  {
+   "name": "University Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:manila"
+   ]
+  },
+  {
+   "name": "Uniwide Metromall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:las-pinas"
+   ]
+  },
+  {
+   "name": "Ushio Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:pasay"
+   ]
+  },
+  {
+   "name": "Victory Central Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:caloocan"
+   ]
+  },
+  {
+   "name": "Victory Pasay Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:pasay"
+   ]
+  },
+  {
+   "name": "Vista Mall Lakefront",
+   "aliases": [],
+   "tags": [
+    "op:vista",
+    "metro",
+    "city:muntinlupa"
+   ]
+  },
+  {
+   "name": "Vista Mall Las Piñas",
+   "aliases": [],
+   "tags": [
+    "op:vista",
+    "metro",
+    "city:las-pinas"
+   ]
+  },
+  {
+   "name": "Vista Mall Taguig",
+   "aliases": [],
+   "tags": [
+    "op:vista",
+    "metro",
+    "city:taguig"
+   ]
+  },
+  {
+   "name": "W Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:pasay"
+   ]
+  },
+  {
+   "name": "WalterMart Bicutan",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:paranaque"
+   ]
+  },
+  {
+   "name": "WalterMart E. Rodriguez",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "WalterMart Makati",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:makati"
+   ]
+  },
+  {
+   "name": "WalterMart North EDSA",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "WalterMart Sucat",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:paranaque"
+   ]
+  },
+  {
+   "name": "Z Square Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Zabarte Town Center",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:caloocan"
+   ]
+  },
+  {
+   "name": "Alabang Town Center",
+   "aliases": [
+    "ATC"
+   ],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:muntinlupa"
+   ]
+  },
+  {
+   "name": "Alabang West Parade",
+   "aliases": [],
+   "tags": [
+    "op:megaworld",
+    "metro",
+    "city:las-pinas"
+   ]
+  },
+  {
+   "name": "Arcovia Parade",
+   "aliases": [],
+   "tags": [
+    "op:megaworld",
+    "metro",
+    "city:pasig"
+   ]
+  },
+  {
+   "name": "Ayala Malls Arca South",
+   "aliases": [
+    "Ayala Arca South"
+   ],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:taguig"
+   ]
+  },
+  {
+   "name": "Ayala Malls Circuit",
+   "aliases": [
+    "Circuit Makati",
+    "Ayala Circuit"
+   ],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:makati"
+   ]
+  },
+  {
+   "name": "Ayala Malls Cloverleaf",
+   "aliases": [
+    "Ayala Cloverleaf"
+   ],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Ayala Malls Feliz",
+   "aliases": [
+    "Ayala Feliz"
+   ],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:pasig"
+   ]
+  },
+  {
+   "name": "Ayala Malls Marikina",
+   "aliases": [
+    "Ayala Marikina"
+   ],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:marikina"
+   ]
+  },
+  {
+   "name": "Ayala Malls South Park",
+   "aliases": [
+    "Ayala South Park"
+   ],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:muntinlupa"
+   ]
+  },
+  {
+   "name": "Ayala Malls The 30th",
+   "aliases": [
+    "The 30th",
+    "Ayala 30th"
+   ],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:pasig"
+   ]
+  },
+  {
+   "name": "Ayala Malls Vertis North",
+   "aliases": [
+    "Vertis North",
+    "Ayala Vertis"
+   ],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Bonifacio High Street",
+   "aliases": [
+    "BHS",
+    "High Street"
+   ],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:taguig"
+   ]
+  },
+  {
+   "name": "Central Square",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:taguig"
+   ]
+  },
+  {
+   "name": "Century City Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:makati"
+   ]
+  },
+  {
+   "name": "Commercenter",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:muntinlupa"
+   ]
+  },
+  {
+   "name": "Eastwood Mall",
+   "aliases": [
+    "Eastwood"
+   ],
+   "tags": [
+    "op:megaworld",
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Estancia Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:pasig"
+   ]
+  },
+  {
+   "name": "Eton Centris",
+   "aliases": [
+    "Centris",
+    "Centris Walk"
+   ],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Evia Lifestyle Center",
+   "aliases": [],
+   "tags": [
+    "op:vista",
+    "metro",
+    "city:las-pinas"
+   ]
+  },
+  {
+   "name": "Fairview Terraces",
+   "aliases": [],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Floriad Lifestyle",
+   "aliases": [],
+   "tags": [
+    "op:vista",
+    "metro",
+    "city:las-pinas"
+   ]
+  },
+  {
+   "name": "Forbes Town Center",
+   "aliases": [],
+   "tags": [
+    "op:megaworld",
+    "metro",
+    "city:taguig"
+   ]
+  },
+  {
+   "name": "Greenhills Shopping Center",
+   "aliases": [
+    "Greenhills",
+    "Greenhills Mall",
+    "Greenhills Shopping Center"
+   ],
+   "tags": [
+    "metro",
+    "city:san-juan"
+   ]
+  },
+  {
+   "name": "Industria Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Lucky Chinatown",
+   "aliases": [
+    "Lucky Chinatown Mall"
+   ],
+   "tags": [
+    "op:megaworld",
+    "metro",
+    "city:manila"
+   ]
+  },
+  {
+   "name": "Market! Market!",
+   "aliases": [
+    "Market Market"
+   ],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:taguig"
+   ]
+  },
+  {
+   "name": "Met Live",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:pasay"
+   ]
+  },
+  {
+   "name": "Mitsukoshi BGC",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:taguig"
+   ]
+  },
+  {
+   "name": "Newport Mall",
+   "aliases": [],
+   "tags": [
+    "op:megaworld",
+    "metro",
+    "city:pasay"
+   ]
+  },
+  {
+   "name": "Opus Mall",
+   "aliases": [],
+   "tags": [
+    "op:robinsons",
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Power Plant Mall",
+   "aliases": [
+    "Rockwell",
+    "Powerplant Mall",
+    "Power Plant"
+   ],
+   "tags": [
+    "metro",
+    "city:makati"
+   ]
+  },
+  {
+   "name": "Robinsons Magnolia",
+   "aliases": [
+    "Magnolia"
+   ],
+   "tags": [
+    "op:robinsons",
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Santolan Town Plaza",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:san-juan"
+   ]
+  },
+  {
+   "name": "Shangri-La Plaza",
+   "aliases": [
+    "Shang",
+    "Shangri-La Mall",
+    "Shangri-La Plaza Mall"
+   ],
+   "tags": [
+    "metro",
+    "city:mandaluyong"
+   ]
+  },
+  {
+   "name": "SM Araneta City",
+   "aliases": [
+    "SM Cubao",
+    "SM Araneta"
+   ],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "SM Aura",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:taguig"
+   ]
+  },
+  {
+   "name": "SM Makati",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:makati"
+   ]
+  },
+  {
+   "name": "The Grove by Rockwell",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:pasig"
+   ]
+  },
+  {
+   "name": "The Village Square Alabang",
+   "aliases": [],
+   "tags": [
+    "op:megaworld",
+    "metro",
+    "city:las-pinas"
+   ]
+  },
+  {
+   "name": "Tuscany at McKinley Hill",
+   "aliases": [],
+   "tags": [
+    "op:megaworld",
+    "metro",
+    "city:taguig"
+   ]
+  },
+  {
+   "name": "TriNoma",
+   "aliases": [
+    "Trinoma Mall"
+   ],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "UP Town Center",
+   "aliases": [
+    "UPTC",
+    "U.P. Town Center",
+    "UP Town"
+   ],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Uptown Mall",
+   "aliases": [],
+   "tags": [
+    "op:megaworld",
+    "metro",
+    "city:taguig"
+   ]
+  },
+  {
+   "name": "Venice Grand Canal",
+   "aliases": [
+    "Venice Grand Canal Mall",
+    "Venice Mall"
+   ],
+   "tags": [
+    "op:megaworld",
+    "metro",
+    "city:taguig"
+   ]
+  },
+  {
+   "name": "Blue Bay Walk",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:pasay"
+   ]
+  },
+  {
+   "name": "Blue Wave Mall Marikina",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:marikina"
+   ]
+  },
+  {
+   "name": "Eastwood CityWalk",
+   "aliases": [],
+   "tags": [
+    "op:megaworld",
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "Forum South Global",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:taguig"
+   ]
+  },
+  {
+   "name": "Lakefront Boardwalk",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:muntinlupa"
+   ]
+  },
+  {
+   "name": "Madison Square Greenhills",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:san-juan"
+   ]
+  },
+  {
+   "name": "Metrowalk",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:pasig"
+   ]
+  },
+  {
+   "name": "Molito",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:muntinlupa"
+   ]
+  },
+  {
+   "name": "Paseo de Magallanes",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:makati"
+   ]
+  },
+  {
+   "name": "Pioneer Center",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:pasig"
+   ]
+  },
+  {
+   "name": "Silver City",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:pasig"
+   ]
+  },
+  {
+   "name": "SM by the Bay",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:pasay"
+   ]
+  },
+  {
+   "name": "Tiendesitas",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:pasig"
+   ]
+  },
+  {
+   "name": "Ayala Malls One Ayala",
+   "aliases": [
+    "One Ayala"
+   ],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:makati"
+   ]
+  },
+  {
+   "name": "Fame Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:mandaluyong"
+   ]
+  },
+  {
+   "name": "Serendra Piazza",
+   "aliases": [],
+   "tags": [
+    "op:ayala",
+    "metro",
+    "city:taguig"
+   ]
+  },
+  {
+   "name": "S Maison",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:pasay"
+   ]
+  },
+  {
+   "name": "The Podium",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:mandaluyong"
+   ]
+  },
+  {
+   "name": "The Shops at Okada Manila",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:paranaque"
+   ]
+  },
+  {
+   "name": "168 Shopping Mall",
+   "aliases": [
+    "168",
+    "168 Mall"
+   ],
+   "tags": [
+    "metro",
+    "city:manila"
+   ]
+  },
+  {
+   "name": "11/88 Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:manila"
+   ]
+  },
+  {
+   "name": "999 Shopping Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:manila"
+   ]
+  },
+  {
+   "name": "Baclaran Supermall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:pasay"
+   ]
+  },
+  {
+   "name": "SM Quiapo",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:manila"
+   ]
+  },
+  {
+   "name": "St. Francis Square Mall",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:mandaluyong"
+   ]
+  },
+  {
+   "name": "Parklinks",
+   "aliases": [],
+   "tags": [
+    "metro",
+    "city:quezon-city"
+   ]
+  },
+  {
+   "name": "SM Harrison Park",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:manila"
+   ]
+  },
+  {
+   "name": "SM City Cebu",
+   "aliases": [
+    "SM Cebu"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:cebu-city"
+   ]
+  },
+  {
+   "name": "SM City Bacoor",
+   "aliases": [
+    "SM Bacoor"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:bacoor"
+   ]
+  },
+  {
+   "name": "SM City Iloilo",
+   "aliases": [
+    "SM Iloilo"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:iloilo-city"
+   ]
+  },
+  {
+   "name": "SM City Pampanga",
+   "aliases": [
+    "SM Pampanga"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:san-fernando"
+   ]
+  },
+  {
+   "name": "SM City Davao",
+   "aliases": [
+    "SM Davao"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:davao-city"
+   ]
+  },
+  {
+   "name": "SM City CDO Uptown",
+   "aliases": [
+    "SM CDO Uptown"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:cagayan-de-oro"
+   ]
+  },
+  {
+   "name": "SM City Lucena",
+   "aliases": [
+    "SM Lucena"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:lucena"
+   ]
+  },
+  {
+   "name": "SM City Baguio",
+   "aliases": [
+    "SM Baguio"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:baguio"
+   ]
+  },
+  {
+   "name": "SM City Marilao",
+   "aliases": [
+    "SM Marilao"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:marilao"
+   ]
+  },
+  {
+   "name": "SM City Dasmariñas",
+   "aliases": [
+    "SM Dasmariñas"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:dasmarinas"
+   ]
+  },
+  {
+   "name": "SM City Batangas",
+   "aliases": [
+    "SM Batangas"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:batangas-city"
+   ]
+  },
+  {
+   "name": "SM City Molino",
+   "aliases": [
+    "SM Molino"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:bacoor"
+   ]
+  },
+  {
+   "name": "SM City Santa Rosa",
+   "aliases": [
+    "SM Santa Rosa"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:santa-rosa"
+   ]
+  },
+  {
+   "name": "SM City Clark",
+   "aliases": [
+    "SM Clark"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:angeles"
+   ]
+  },
+  {
+   "name": "SM City Lipa",
+   "aliases": [
+    "SM Lipa"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:lipa"
+   ]
+  },
+  {
+   "name": "SM City Bacolod",
+   "aliases": [
+    "SM Bacolod"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:bacolod"
+   ]
+  },
+  {
+   "name": "SM City Taytay",
+   "aliases": [
+    "SM Taytay"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:taytay"
+   ]
+  },
+  {
+   "name": "SM City Rosales",
+   "aliases": [
+    "SM Rosales"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:rosales"
+   ]
+  },
+  {
+   "name": "SM City Baliwag",
+   "aliases": [
+    "SM Baliwag"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:baliuag"
+   ]
+  },
+  {
+   "name": "SM City Naga",
+   "aliases": [
+    "SM Naga"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:naga"
+   ]
+  },
+  {
+   "name": "SM City Rosario",
+   "aliases": [
+    "SM Rosario"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:rosario"
+   ]
+  },
+  {
+   "name": "SM City Tarlac",
+   "aliases": [
+    "SM Tarlac"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:tarlac-city"
+   ]
+  },
+  {
+   "name": "SM City San Pablo",
+   "aliases": [
+    "SM San Pablo"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:san-pablo"
+   ]
+  },
+  {
+   "name": "SM City Calamba",
+   "aliases": [
+    "SM Calamba"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:calamba"
+   ]
+  },
+  {
+   "name": "SM City Masinag",
+   "aliases": [
+    "SM Masinag"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:antipolo"
+   ]
+  },
+  {
+   "name": "SM City Olongapo Downtown",
+   "aliases": [
+    "SM Olongapo Downtown"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:olongapo"
+   ]
+  },
+  {
+   "name": "SM City Consolacion",
+   "aliases": [
+    "SM Consolacion"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:consolacion"
+   ]
+  },
+  {
+   "name": "SM City San Fernando Downtown",
+   "aliases": [
+    "SM San Fernando Downtown"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:san-fernando"
+   ]
+  },
+  {
+   "name": "SM City General Santos",
+   "aliases": [
+    "SM General Santos"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:general-santos"
+   ]
+  },
+  {
+   "name": "SM Lanang",
+   "aliases": [
+    "SM Lanang Premier"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:davao-city"
+   ]
+  },
+  {
+   "name": "SM City Cauayan",
+   "aliases": [
+    "SM Cauayan"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:cauayan"
+   ]
+  },
+  {
+   "name": "SM Center Angono",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:angono"
+   ]
+  },
+  {
+   "name": "SM Megacenter Cabanatuan",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:cabanatuan"
+   ]
+  },
+  {
+   "name": "SM City San Mateo",
+   "aliases": [
+    "SM San Mateo"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:san-mateo"
+   ]
+  },
+  {
+   "name": "SM City Cabanatuan",
+   "aliases": [
+    "SM Cabanatuan"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:cabanatuan"
+   ]
+  },
+  {
+   "name": "SM Seaside City",
+   "aliases": [
+    "SM Seaside",
+    "SM Seaside Cebu"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:cebu-city"
+   ]
+  },
+  {
+   "name": "SM City San Jose del Monte",
+   "aliases": [
+    "SM San Jose del Monte"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:san-jose-del-monte"
+   ]
+  },
+  {
+   "name": "SM City Trece Martires",
+   "aliases": [
+    "SM Trece Martires"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:trece-martires"
+   ]
+  },
+  {
+   "name": "SM CDO Downtown",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:cagayan-de-oro"
+   ]
+  },
+  {
+   "name": "SM Center Antipolo Downtown",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:antipolo"
+   ]
+  },
+  {
+   "name": "SM City Puerto Princesa",
+   "aliases": [
+    "SM Puerto Princesa"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:puerto-princesa"
+   ]
+  },
+  {
+   "name": "SM Center Tuguegarao Downtown",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:tuguegarao"
+   ]
+  },
+  {
+   "name": "SM Center Pulilan",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:pulilan"
+   ]
+  },
+  {
+   "name": "SM Center Lemery",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:lemery"
+   ]
+  },
+  {
+   "name": "SM Center Imus",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:imus"
+   ]
+  },
+  {
+   "name": "SM City Urdaneta Central",
+   "aliases": [
+    "SM Urdaneta Central"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:urdaneta"
+   ]
+  },
+  {
+   "name": "SM City Telabastagan",
+   "aliases": [
+    "SM Telabastagan"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:san-fernando"
+   ]
+  },
+  {
+   "name": "SM City Legazpi",
+   "aliases": [
+    "SM Legazpi"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:legazpi"
+   ]
+  },
+  {
+   "name": "SM Center Ormoc",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:ormoc"
+   ]
+  },
+  {
+   "name": "SM City Olongapo Central",
+   "aliases": [
+    "SM Olongapo Central"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:olongapo"
+   ]
+  },
+  {
+   "name": "SM Center Dagupan",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:dagupan"
+   ]
+  },
+  {
+   "name": "SM City Butuan",
+   "aliases": [
+    "SM Butuan"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:butuan"
+   ]
+  },
+  {
+   "name": "SM City Mindpro",
+   "aliases": [
+    "SM Mindpro"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:zamboanga-city"
+   ]
+  },
+  {
+   "name": "SM City Daet",
+   "aliases": [
+    "SM Daet"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:daet"
+   ]
+  },
+  {
+   "name": "SM City Roxas",
+   "aliases": [
+    "SM Roxas"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:roxas-city"
+   ]
+  },
+  {
+   "name": "SM City Tanza",
+   "aliases": [
+    "SM Tanza"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:tanza"
+   ]
+  },
+  {
+   "name": "SM City Sorsogon",
+   "aliases": [
+    "SM Sorsogon"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:sorsogon-city"
+   ]
+  },
+  {
+   "name": "SM City Tuguegarao",
+   "aliases": [
+    "SM Tuguegarao"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:tuguegarao"
+   ]
+  },
+  {
+   "name": "SM City Bataan",
+   "aliases": [
+    "SM Bataan"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:balanga"
+   ]
+  },
+  {
+   "name": "SM Center San Pedro",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:san-pedro"
+   ]
+  },
+  {
+   "name": "SM City Santo Tomas",
+   "aliases": [
+    "SM Santo Tomas"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:santo-tomas"
+   ]
+  },
+  {
+   "name": "SM J Mall",
+   "aliases": [
+    "J Mall",
+    "SM Jmall"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:mandaue"
+   ]
+  },
+  {
+   "name": "SM City Laoag",
+   "aliases": [
+    "SM Laoag"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:laoag"
+   ]
+  },
+  {
+   "name": "SM City La Union",
+   "aliases": [
+    "SM La Union"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:san-fernando"
+   ]
+  },
+  {
+   "name": "SM City Zamboanga",
+   "aliases": [
+    "SM Zamboanga"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:zamboanga-city"
+   ]
+  },
+  {
+   "name": "SM Delgado",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:iloilo-city"
+   ]
+  },
+  {
+   "name": "SM Nuvali",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:santa-rosa"
+   ]
+  },
+  {
+   "name": "SM City General Trias",
+   "aliases": [
+    "SM General Trias"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:general-trias"
+   ]
+  },
+  {
+   "name": "SM City Tagum",
+   "aliases": [
+    "SM Tagum"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:tagum"
+   ]
+  },
+  {
+   "name": "SM City Iligan",
+   "aliases": [
+    "SM Iligan"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:iligan"
+   ]
+  },
+  {
+   "name": "SM City Tagbilaran",
+   "aliases": [
+    "SM Tagbilaran"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:tagbilaran"
+   ]
+  },
+  {
+   "name": "SM City Koronadal",
+   "aliases": [
+    "SM Koronadal"
+   ],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:koronadal"
+   ]
+  },
+  {
+   "name": "SM Malolos",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:malolos"
+   ]
+  },
+  {
+   "name": "SM Carmona",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "provincial",
+    "city:carmona"
+   ]
+  },
+  {
+   "name": "SM Pasay",
+   "aliases": [],
+   "tags": [
+    "op:sm",
+    "metro",
+    "city:pasay"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "mall-metro-any",
+   "prompt": "Name a shopping mall in Metro Manila.",
+   "tags": [
+    "metro"
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "id": "mall-sm-any",
+   "prompt": "Name an SM mall (any branch in the Philippines).",
+   "tags": [
+    "op:sm"
+   ],
+   "difficulty": "easy"
+  },
+  {
+   "id": "mall-sm-provincial",
+   "prompt": "Name an SM mall outside Metro Manila.",
+   "tags": [
+    "op:sm",
+    "provincial"
+   ]
+  },
+  {
+   "id": "mall-ayala",
+   "prompt": "Name an Ayala mall in Metro Manila.",
+   "tags": [
+    "op:ayala"
+   ]
+  },
+  {
+   "id": "mall-robinsons",
+   "prompt": "Name a Robinsons mall in Metro Manila.",
+   "tags": [
+    "op:robinsons"
+   ]
+  },
+  {
+   "id": "mall-megaworld",
+   "prompt": "Name a Megaworld mall or lifestyle center.",
+   "tags": [
+    "op:megaworld"
+   ]
+  },
+  {
+   "id": "mall-quezon-city",
+   "prompt": "Name a mall in Quezon City.",
+   "tags": [
+    "city:quezon-city"
+   ]
+  },
+  {
+   "id": "mall-makati",
+   "prompt": "Name a mall in Makati.",
+   "tags": [
+    "city:makati"
+   ]
+  },
+  {
+   "id": "mall-pasig",
+   "prompt": "Name a mall in Pasig.",
+   "tags": [
+    "city:pasig"
+   ]
+  },
+  {
+   "id": "mall-taguig",
+   "prompt": "Name a mall in Taguig (including BGC).",
+   "tags": [
+    "city:taguig"
+   ]
+  },
+  {
+   "id": "mall-manila",
+   "prompt": "Name a mall in the City of Manila.",
+   "tags": [
+    "city:manila"
+   ]
+  },
+  {
+   "id": "mall-pasay",
+   "prompt": "Name a mall in Pasay.",
+   "tags": [
+    "city:pasay"
+   ]
+  },
+  {
+   "id": "mall-mandaluyong",
+   "prompt": "Name a mall in Mandaluyong.",
+   "tags": [
+    "city:mandaluyong"
+   ]
+  },
+  {
+   "id": "mall-las-pinas",
+   "prompt": "Name a mall in Las Piñas.",
+   "tags": [
+    "city:las-pinas"
+   ]
+  },
+  {
+   "id": "mall-paranaque",
+   "prompt": "Name a mall in Parañaque.",
+   "tags": [
+    "city:paranaque"
+   ]
+  },
+  {
+   "id": "mall-muntinlupa",
+   "prompt": "Name a mall in Muntinlupa.",
+   "tags": [
+    "city:muntinlupa"
+   ]
+  }
+ ]
+}

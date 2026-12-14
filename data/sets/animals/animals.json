@@ -1,0 +1,536 @@
+{
+ "id": "animal",
+ "category": "animals",
+ "sources": [
+  {
+   "title": "Chinese zodiac (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chinese_zodiac",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Wildlife of the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fauna_of_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Philippine eagle (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Philippine_eagle",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Philippine tarsier (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Philippine_tarsier",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Tamaraw (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tamaraw",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Carabao (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Carabao",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Philippine mouse-deer (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Philippine_mouse-deer",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Whale shark (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Whale_shark",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Philippine crocodile (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Philippine_crocodile",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Red-vented cockatoo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Red-vented_cockatoo",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Visayan warty pig (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Visayan_warty_pig",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Binturong (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Binturong",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Philippine flying lemur (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Philippine_flying_lemur",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Philippine pangolin (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Philippine_pangolin",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Dugong (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dugong",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Philippine deer (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Philippine_deer",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Calamian deer (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Calamian_deer",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Rufous hornbill (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rufous_hornbill",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Philippine forest turtle (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Philippine_forest_turtle",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Gray's monitor (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gray%27s_monitor",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Luzon bleeding-heart (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Luzon_bleeding-heart",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Sardinella tawilis (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sardinella_tawilis",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Pandaka pygmaea (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pandaka_pygmaea",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Eurasian tree sparrow (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Eurasian_tree_sparrow",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Milkfish (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Milkfish",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Calayan rail (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Calayan_rail",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Bushy-tailed cloud rat (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bushy-tailed_cloud_rat",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Visayan spotted deer (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Visayan_spotted_deer",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Philippine duck (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Philippine_duck",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "items": [
+  {
+   "name": "Rat",
+   "aliases": [
+    "Daga"
+   ],
+   "tags": [
+    "czodiac"
+   ]
+  },
+  {
+   "name": "Ox",
+   "aliases": [
+    "Baka",
+    "Cow",
+    "Bull"
+   ],
+   "tags": [
+    "czodiac"
+   ]
+  },
+  {
+   "name": "Tiger",
+   "aliases": [
+    "Tigre"
+   ],
+   "tags": [
+    "czodiac"
+   ]
+  },
+  {
+   "name": "Rabbit",
+   "aliases": [
+    "Kuneho",
+    "Hare"
+   ],
+   "tags": [
+    "czodiac"
+   ]
+  },
+  {
+   "name": "Dragon",
+   "aliases": [],
+   "tags": [
+    "czodiac"
+   ]
+  },
+  {
+   "name": "Snake",
+   "aliases": [
+    "Ahas"
+   ],
+   "tags": [
+    "czodiac"
+   ]
+  },
+  {
+   "name": "Horse",
+   "aliases": [
+    "Kabayo"
+   ],
+   "tags": [
+    "czodiac"
+   ]
+  },
+  {
+   "name": "Goat",
+   "aliases": [
+    "Kambing",
+    "Sheep",
+    "Ram"
+   ],
+   "tags": [
+    "czodiac"
+   ]
+  },
+  {
+   "name": "Monkey",
+   "aliases": [
+    "Unggoy",
+    "Matsing"
+   ],
+   "tags": [
+    "czodiac"
+   ]
+  },
+  {
+   "name": "Rooster",
+   "aliases": [
+    "Manok",
+    "Chicken"
+   ],
+   "tags": [
+    "czodiac"
+   ]
+  },
+  {
+   "name": "Dog",
+   "aliases": [
+    "Aso"
+   ],
+   "tags": [
+    "czodiac"
+   ]
+  },
+  {
+   "name": "Pig",
+   "aliases": [
+    "Baboy",
+    "Boar"
+   ],
+   "tags": [
+    "czodiac"
+   ]
+  },
+  {
+   "name": "Philippine eagle",
+   "aliases": [
+    "Haribon",
+    "Monkey-eating eagle",
+    "Agila"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Philippine tarsier",
+   "aliases": [
+    "Tarsier",
+    "Mamag"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Tamaraw",
+   "aliases": [
+    "Mindoro dwarf buffalo"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Carabao",
+   "aliases": [
+    "Kalabaw",
+    "Water buffalo"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Philippine mouse-deer",
+   "aliases": [
+    "Pilandok",
+    "Mouse deer"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Whale shark",
+   "aliases": [
+    "Butanding"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Philippine crocodile",
+   "aliases": [
+    "Mindoro crocodile",
+    "Buwaya"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Philippine cockatoo",
+   "aliases": [
+    "Katala",
+    "Red-vented cockatoo"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Visayan warty pig",
+   "aliases": [
+    "Baboy damo"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Palawan bearcat",
+   "aliases": [
+    "Binturong",
+    "Bearcat"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Philippine flying lemur",
+   "aliases": [
+    "Colugo",
+    "Kagwang",
+    "Flying lemur"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Philippine pangolin",
+   "aliases": [
+    "Palawan pangolin",
+    "Pangolin",
+    "Balintong"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Dugong",
+   "aliases": [
+    "Sea cow",
+    "Duyong"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Philippine deer",
+   "aliases": [
+    "Philippine sambar",
+    "Usa"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Calamian deer",
+   "aliases": [],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Rufous hornbill",
+   "aliases": [
+    "Kalaw",
+    "Philippine hornbill"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Philippine forest turtle",
+   "aliases": [],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Gray's monitor",
+   "aliases": [
+    "Butaan"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Bleeding-heart dove",
+   "aliases": [
+    "Luzon bleeding-heart"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Tawilis",
+   "aliases": [
+    "Sardinella tawilis"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Pandaka pygmaea",
+   "aliases": [
+    "Dwarf pygmy goby",
+    "Philippine goby"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Maya",
+   "aliases": [
+    "Eurasian tree sparrow",
+    "Chestnut munia"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Milkfish",
+   "aliases": [
+    "Bangus"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Calayan rail",
+   "aliases": [],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Philippine cloud rat",
+   "aliases": [
+    "Cloud rat",
+    "Bushy-tailed cloud rat"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Visayan spotted deer",
+   "aliases": [
+    "Philippine spotted deer"
+   ],
+   "tags": [
+    "ph-wildlife"
+   ]
+  },
+  {
+   "name": "Philippine duck",
+   "aliases": [],
+   "tags": [
+    "ph-wildlife"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "chinese-zodiac",
+   "prompt": "Name an animal of the Chinese zodiac.",
+   "tags": [
+    "czodiac"
+   ]
+  },
+  {
+   "id": "ph-wildlife",
+   "prompt": "Name an animal native to the Philippines (common or Filipino name).",
+   "tags": [
+    "ph-wildlife"
+   ]
+  }
+ ]
+}

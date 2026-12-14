@@ -1,0 +1,2022 @@
+{
+ "id": "dog-breed",
+ "category": "animals",
+ "sources": [
+  {
+   "title": "List of dog breeds (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/List_of_dog_breeds",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "items": [
+  {
+   "name": "Affenpinscher",
+   "aliases": []
+  },
+  {
+   "name": "Afghan Hound",
+   "aliases": []
+  },
+  {
+   "name": "Africanis",
+   "aliases": []
+  },
+  {
+   "name": "Aidi",
+   "aliases": []
+  },
+  {
+   "name": "Airedale Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Akbash",
+   "aliases": []
+  },
+  {
+   "name": "Akita",
+   "aliases": []
+  },
+  {
+   "name": "Aksaray Malaklisi",
+   "aliases": []
+  },
+  {
+   "name": "Alano Español",
+   "aliases": []
+  },
+  {
+   "name": "Alapaha Blue Blood Bulldog",
+   "aliases": []
+  },
+  {
+   "name": "Alaskan Husky",
+   "aliases": []
+  },
+  {
+   "name": "Alaskan Klee Kai",
+   "aliases": []
+  },
+  {
+   "name": "Alaskan Malamute",
+   "aliases": [
+    "Malamute"
+   ]
+  },
+  {
+   "name": "Alopekis",
+   "aliases": []
+  },
+  {
+   "name": "Alpine Dachsbracke",
+   "aliases": []
+  },
+  {
+   "name": "American Bulldog",
+   "aliases": []
+  },
+  {
+   "name": "American Bully",
+   "aliases": []
+  },
+  {
+   "name": "American Cocker Spaniel",
+   "aliases": []
+  },
+  {
+   "name": "American English Coonhound",
+   "aliases": []
+  },
+  {
+   "name": "American Eskimo Dog",
+   "aliases": []
+  },
+  {
+   "name": "American Foxhound",
+   "aliases": []
+  },
+  {
+   "name": "American Hairless Terrier",
+   "aliases": []
+  },
+  {
+   "name": "American Leopard Hound",
+   "aliases": []
+  },
+  {
+   "name": "American Pit Bull Terrier",
+   "aliases": [
+    "Pitbull",
+    "Pit Bull"
+   ]
+  },
+  {
+   "name": "American Staffordshire Terrier",
+   "aliases": []
+  },
+  {
+   "name": "American Water Spaniel",
+   "aliases": []
+  },
+  {
+   "name": "Andalusian Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Appenzeller Sennenhund",
+   "aliases": []
+  },
+  {
+   "name": "Ariège Pointer",
+   "aliases": []
+  },
+  {
+   "name": "Ariégeois",
+   "aliases": []
+  },
+  {
+   "name": "Argentine Pila",
+   "aliases": []
+  },
+  {
+   "name": "Armant",
+   "aliases": []
+  },
+  {
+   "name": "Armenian Gampr",
+   "aliases": []
+  },
+  {
+   "name": "Artois Hound",
+   "aliases": []
+  },
+  {
+   "name": "Askal",
+   "aliases": [
+    "Aspin",
+    "Asong Pinoy"
+   ]
+  },
+  {
+   "name": "Australian Cattle Dog",
+   "aliases": []
+  },
+  {
+   "name": "Australian Kelpie",
+   "aliases": []
+  },
+  {
+   "name": "Australian Shepherd",
+   "aliases": []
+  },
+  {
+   "name": "Australian Silky Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Australian Stumpy Tail Cattle Dog",
+   "aliases": []
+  },
+  {
+   "name": "Australian Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Austrian Black and Tan Hound",
+   "aliases": []
+  },
+  {
+   "name": "Austrian Pinscher",
+   "aliases": []
+  },
+  {
+   "name": "Azawakh",
+   "aliases": []
+  },
+  {
+   "name": "Bakharwal",
+   "aliases": []
+  },
+  {
+   "name": "Banjara Hound",
+   "aliases": []
+  },
+  {
+   "name": "Bankhar Dog",
+   "aliases": []
+  },
+  {
+   "name": "Barbet",
+   "aliases": []
+  },
+  {
+   "name": "Basenji",
+   "aliases": []
+  },
+  {
+   "name": "Basque Shepherd Dog",
+   "aliases": []
+  },
+  {
+   "name": "Basset Artésien Normand",
+   "aliases": []
+  },
+  {
+   "name": "Basset Bleu de Gascogne",
+   "aliases": []
+  },
+  {
+   "name": "Basset Fauve de Bretagne",
+   "aliases": []
+  },
+  {
+   "name": "Basset Hound",
+   "aliases": []
+  },
+  {
+   "name": "Bavarian Mountain Hound",
+   "aliases": []
+  },
+  {
+   "name": "Beagle",
+   "aliases": []
+  },
+  {
+   "name": "Beagle-Harrier",
+   "aliases": []
+  },
+  {
+   "name": "Bearded Collie",
+   "aliases": []
+  },
+  {
+   "name": "Beauceron",
+   "aliases": []
+  },
+  {
+   "name": "Bedlington Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Belgian Shepherd",
+   "aliases": []
+  },
+  {
+   "name": "Bergamasco Shepherd Dog",
+   "aliases": []
+  },
+  {
+   "name": "Berger Picard",
+   "aliases": []
+  },
+  {
+   "name": "Bernese Mountain Dog",
+   "aliases": []
+  },
+  {
+   "name": "Bichon Frisé",
+   "aliases": [
+    "Bichon"
+   ]
+  },
+  {
+   "name": "Biewer Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Billy",
+   "aliases": []
+  },
+  {
+   "name": "Black and Tan Coonhound",
+   "aliases": []
+  },
+  {
+   "name": "Black Norwegian Elkhound",
+   "aliases": []
+  },
+  {
+   "name": "Black Russian Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Black Mouth Cur",
+   "aliases": []
+  },
+  {
+   "name": "Bloodhound",
+   "aliases": []
+  },
+  {
+   "name": "Blue Lacy",
+   "aliases": []
+  },
+  {
+   "name": "Blue Picardy Spaniel",
+   "aliases": []
+  },
+  {
+   "name": "Bluetick Coonhound",
+   "aliases": []
+  },
+  {
+   "name": "Boerboel",
+   "aliases": []
+  },
+  {
+   "name": "Bohemian Shepherd",
+   "aliases": []
+  },
+  {
+   "name": "Bohemian Spotted Dog",
+   "aliases": []
+  },
+  {
+   "name": "Bolognese",
+   "aliases": []
+  },
+  {
+   "name": "Bolonka",
+   "aliases": []
+  },
+  {
+   "name": "Border Collie",
+   "aliases": []
+  },
+  {
+   "name": "Border Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Borzoi",
+   "aliases": []
+  },
+  {
+   "name": "Boston Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Bouvier des Ardennes",
+   "aliases": []
+  },
+  {
+   "name": "Bouvier des Flandres",
+   "aliases": []
+  },
+  {
+   "name": "Boxer",
+   "aliases": []
+  },
+  {
+   "name": "Boykin Spaniel",
+   "aliases": []
+  },
+  {
+   "name": "Bracco Italiano",
+   "aliases": []
+  },
+  {
+   "name": "Braque d'Auvergne",
+   "aliases": []
+  },
+  {
+   "name": "Braque du Bourbonnais",
+   "aliases": []
+  },
+  {
+   "name": "Braque Français",
+   "aliases": []
+  },
+  {
+   "name": "Braque Saint-Germain",
+   "aliases": []
+  },
+  {
+   "name": "Brazilian Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Briard",
+   "aliases": []
+  },
+  {
+   "name": "Briquet de Provence",
+   "aliases": []
+  },
+  {
+   "name": "Briquet Griffon Vendéen",
+   "aliases": []
+  },
+  {
+   "name": "Brittany",
+   "aliases": []
+  },
+  {
+   "name": "Broholmer",
+   "aliases": []
+  },
+  {
+   "name": "Bruno Jura Hound",
+   "aliases": []
+  },
+  {
+   "name": "Bucovina Shepherd Dog",
+   "aliases": []
+  },
+  {
+   "name": "Bulgarian Hound",
+   "aliases": []
+  },
+  {
+   "name": "Bulgarian Scenthound",
+   "aliases": []
+  },
+  {
+   "name": "Bull Arab",
+   "aliases": []
+  },
+  {
+   "name": "Bull Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Bulldog",
+   "aliases": [
+    "English Bulldog",
+    "British Bulldog"
+   ]
+  },
+  {
+   "name": "Bullmastiff",
+   "aliases": []
+  },
+  {
+   "name": "Bully Kutta",
+   "aliases": []
+  },
+  {
+   "name": "Burgos Pointer",
+   "aliases": []
+  },
+  {
+   "name": "Ca Mè Mallorquí",
+   "aliases": []
+  },
+  {
+   "name": "Ca de Bou",
+   "aliases": []
+  },
+  {
+   "name": "Ca de Conills",
+   "aliases": []
+  },
+  {
+   "name": "Ca Rater Mallorquí",
+   "aliases": []
+  },
+  {
+   "name": "Cairn Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Calupoh",
+   "aliases": []
+  },
+  {
+   "name": "Campeiro Bulldog",
+   "aliases": []
+  },
+  {
+   "name": "Can de Chira",
+   "aliases": []
+  },
+  {
+   "name": "Can de Palleiro",
+   "aliases": []
+  },
+  {
+   "name": "Canaan Dog",
+   "aliases": []
+  },
+  {
+   "name": "Canadian Eskimo Dog",
+   "aliases": []
+  },
+  {
+   "name": "Cane Corso",
+   "aliases": []
+  },
+  {
+   "name": "Cane di Oropa",
+   "aliases": []
+  },
+  {
+   "name": "Cane Paratore",
+   "aliases": []
+  },
+  {
+   "name": "Cantabrian Water Dog",
+   "aliases": []
+  },
+  {
+   "name": "Cão de Gado Transmontano",
+   "aliases": []
+  },
+  {
+   "name": "Cardigan Welsh Corgi",
+   "aliases": [
+    "Corgi"
+   ]
+  },
+  {
+   "name": "Carea Leonés",
+   "aliases": []
+  },
+  {
+   "name": "Carolina Dog",
+   "aliases": []
+  },
+  {
+   "name": "Carpathian Shepherd Dog",
+   "aliases": []
+  },
+  {
+   "name": "Castro Laboreiro Dog",
+   "aliases": []
+  },
+  {
+   "name": "Catahoula Leopard Dog",
+   "aliases": []
+  },
+  {
+   "name": "Catalan Sheepdog",
+   "aliases": []
+  },
+  {
+   "name": "Caucasian Shepherd Dog",
+   "aliases": []
+  },
+  {
+   "name": "Cavalier King Charles Spaniel",
+   "aliases": [
+    "Cavalier"
+   ]
+  },
+  {
+   "name": "Central Asian Shepherd Dog",
+   "aliases": []
+  },
+  {
+   "name": "Český Fousek",
+   "aliases": []
+  },
+  {
+   "name": "Cesky Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Chesapeake Bay Retriever",
+   "aliases": []
+  },
+  {
+   "name": "Chien Français Blanc et Noir",
+   "aliases": []
+  },
+  {
+   "name": "Chien Français Blanc et Orange",
+   "aliases": []
+  },
+  {
+   "name": "Chien Français Tricolore",
+   "aliases": []
+  },
+  {
+   "name": "Chihuahua",
+   "aliases": []
+  },
+  {
+   "name": "Chilean Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Chinese Crested Dog",
+   "aliases": []
+  },
+  {
+   "name": "Chinook",
+   "aliases": []
+  },
+  {
+   "name": "Chippiparai",
+   "aliases": []
+  },
+  {
+   "name": "Chongqing",
+   "aliases": []
+  },
+  {
+   "name": "Chortai",
+   "aliases": []
+  },
+  {
+   "name": "Chow Chow",
+   "aliases": [
+    "Chow"
+   ]
+  },
+  {
+   "name": "Chukotka sled dog",
+   "aliases": []
+  },
+  {
+   "name": "Cimarrón Uruguayo",
+   "aliases": []
+  },
+  {
+   "name": "Cirneco dell'Etna",
+   "aliases": []
+  },
+  {
+   "name": "Clumber Spaniel",
+   "aliases": []
+  },
+  {
+   "name": "Colombian Fino Hound",
+   "aliases": []
+  },
+  {
+   "name": "Continental bulldog",
+   "aliases": []
+  },
+  {
+   "name": "Continental Toy Spaniel",
+   "aliases": []
+  },
+  {
+   "name": "Corsican Dog",
+   "aliases": []
+  },
+  {
+   "name": "Coton de Tulear",
+   "aliases": []
+  },
+  {
+   "name": "Cretan Hound",
+   "aliases": []
+  },
+  {
+   "name": "Croatian Sheepdog",
+   "aliases": []
+  },
+  {
+   "name": "Curly-coated Retriever",
+   "aliases": []
+  },
+  {
+   "name": "Czechoslovakian Wolfdog",
+   "aliases": []
+  },
+  {
+   "name": "Dachshund",
+   "aliases": [
+    "Wiener dog",
+    "Sausage dog"
+   ]
+  },
+  {
+   "name": "Dalmatian",
+   "aliases": []
+  },
+  {
+   "name": "Dandie Dinmont Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Danish Spitz",
+   "aliases": []
+  },
+  {
+   "name": "Danish–Swedish Farmdog",
+   "aliases": []
+  },
+  {
+   "name": "Denmark Feist",
+   "aliases": []
+  },
+  {
+   "name": "Dikkulak",
+   "aliases": []
+  },
+  {
+   "name": "Dingo",
+   "aliases": []
+  },
+  {
+   "name": "Dobermann",
+   "aliases": [
+    "Doberman",
+    "Doberman Pinscher"
+   ]
+  },
+  {
+   "name": "Dogo Argentino",
+   "aliases": []
+  },
+  {
+   "name": "Dogo Sardesco",
+   "aliases": []
+  },
+  {
+   "name": "Dogue Brasileiro",
+   "aliases": []
+  },
+  {
+   "name": "Dogue de Bordeaux",
+   "aliases": []
+  },
+  {
+   "name": "Donggyeongi",
+   "aliases": []
+  },
+  {
+   "name": "Drentse Patrijshond",
+   "aliases": []
+  },
+  {
+   "name": "Drever",
+   "aliases": []
+  },
+  {
+   "name": "Dunker",
+   "aliases": []
+  },
+  {
+   "name": "Dutch Shepherd",
+   "aliases": []
+  },
+  {
+   "name": "Dutch Smoushond",
+   "aliases": []
+  },
+  {
+   "name": "East Siberian Laika",
+   "aliases": []
+  },
+  {
+   "name": "East European Shepherd",
+   "aliases": []
+  },
+  {
+   "name": "Ecuadorian Hairless Dog",
+   "aliases": []
+  },
+  {
+   "name": "English Cocker Spaniel",
+   "aliases": []
+  },
+  {
+   "name": "English Foxhound",
+   "aliases": []
+  },
+  {
+   "name": "English Mastiff",
+   "aliases": []
+  },
+  {
+   "name": "English Setter",
+   "aliases": []
+  },
+  {
+   "name": "English Shepherd",
+   "aliases": []
+  },
+  {
+   "name": "English Springer Spaniel",
+   "aliases": []
+  },
+  {
+   "name": "English Toy Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Entlebucher Mountain Dog",
+   "aliases": []
+  },
+  {
+   "name": "Erbi Txakur",
+   "aliases": []
+  },
+  {
+   "name": "Estonian Hound",
+   "aliases": []
+  },
+  {
+   "name": "Estrela Mountain Dog",
+   "aliases": []
+  },
+  {
+   "name": "Eurasier",
+   "aliases": []
+  },
+  {
+   "name": "Field Spaniel",
+   "aliases": []
+  },
+  {
+   "name": "Fila Brasileiro",
+   "aliases": []
+  },
+  {
+   "name": "Finnish Hound",
+   "aliases": []
+  },
+  {
+   "name": "Finnish Lapphund",
+   "aliases": []
+  },
+  {
+   "name": "Finnish Spitz",
+   "aliases": []
+  },
+  {
+   "name": "Flat-coated Retriever",
+   "aliases": []
+  },
+  {
+   "name": "French Bulldog",
+   "aliases": []
+  },
+  {
+   "name": "French Spaniel",
+   "aliases": []
+  },
+  {
+   "name": "Galgo Español",
+   "aliases": []
+  },
+  {
+   "name": "Gascon Saintongeois",
+   "aliases": []
+  },
+  {
+   "name": "Gaucho sheepdog",
+   "aliases": []
+  },
+  {
+   "name": "Georgian Shepherd",
+   "aliases": []
+  },
+  {
+   "name": "German Hound",
+   "aliases": []
+  },
+  {
+   "name": "German Longhaired Pointer",
+   "aliases": []
+  },
+  {
+   "name": "German Pinscher",
+   "aliases": []
+  },
+  {
+   "name": "German Roughhaired Pointer",
+   "aliases": []
+  },
+  {
+   "name": "German Shepherd",
+   "aliases": [
+    "GSD",
+    "German Shepherd Dog",
+    "Alsatian"
+   ]
+  },
+  {
+   "name": "German Shorthaired Pointer",
+   "aliases": []
+  },
+  {
+   "name": "German Spaniel",
+   "aliases": []
+  },
+  {
+   "name": "German Spitz",
+   "aliases": []
+  },
+  {
+   "name": "German Wirehaired Pointer",
+   "aliases": []
+  },
+  {
+   "name": "Giant Schnauzer",
+   "aliases": []
+  },
+  {
+   "name": "Glen of Imaal Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Golden Retriever",
+   "aliases": [
+    "Golden"
+   ]
+  },
+  {
+   "name": "Gończy Polski",
+   "aliases": []
+  },
+  {
+   "name": "Gordon Setter",
+   "aliases": []
+  },
+  {
+   "name": "Grand Basset Griffon Vendéen",
+   "aliases": []
+  },
+  {
+   "name": "Grand Bleu de Gascogne",
+   "aliases": []
+  },
+  {
+   "name": "Grand Griffon Vendéen",
+   "aliases": []
+  },
+  {
+   "name": "Great Dane",
+   "aliases": []
+  },
+  {
+   "name": "Greater Swiss Mountain Dog",
+   "aliases": []
+  },
+  {
+   "name": "Greek Harehound",
+   "aliases": []
+  },
+  {
+   "name": "Greek Shepherd",
+   "aliases": []
+  },
+  {
+   "name": "Greenland Dog",
+   "aliases": []
+  },
+  {
+   "name": "Greyhound",
+   "aliases": []
+  },
+  {
+   "name": "Griffon Bleu de Gascogne",
+   "aliases": []
+  },
+  {
+   "name": "Griffon Bruxellois",
+   "aliases": []
+  },
+  {
+   "name": "Griffon Fauve de Bretagne",
+   "aliases": []
+  },
+  {
+   "name": "Griffon Nivernais",
+   "aliases": []
+  },
+  {
+   "name": "Gull Dong",
+   "aliases": []
+  },
+  {
+   "name": "Gull Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Hällefors Elkhound",
+   "aliases": []
+  },
+  {
+   "name": "Halden Hound",
+   "aliases": []
+  },
+  {
+   "name": "Hamiltonstövare",
+   "aliases": []
+  },
+  {
+   "name": "Hanover Hound",
+   "aliases": []
+  },
+  {
+   "name": "Harrier",
+   "aliases": []
+  },
+  {
+   "name": "Havanese",
+   "aliases": []
+  },
+  {
+   "name": "Himalayan Sheepdog",
+   "aliases": []
+  },
+  {
+   "name": "Hmong bobtail dog",
+   "aliases": []
+  },
+  {
+   "name": "Hokkaido",
+   "aliases": []
+  },
+  {
+   "name": "Hovawart",
+   "aliases": []
+  },
+  {
+   "name": "Huntaway",
+   "aliases": []
+  },
+  {
+   "name": "Hygen Hound",
+   "aliases": []
+  },
+  {
+   "name": "Ibizan Hound",
+   "aliases": []
+  },
+  {
+   "name": "Icelandic Sheepdog",
+   "aliases": []
+  },
+  {
+   "name": "Indian pariah dog",
+   "aliases": []
+  },
+  {
+   "name": "Indian Spitz",
+   "aliases": []
+  },
+  {
+   "name": "Irish Red and White Setter",
+   "aliases": []
+  },
+  {
+   "name": "Irish Setter",
+   "aliases": []
+  },
+  {
+   "name": "Irish Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Irish Water Spaniel",
+   "aliases": []
+  },
+  {
+   "name": "Irish Wolfhound",
+   "aliases": []
+  },
+  {
+   "name": "Istrian Coarse-haired Hound",
+   "aliases": []
+  },
+  {
+   "name": "Istrian Shorthaired Hound",
+   "aliases": []
+  },
+  {
+   "name": "Italian Greyhound",
+   "aliases": []
+  },
+  {
+   "name": "Jack Russell Terrier",
+   "aliases": [
+    "Jack Russell"
+   ]
+  },
+  {
+   "name": "Jagdterrier",
+   "aliases": []
+  },
+  {
+   "name": "Jämthund",
+   "aliases": []
+  },
+  {
+   "name": "Japanese Chin",
+   "aliases": []
+  },
+  {
+   "name": "Japanese Spitz",
+   "aliases": []
+  },
+  {
+   "name": "Japanese Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Jeju",
+   "aliases": []
+  },
+  {
+   "name": "Jindo",
+   "aliases": []
+  },
+  {
+   "name": "Jonangi",
+   "aliases": []
+  },
+  {
+   "name": "Kai Ken",
+   "aliases": []
+  },
+  {
+   "name": "Kaikadi",
+   "aliases": []
+  },
+  {
+   "name": "Kamchatka Sled Dog",
+   "aliases": []
+  },
+  {
+   "name": "Kangal Shepherd Dog",
+   "aliases": []
+  },
+  {
+   "name": "Kanni",
+   "aliases": []
+  },
+  {
+   "name": "Karakachan",
+   "aliases": []
+  },
+  {
+   "name": "Karelian Bear Dog",
+   "aliases": []
+  },
+  {
+   "name": "Karelo-Finnish Laika",
+   "aliases": []
+  },
+  {
+   "name": "Kars",
+   "aliases": []
+  },
+  {
+   "name": "Karst Shepherd",
+   "aliases": []
+  },
+  {
+   "name": "Kazakh Tazy",
+   "aliases": []
+  },
+  {
+   "name": "Keeshond",
+   "aliases": []
+  },
+  {
+   "name": "Kerry Beagle",
+   "aliases": []
+  },
+  {
+   "name": "Kerry Blue Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Khala",
+   "aliases": []
+  },
+  {
+   "name": "King Charles Spaniel",
+   "aliases": []
+  },
+  {
+   "name": "King Shepherd",
+   "aliases": []
+  },
+  {
+   "name": "Kintamani",
+   "aliases": []
+  },
+  {
+   "name": "Kishu",
+   "aliases": []
+  },
+  {
+   "name": "Kokoni",
+   "aliases": []
+  },
+  {
+   "name": "Kombai",
+   "aliases": []
+  },
+  {
+   "name": "Komondor",
+   "aliases": []
+  },
+  {
+   "name": "Kooikerhondje",
+   "aliases": []
+  },
+  {
+   "name": "Koolie",
+   "aliases": []
+  },
+  {
+   "name": "Kromfohrländer",
+   "aliases": []
+  },
+  {
+   "name": "Kuchi",
+   "aliases": []
+  },
+  {
+   "name": "Kunming",
+   "aliases": []
+  },
+  {
+   "name": "Kurdish Mastiff",
+   "aliases": []
+  },
+  {
+   "name": "Kuvasz",
+   "aliases": []
+  },
+  {
+   "name": "Labrador Retriever",
+   "aliases": [
+    "Labrador",
+    "Lab"
+   ]
+  },
+  {
+   "name": "Lagotto Romagnolo",
+   "aliases": []
+  },
+  {
+   "name": "Lakeland Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Lancashire Heeler",
+   "aliases": []
+  },
+  {
+   "name": "Landseer",
+   "aliases": []
+  },
+  {
+   "name": "Lapponian Herder",
+   "aliases": []
+  },
+  {
+   "name": "Large Münsterländer",
+   "aliases": []
+  },
+  {
+   "name": "Leonberger",
+   "aliases": []
+  },
+  {
+   "name": "Levriero Sardo",
+   "aliases": []
+  },
+  {
+   "name": "Lhasa Apso",
+   "aliases": []
+  },
+  {
+   "name": "Lithuanian Hound",
+   "aliases": []
+  },
+  {
+   "name": "Löwchen",
+   "aliases": []
+  },
+  {
+   "name": "Lucas Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Lupo Italiano",
+   "aliases": []
+  },
+  {
+   "name": "Macedonian Shepherd Dog",
+   "aliases": []
+  },
+  {
+   "name": "Mackenzie River Husky",
+   "aliases": []
+  },
+  {
+   "name": "Magyar Agár",
+   "aliases": []
+  },
+  {
+   "name": "Mahratta Hound",
+   "aliases": []
+  },
+  {
+   "name": "Majorca Shepherd Dog",
+   "aliases": []
+  },
+  {
+   "name": "Maltese",
+   "aliases": []
+  },
+  {
+   "name": "Manchester Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Markiesje",
+   "aliases": []
+  },
+  {
+   "name": "Maremmano-Abruzzese Sheepdog",
+   "aliases": []
+  },
+  {
+   "name": "McNab",
+   "aliases": []
+  },
+  {
+   "name": "Mi-Ki",
+   "aliases": []
+  },
+  {
+   "name": "Miniature American Shepherd",
+   "aliases": []
+  },
+  {
+   "name": "Miniature Bull Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Miniature Fox Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Miniature Pinscher",
+   "aliases": []
+  },
+  {
+   "name": "Miniature Schnauzer",
+   "aliases": []
+  },
+  {
+   "name": "Molossus of Epirus",
+   "aliases": []
+  },
+  {
+   "name": "Montenegrin Mountain Hound",
+   "aliases": []
+  },
+  {
+   "name": "Moscow Watchdog",
+   "aliases": []
+  },
+  {
+   "name": "Mountain Cur",
+   "aliases": []
+  },
+  {
+   "name": "Mountain Feist",
+   "aliases": []
+  },
+  {
+   "name": "Mudhol Hound",
+   "aliases": []
+  },
+  {
+   "name": "Mudi",
+   "aliases": []
+  },
+  {
+   "name": "Neapolitan Mastiff",
+   "aliases": []
+  },
+  {
+   "name": "New Guinea singing dog",
+   "aliases": []
+  },
+  {
+   "name": "New Zealand Heading Dog",
+   "aliases": []
+  },
+  {
+   "name": "Newfoundland",
+   "aliases": []
+  },
+  {
+   "name": "Norfolk Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Norrbottenspets",
+   "aliases": []
+  },
+  {
+   "name": "Northern Inuit Dog",
+   "aliases": []
+  },
+  {
+   "name": "Norwegian Buhund",
+   "aliases": []
+  },
+  {
+   "name": "Norwegian Elkhound",
+   "aliases": []
+  },
+  {
+   "name": "Norwegian Lundehund",
+   "aliases": []
+  },
+  {
+   "name": "Norwich Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Nova Scotia Duck Tolling Retriever",
+   "aliases": []
+  },
+  {
+   "name": "Old Danish Pointer",
+   "aliases": []
+  },
+  {
+   "name": "Old English Sheepdog",
+   "aliases": []
+  },
+  {
+   "name": "Olde English Bulldogge",
+   "aliases": []
+  },
+  {
+   "name": "Otterhound",
+   "aliases": []
+  },
+  {
+   "name": "Pachón Navarro",
+   "aliases": []
+  },
+  {
+   "name": "Pampas Deerhound",
+   "aliases": []
+  },
+  {
+   "name": "Parson Russell Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Patagonian Sheepdog",
+   "aliases": []
+  },
+  {
+   "name": "Patterdale Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Pekingese",
+   "aliases": []
+  },
+  {
+   "name": "Pembroke Welsh Corgi",
+   "aliases": [
+    "Welsh Corgi"
+   ]
+  },
+  {
+   "name": "Perro Majorero",
+   "aliases": []
+  },
+  {
+   "name": "Peruvian Hairless Dog",
+   "aliases": []
+  },
+  {
+   "name": "Petit Basset Griffon Vendéen",
+   "aliases": []
+  },
+  {
+   "name": "Petit Bleu de Gascogne",
+   "aliases": []
+  },
+  {
+   "name": "Pharaoh Hound",
+   "aliases": []
+  },
+  {
+   "name": "Philippine forest dog",
+   "aliases": []
+  },
+  {
+   "name": "Phu Quoc Ridgeback",
+   "aliases": []
+  },
+  {
+   "name": "Picardy Spaniel",
+   "aliases": []
+  },
+  {
+   "name": "Plummer Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Plott Hound",
+   "aliases": []
+  },
+  {
+   "name": "Podenco Andaluz",
+   "aliases": []
+  },
+  {
+   "name": "Podenco Canario",
+   "aliases": []
+  },
+  {
+   "name": "Podenco Valenciano",
+   "aliases": []
+  },
+  {
+   "name": "Pointer",
+   "aliases": []
+  },
+  {
+   "name": "Poitevin",
+   "aliases": []
+  },
+  {
+   "name": "Polish Greyhound",
+   "aliases": []
+  },
+  {
+   "name": "Polish Hound",
+   "aliases": []
+  },
+  {
+   "name": "Polish Lowland Sheepdog",
+   "aliases": []
+  },
+  {
+   "name": "Pomeranian",
+   "aliases": [
+    "Pom"
+   ]
+  },
+  {
+   "name": "Pont-Audemer Spaniel",
+   "aliases": []
+  },
+  {
+   "name": "Poodle",
+   "aliases": []
+  },
+  {
+   "name": "Porcelaine",
+   "aliases": []
+  },
+  {
+   "name": "Portuguese Podengo",
+   "aliases": []
+  },
+  {
+   "name": "Portuguese Pointer",
+   "aliases": []
+  },
+  {
+   "name": "Portuguese Sheepdog",
+   "aliases": []
+  },
+  {
+   "name": "Portuguese Water Dog",
+   "aliases": []
+  },
+  {
+   "name": "Posavac Hound",
+   "aliases": []
+  },
+  {
+   "name": "Pražský Krysařík",
+   "aliases": []
+  },
+  {
+   "name": "Presa Canario",
+   "aliases": []
+  },
+  {
+   "name": "Pudelpointer",
+   "aliases": []
+  },
+  {
+   "name": "Pug",
+   "aliases": []
+  },
+  {
+   "name": "Puli",
+   "aliases": []
+  },
+  {
+   "name": "Pumi",
+   "aliases": []
+  },
+  {
+   "name": "Pungsan",
+   "aliases": []
+  },
+  {
+   "name": "Pyrenean Mastiff",
+   "aliases": []
+  },
+  {
+   "name": "Pyrenean Mountain Dog",
+   "aliases": [
+    "Great Pyrenees"
+   ]
+  },
+  {
+   "name": "Pyrenean Sheepdog",
+   "aliases": []
+  },
+  {
+   "name": "Rafeiro do Alentejo",
+   "aliases": []
+  },
+  {
+   "name": "Rajapalayam",
+   "aliases": []
+  },
+  {
+   "name": "Rampur Greyhound",
+   "aliases": []
+  },
+  {
+   "name": "Rat Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Ratonero Murciano",
+   "aliases": []
+  },
+  {
+   "name": "Redbone Coonhound",
+   "aliases": []
+  },
+  {
+   "name": "Rhodesian Ridgeback",
+   "aliases": []
+  },
+  {
+   "name": "Romanian Mioritic Shepherd Dog",
+   "aliases": []
+  },
+  {
+   "name": "Romanian Raven Shepherd Dog",
+   "aliases": []
+  },
+  {
+   "name": "Rottweiler",
+   "aliases": []
+  },
+  {
+   "name": "Rough Collie",
+   "aliases": []
+  },
+  {
+   "name": "Russian Spaniel",
+   "aliases": []
+  },
+  {
+   "name": "Russkiy Toy",
+   "aliases": []
+  },
+  {
+   "name": "Russo-European Laika",
+   "aliases": []
+  },
+  {
+   "name": "Ryukyu",
+   "aliases": []
+  },
+  {
+   "name": "Saarloos Wolfdog",
+   "aliases": []
+  },
+  {
+   "name": "Sabueso Español",
+   "aliases": []
+  },
+  {
+   "name": "Saint Miguel Cattle Dog",
+   "aliases": []
+  },
+  {
+   "name": "Saluki",
+   "aliases": []
+  },
+  {
+   "name": "Samoyed",
+   "aliases": []
+  },
+  {
+   "name": "Sapsali",
+   "aliases": []
+  },
+  {
+   "name": "Šarplaninac",
+   "aliases": []
+  },
+  {
+   "name": "Schapendoes",
+   "aliases": []
+  },
+  {
+   "name": "Schipperke",
+   "aliases": []
+  },
+  {
+   "name": "Schnauzer",
+   "aliases": []
+  },
+  {
+   "name": "Scottish Deerhound",
+   "aliases": []
+  },
+  {
+   "name": "Scottish Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Sealyham Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Segugio Italiano",
+   "aliases": []
+  },
+  {
+   "name": "Serbian Hound",
+   "aliases": []
+  },
+  {
+   "name": "Shar Pei",
+   "aliases": []
+  },
+  {
+   "name": "Shetland Sheepdog",
+   "aliases": []
+  },
+  {
+   "name": "Shiba Inu",
+   "aliases": []
+  },
+  {
+   "name": "Shih Tzu",
+   "aliases": [
+    "Shitzu",
+    "Shih-tzu"
+   ]
+  },
+  {
+   "name": "Shikoku",
+   "aliases": []
+  },
+  {
+   "name": "Shiloh Shepherd",
+   "aliases": []
+  },
+  {
+   "name": "Siberian Husky",
+   "aliases": [
+    "Husky"
+   ]
+  },
+  {
+   "name": "Silken Windhound",
+   "aliases": []
+  },
+  {
+   "name": "Skye Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Sloughi",
+   "aliases": []
+  },
+  {
+   "name": "Slovak Cuvac",
+   "aliases": []
+  },
+  {
+   "name": "Small Münsterländer",
+   "aliases": []
+  },
+  {
+   "name": "Smooth Collie",
+   "aliases": []
+  },
+  {
+   "name": "Smooth Fox Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Soft-coated Wheaten Terrier",
+   "aliases": []
+  },
+  {
+   "name": "South Russian Ovcharka",
+   "aliases": []
+  },
+  {
+   "name": "Spanish Mastiff",
+   "aliases": []
+  },
+  {
+   "name": "Spanish Water Dog",
+   "aliases": []
+  },
+  {
+   "name": "Spinone Italiano",
+   "aliases": []
+  },
+  {
+   "name": "St. Bernard",
+   "aliases": [
+    "Saint Bernard"
+   ]
+  },
+  {
+   "name": "Stabyhoun",
+   "aliases": []
+  },
+  {
+   "name": "Staffordshire Bull Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Standard Schnauzer",
+   "aliases": []
+  },
+  {
+   "name": "Sussex Spaniel",
+   "aliases": []
+  },
+  {
+   "name": "Swedish Lapphund",
+   "aliases": []
+  },
+  {
+   "name": "Swedish Vallhund",
+   "aliases": []
+  },
+  {
+   "name": "Taigan",
+   "aliases": []
+  },
+  {
+   "name": "Taiwan Dog",
+   "aliases": []
+  },
+  {
+   "name": "Tamaskan Dog",
+   "aliases": []
+  },
+  {
+   "name": "Thai Bangkaew Dog",
+   "aliases": []
+  },
+  {
+   "name": "Thai Ridgeback",
+   "aliases": []
+  },
+  {
+   "name": "Tibetan Mastiff",
+   "aliases": []
+  },
+  {
+   "name": "Tibetan Spaniel",
+   "aliases": []
+  },
+  {
+   "name": "Tibetan Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Tornjak",
+   "aliases": []
+  },
+  {
+   "name": "Tosa",
+   "aliases": []
+  },
+  {
+   "name": "Toy Fox Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Toy Manchester Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Transylvanian Hound",
+   "aliases": []
+  },
+  {
+   "name": "Treeing Walker Coonhound",
+   "aliases": []
+  },
+  {
+   "name": "Tyrolean Hound",
+   "aliases": []
+  },
+  {
+   "name": "Vizsla",
+   "aliases": []
+  },
+  {
+   "name": "Volpino Italiano",
+   "aliases": []
+  },
+  {
+   "name": "Weimaraner",
+   "aliases": []
+  },
+  {
+   "name": "Welsh Sheepdog",
+   "aliases": []
+  },
+  {
+   "name": "Welsh Springer Spaniel",
+   "aliases": []
+  },
+  {
+   "name": "Welsh Terrier",
+   "aliases": []
+  },
+  {
+   "name": "West Highland White Terrier",
+   "aliases": []
+  },
+  {
+   "name": "West Siberian Laika",
+   "aliases": []
+  },
+  {
+   "name": "Westphalian Dachsbracke",
+   "aliases": []
+  },
+  {
+   "name": "Wetterhoun",
+   "aliases": []
+  },
+  {
+   "name": "Whippet",
+   "aliases": []
+  },
+  {
+   "name": "White Shepherd",
+   "aliases": []
+  },
+  {
+   "name": "White Swiss Shepherd Dog",
+   "aliases": []
+  },
+  {
+   "name": "Wire Fox Terrier",
+   "aliases": []
+  },
+  {
+   "name": "Wirehaired Pointing Griffon",
+   "aliases": []
+  },
+  {
+   "name": "Wirehaired Vizsla",
+   "aliases": []
+  },
+  {
+   "name": "Xiasi Dog",
+   "aliases": []
+  },
+  {
+   "name": "Xoloitzcuintle",
+   "aliases": [
+    "Xolo",
+    "Mexican Hairless"
+   ]
+  },
+  {
+   "name": "Yakutian Laika",
+   "aliases": []
+  },
+  {
+   "name": "Yorkshire Terrier",
+   "aliases": [
+    "Yorkie"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "dog-breed-any",
+   "prompt": "Name a dog breed.",
+   "difficulty": "easy"
+  }
+ ]
+}

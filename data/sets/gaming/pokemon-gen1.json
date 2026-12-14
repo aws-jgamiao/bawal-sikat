@@ -1,0 +1,787 @@
+{
+ "id": "pokemon",
+ "category": "gaming",
+ "sources": [
+  {
+   "title": "Pokédex, Kanto region #001–#151 (pokemon.com)",
+   "url": "https://www.pokemon.com/us/pokedex",
+   "license": "Facts (names are trademarks of Nintendo/Game Freak, used descriptively)"
+  }
+ ],
+ "items": [
+  {
+   "name": "Bulbasaur",
+   "key": "dex-001",
+   "aliases": []
+  },
+  {
+   "name": "Ivysaur",
+   "key": "dex-002",
+   "aliases": []
+  },
+  {
+   "name": "Venusaur",
+   "key": "dex-003",
+   "aliases": []
+  },
+  {
+   "name": "Charmander",
+   "key": "dex-004",
+   "aliases": []
+  },
+  {
+   "name": "Charmeleon",
+   "key": "dex-005",
+   "aliases": []
+  },
+  {
+   "name": "Charizard",
+   "key": "dex-006",
+   "aliases": []
+  },
+  {
+   "name": "Squirtle",
+   "key": "dex-007",
+   "aliases": []
+  },
+  {
+   "name": "Wartortle",
+   "key": "dex-008",
+   "aliases": []
+  },
+  {
+   "name": "Blastoise",
+   "key": "dex-009",
+   "aliases": []
+  },
+  {
+   "name": "Caterpie",
+   "key": "dex-010",
+   "aliases": []
+  },
+  {
+   "name": "Metapod",
+   "key": "dex-011",
+   "aliases": []
+  },
+  {
+   "name": "Butterfree",
+   "key": "dex-012",
+   "aliases": []
+  },
+  {
+   "name": "Weedle",
+   "key": "dex-013",
+   "aliases": []
+  },
+  {
+   "name": "Kakuna",
+   "key": "dex-014",
+   "aliases": []
+  },
+  {
+   "name": "Beedrill",
+   "key": "dex-015",
+   "aliases": []
+  },
+  {
+   "name": "Pidgey",
+   "key": "dex-016",
+   "aliases": []
+  },
+  {
+   "name": "Pidgeotto",
+   "key": "dex-017",
+   "aliases": []
+  },
+  {
+   "name": "Pidgeot",
+   "key": "dex-018",
+   "aliases": []
+  },
+  {
+   "name": "Rattata",
+   "key": "dex-019",
+   "aliases": []
+  },
+  {
+   "name": "Raticate",
+   "key": "dex-020",
+   "aliases": []
+  },
+  {
+   "name": "Spearow",
+   "key": "dex-021",
+   "aliases": []
+  },
+  {
+   "name": "Fearow",
+   "key": "dex-022",
+   "aliases": []
+  },
+  {
+   "name": "Ekans",
+   "key": "dex-023",
+   "aliases": []
+  },
+  {
+   "name": "Arbok",
+   "key": "dex-024",
+   "aliases": []
+  },
+  {
+   "name": "Pikachu",
+   "key": "dex-025",
+   "aliases": []
+  },
+  {
+   "name": "Raichu",
+   "key": "dex-026",
+   "aliases": []
+  },
+  {
+   "name": "Sandshrew",
+   "key": "dex-027",
+   "aliases": []
+  },
+  {
+   "name": "Sandslash",
+   "key": "dex-028",
+   "aliases": []
+  },
+  {
+   "name": "Nidoran♀",
+   "key": "dex-029",
+   "aliases": [
+    "Nidoran female",
+    "Nidoran F"
+   ]
+  },
+  {
+   "name": "Nidorina",
+   "key": "dex-030",
+   "aliases": []
+  },
+  {
+   "name": "Nidoqueen",
+   "key": "dex-031",
+   "aliases": []
+  },
+  {
+   "name": "Nidoran♂",
+   "key": "dex-032",
+   "aliases": [
+    "Nidoran male",
+    "Nidoran M",
+    "Nidoran"
+   ]
+  },
+  {
+   "name": "Nidorino",
+   "key": "dex-033",
+   "aliases": []
+  },
+  {
+   "name": "Nidoking",
+   "key": "dex-034",
+   "aliases": []
+  },
+  {
+   "name": "Clefairy",
+   "key": "dex-035",
+   "aliases": []
+  },
+  {
+   "name": "Clefable",
+   "key": "dex-036",
+   "aliases": []
+  },
+  {
+   "name": "Vulpix",
+   "key": "dex-037",
+   "aliases": []
+  },
+  {
+   "name": "Ninetales",
+   "key": "dex-038",
+   "aliases": []
+  },
+  {
+   "name": "Jigglypuff",
+   "key": "dex-039",
+   "aliases": []
+  },
+  {
+   "name": "Wigglytuff",
+   "key": "dex-040",
+   "aliases": []
+  },
+  {
+   "name": "Zubat",
+   "key": "dex-041",
+   "aliases": []
+  },
+  {
+   "name": "Golbat",
+   "key": "dex-042",
+   "aliases": []
+  },
+  {
+   "name": "Oddish",
+   "key": "dex-043",
+   "aliases": []
+  },
+  {
+   "name": "Gloom",
+   "key": "dex-044",
+   "aliases": []
+  },
+  {
+   "name": "Vileplume",
+   "key": "dex-045",
+   "aliases": []
+  },
+  {
+   "name": "Paras",
+   "key": "dex-046",
+   "aliases": []
+  },
+  {
+   "name": "Parasect",
+   "key": "dex-047",
+   "aliases": []
+  },
+  {
+   "name": "Venonat",
+   "key": "dex-048",
+   "aliases": []
+  },
+  {
+   "name": "Venomoth",
+   "key": "dex-049",
+   "aliases": []
+  },
+  {
+   "name": "Diglett",
+   "key": "dex-050",
+   "aliases": []
+  },
+  {
+   "name": "Dugtrio",
+   "key": "dex-051",
+   "aliases": []
+  },
+  {
+   "name": "Meowth",
+   "key": "dex-052",
+   "aliases": []
+  },
+  {
+   "name": "Persian",
+   "key": "dex-053",
+   "aliases": []
+  },
+  {
+   "name": "Psyduck",
+   "key": "dex-054",
+   "aliases": []
+  },
+  {
+   "name": "Golduck",
+   "key": "dex-055",
+   "aliases": []
+  },
+  {
+   "name": "Mankey",
+   "key": "dex-056",
+   "aliases": []
+  },
+  {
+   "name": "Primeape",
+   "key": "dex-057",
+   "aliases": []
+  },
+  {
+   "name": "Growlithe",
+   "key": "dex-058",
+   "aliases": []
+  },
+  {
+   "name": "Arcanine",
+   "key": "dex-059",
+   "aliases": []
+  },
+  {
+   "name": "Poliwag",
+   "key": "dex-060",
+   "aliases": []
+  },
+  {
+   "name": "Poliwhirl",
+   "key": "dex-061",
+   "aliases": []
+  },
+  {
+   "name": "Poliwrath",
+   "key": "dex-062",
+   "aliases": []
+  },
+  {
+   "name": "Abra",
+   "key": "dex-063",
+   "aliases": []
+  },
+  {
+   "name": "Kadabra",
+   "key": "dex-064",
+   "aliases": []
+  },
+  {
+   "name": "Alakazam",
+   "key": "dex-065",
+   "aliases": []
+  },
+  {
+   "name": "Machop",
+   "key": "dex-066",
+   "aliases": []
+  },
+  {
+   "name": "Machoke",
+   "key": "dex-067",
+   "aliases": []
+  },
+  {
+   "name": "Machamp",
+   "key": "dex-068",
+   "aliases": []
+  },
+  {
+   "name": "Bellsprout",
+   "key": "dex-069",
+   "aliases": []
+  },
+  {
+   "name": "Weepinbell",
+   "key": "dex-070",
+   "aliases": []
+  },
+  {
+   "name": "Victreebel",
+   "key": "dex-071",
+   "aliases": []
+  },
+  {
+   "name": "Tentacool",
+   "key": "dex-072",
+   "aliases": []
+  },
+  {
+   "name": "Tentacruel",
+   "key": "dex-073",
+   "aliases": []
+  },
+  {
+   "name": "Geodude",
+   "key": "dex-074",
+   "aliases": []
+  },
+  {
+   "name": "Graveler",
+   "key": "dex-075",
+   "aliases": []
+  },
+  {
+   "name": "Golem",
+   "key": "dex-076",
+   "aliases": []
+  },
+  {
+   "name": "Ponyta",
+   "key": "dex-077",
+   "aliases": []
+  },
+  {
+   "name": "Rapidash",
+   "key": "dex-078",
+   "aliases": []
+  },
+  {
+   "name": "Slowpoke",
+   "key": "dex-079",
+   "aliases": []
+  },
+  {
+   "name": "Slowbro",
+   "key": "dex-080",
+   "aliases": []
+  },
+  {
+   "name": "Magnemite",
+   "key": "dex-081",
+   "aliases": []
+  },
+  {
+   "name": "Magneton",
+   "key": "dex-082",
+   "aliases": []
+  },
+  {
+   "name": "Farfetch'd",
+   "key": "dex-083",
+   "aliases": [
+    "Farfetchd"
+   ]
+  },
+  {
+   "name": "Doduo",
+   "key": "dex-084",
+   "aliases": []
+  },
+  {
+   "name": "Dodrio",
+   "key": "dex-085",
+   "aliases": []
+  },
+  {
+   "name": "Seel",
+   "key": "dex-086",
+   "aliases": []
+  },
+  {
+   "name": "Dewgong",
+   "key": "dex-087",
+   "aliases": []
+  },
+  {
+   "name": "Grimer",
+   "key": "dex-088",
+   "aliases": []
+  },
+  {
+   "name": "Muk",
+   "key": "dex-089",
+   "aliases": []
+  },
+  {
+   "name": "Shellder",
+   "key": "dex-090",
+   "aliases": []
+  },
+  {
+   "name": "Cloyster",
+   "key": "dex-091",
+   "aliases": []
+  },
+  {
+   "name": "Gastly",
+   "key": "dex-092",
+   "aliases": []
+  },
+  {
+   "name": "Haunter",
+   "key": "dex-093",
+   "aliases": []
+  },
+  {
+   "name": "Gengar",
+   "key": "dex-094",
+   "aliases": []
+  },
+  {
+   "name": "Onix",
+   "key": "dex-095",
+   "aliases": []
+  },
+  {
+   "name": "Drowzee",
+   "key": "dex-096",
+   "aliases": []
+  },
+  {
+   "name": "Hypno",
+   "key": "dex-097",
+   "aliases": []
+  },
+  {
+   "name": "Krabby",
+   "key": "dex-098",
+   "aliases": []
+  },
+  {
+   "name": "Kingler",
+   "key": "dex-099",
+   "aliases": []
+  },
+  {
+   "name": "Voltorb",
+   "key": "dex-100",
+   "aliases": []
+  },
+  {
+   "name": "Electrode",
+   "key": "dex-101",
+   "aliases": []
+  },
+  {
+   "name": "Exeggcute",
+   "key": "dex-102",
+   "aliases": []
+  },
+  {
+   "name": "Exeggutor",
+   "key": "dex-103",
+   "aliases": []
+  },
+  {
+   "name": "Cubone",
+   "key": "dex-104",
+   "aliases": []
+  },
+  {
+   "name": "Marowak",
+   "key": "dex-105",
+   "aliases": []
+  },
+  {
+   "name": "Hitmonlee",
+   "key": "dex-106",
+   "aliases": []
+  },
+  {
+   "name": "Hitmonchan",
+   "key": "dex-107",
+   "aliases": []
+  },
+  {
+   "name": "Lickitung",
+   "key": "dex-108",
+   "aliases": []
+  },
+  {
+   "name": "Koffing",
+   "key": "dex-109",
+   "aliases": []
+  },
+  {
+   "name": "Weezing",
+   "key": "dex-110",
+   "aliases": []
+  },
+  {
+   "name": "Rhyhorn",
+   "key": "dex-111",
+   "aliases": []
+  },
+  {
+   "name": "Rhydon",
+   "key": "dex-112",
+   "aliases": []
+  },
+  {
+   "name": "Chansey",
+   "key": "dex-113",
+   "aliases": []
+  },
+  {
+   "name": "Tangela",
+   "key": "dex-114",
+   "aliases": []
+  },
+  {
+   "name": "Kangaskhan",
+   "key": "dex-115",
+   "aliases": []
+  },
+  {
+   "name": "Horsea",
+   "key": "dex-116",
+   "aliases": []
+  },
+  {
+   "name": "Seadra",
+   "key": "dex-117",
+   "aliases": []
+  },
+  {
+   "name": "Goldeen",
+   "key": "dex-118",
+   "aliases": []
+  },
+  {
+   "name": "Seaking",
+   "key": "dex-119",
+   "aliases": []
+  },
+  {
+   "name": "Staryu",
+   "key": "dex-120",
+   "aliases": []
+  },
+  {
+   "name": "Starmie",
+   "key": "dex-121",
+   "aliases": []
+  },
+  {
+   "name": "Mr. Mime",
+   "key": "dex-122",
+   "aliases": [
+    "Mr Mime",
+    "Mister Mime"
+   ]
+  },
+  {
+   "name": "Scyther",
+   "key": "dex-123",
+   "aliases": []
+  },
+  {
+   "name": "Jynx",
+   "key": "dex-124",
+   "aliases": []
+  },
+  {
+   "name": "Electabuzz",
+   "key": "dex-125",
+   "aliases": []
+  },
+  {
+   "name": "Magmar",
+   "key": "dex-126",
+   "aliases": []
+  },
+  {
+   "name": "Pinsir",
+   "key": "dex-127",
+   "aliases": []
+  },
+  {
+   "name": "Tauros",
+   "key": "dex-128",
+   "aliases": []
+  },
+  {
+   "name": "Magikarp",
+   "key": "dex-129",
+   "aliases": []
+  },
+  {
+   "name": "Gyarados",
+   "key": "dex-130",
+   "aliases": []
+  },
+  {
+   "name": "Lapras",
+   "key": "dex-131",
+   "aliases": []
+  },
+  {
+   "name": "Ditto",
+   "key": "dex-132",
+   "aliases": []
+  },
+  {
+   "name": "Eevee",
+   "key": "dex-133",
+   "aliases": []
+  },
+  {
+   "name": "Vaporeon",
+   "key": "dex-134",
+   "aliases": []
+  },
+  {
+   "name": "Jolteon",
+   "key": "dex-135",
+   "aliases": []
+  },
+  {
+   "name": "Flareon",
+   "key": "dex-136",
+   "aliases": []
+  },
+  {
+   "name": "Porygon",
+   "key": "dex-137",
+   "aliases": []
+  },
+  {
+   "name": "Omanyte",
+   "key": "dex-138",
+   "aliases": []
+  },
+  {
+   "name": "Omastar",
+   "key": "dex-139",
+   "aliases": []
+  },
+  {
+   "name": "Kabuto",
+   "key": "dex-140",
+   "aliases": []
+  },
+  {
+   "name": "Kabutops",
+   "key": "dex-141",
+   "aliases": []
+  },
+  {
+   "name": "Aerodactyl",
+   "key": "dex-142",
+   "aliases": []
+  },
+  {
+   "name": "Snorlax",
+   "key": "dex-143",
+   "aliases": []
+  },
+  {
+   "name": "Articuno",
+   "key": "dex-144",
+   "aliases": []
+  },
+  {
+   "name": "Zapdos",
+   "key": "dex-145",
+   "aliases": []
+  },
+  {
+   "name": "Moltres",
+   "key": "dex-146",
+   "aliases": []
+  },
+  {
+   "name": "Dratini",
+   "key": "dex-147",
+   "aliases": []
+  },
+  {
+   "name": "Dragonair",
+   "key": "dex-148",
+   "aliases": []
+  },
+  {
+   "name": "Dragonite",
+   "key": "dex-149",
+   "aliases": []
+  },
+  {
+   "name": "Mewtwo",
+   "key": "dex-150",
+   "aliases": []
+  },
+  {
+   "name": "Mew",
+   "key": "dex-151",
+   "aliases": []
+  }
+ ],
+ "questions": [
+  {
+   "id": "pokemon-gen1",
+   "prompt": "Name one of the original 151 Pokémon (Kanto).",
+   "difficulty": "easy"
+  }
+ ]
+}

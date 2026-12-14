@@ -1,0 +1,385 @@
+{
+ "id": "constellation",
+ "category": "science",
+ "sources": [
+  {
+   "title": "IAU: The Constellations",
+   "url": "https://www.iau.org/public/themes/constellations/",
+   "license": "Facts (public domain)"
+  }
+ ],
+ "items": [
+  {
+   "name": "Andromeda",
+   "aliases": []
+  },
+  {
+   "name": "Antlia",
+   "aliases": []
+  },
+  {
+   "name": "Apus",
+   "aliases": []
+  },
+  {
+   "name": "Aquarius",
+   "aliases": []
+  },
+  {
+   "name": "Aquila",
+   "aliases": []
+  },
+  {
+   "name": "Ara",
+   "aliases": []
+  },
+  {
+   "name": "Aries",
+   "aliases": []
+  },
+  {
+   "name": "Auriga",
+   "aliases": []
+  },
+  {
+   "name": "Boötes",
+   "aliases": []
+  },
+  {
+   "name": "Caelum",
+   "aliases": []
+  },
+  {
+   "name": "Camelopardalis",
+   "aliases": []
+  },
+  {
+   "name": "Cancer",
+   "aliases": []
+  },
+  {
+   "name": "Canes Venatici",
+   "aliases": []
+  },
+  {
+   "name": "Canis Major",
+   "aliases": []
+  },
+  {
+   "name": "Canis Minor",
+   "aliases": []
+  },
+  {
+   "name": "Capricornus",
+   "aliases": [
+    "Capricorn"
+   ]
+  },
+  {
+   "name": "Carina",
+   "aliases": []
+  },
+  {
+   "name": "Cassiopeia",
+   "aliases": []
+  },
+  {
+   "name": "Centaurus",
+   "aliases": []
+  },
+  {
+   "name": "Cepheus",
+   "aliases": []
+  },
+  {
+   "name": "Cetus",
+   "aliases": []
+  },
+  {
+   "name": "Chamaeleon",
+   "aliases": []
+  },
+  {
+   "name": "Circinus",
+   "aliases": []
+  },
+  {
+   "name": "Columba",
+   "aliases": []
+  },
+  {
+   "name": "Coma Berenices",
+   "aliases": []
+  },
+  {
+   "name": "Corona Australis",
+   "aliases": []
+  },
+  {
+   "name": "Corona Borealis",
+   "aliases": []
+  },
+  {
+   "name": "Corvus",
+   "aliases": []
+  },
+  {
+   "name": "Crater",
+   "aliases": []
+  },
+  {
+   "name": "Crux",
+   "aliases": [
+    "Southern Cross"
+   ]
+  },
+  {
+   "name": "Cygnus",
+   "aliases": []
+  },
+  {
+   "name": "Delphinus",
+   "aliases": []
+  },
+  {
+   "name": "Dorado",
+   "aliases": []
+  },
+  {
+   "name": "Draco",
+   "aliases": []
+  },
+  {
+   "name": "Equuleus",
+   "aliases": []
+  },
+  {
+   "name": "Eridanus",
+   "aliases": []
+  },
+  {
+   "name": "Fornax",
+   "aliases": []
+  },
+  {
+   "name": "Gemini",
+   "aliases": []
+  },
+  {
+   "name": "Grus",
+   "aliases": []
+  },
+  {
+   "name": "Hercules",
+   "aliases": []
+  },
+  {
+   "name": "Horologium",
+   "aliases": []
+  },
+  {
+   "name": "Hydra",
+   "aliases": []
+  },
+  {
+   "name": "Hydrus",
+   "aliases": []
+  },
+  {
+   "name": "Indus",
+   "aliases": []
+  },
+  {
+   "name": "Lacerta",
+   "aliases": []
+  },
+  {
+   "name": "Leo",
+   "aliases": []
+  },
+  {
+   "name": "Leo Minor",
+   "aliases": []
+  },
+  {
+   "name": "Lepus",
+   "aliases": []
+  },
+  {
+   "name": "Libra",
+   "aliases": []
+  },
+  {
+   "name": "Lupus",
+   "aliases": []
+  },
+  {
+   "name": "Lynx",
+   "aliases": []
+  },
+  {
+   "name": "Lyra",
+   "aliases": []
+  },
+  {
+   "name": "Mensa",
+   "aliases": []
+  },
+  {
+   "name": "Microscopium",
+   "aliases": []
+  },
+  {
+   "name": "Monoceros",
+   "aliases": []
+  },
+  {
+   "name": "Musca",
+   "aliases": []
+  },
+  {
+   "name": "Norma",
+   "aliases": []
+  },
+  {
+   "name": "Octans",
+   "aliases": []
+  },
+  {
+   "name": "Ophiuchus",
+   "aliases": []
+  },
+  {
+   "name": "Orion",
+   "aliases": [
+    "Orion the Hunter"
+   ]
+  },
+  {
+   "name": "Pavo",
+   "aliases": []
+  },
+  {
+   "name": "Pegasus",
+   "aliases": []
+  },
+  {
+   "name": "Perseus",
+   "aliases": []
+  },
+  {
+   "name": "Phoenix",
+   "aliases": []
+  },
+  {
+   "name": "Pictor",
+   "aliases": []
+  },
+  {
+   "name": "Pisces",
+   "aliases": []
+  },
+  {
+   "name": "Piscis Austrinus",
+   "aliases": []
+  },
+  {
+   "name": "Puppis",
+   "aliases": []
+  },
+  {
+   "name": "Pyxis",
+   "aliases": []
+  },
+  {
+   "name": "Reticulum",
+   "aliases": []
+  },
+  {
+   "name": "Sagitta",
+   "aliases": []
+  },
+  {
+   "name": "Sagittarius",
+   "aliases": []
+  },
+  {
+   "name": "Scorpius",
+   "aliases": [
+    "Scorpio"
+   ]
+  },
+  {
+   "name": "Sculptor",
+   "aliases": []
+  },
+  {
+   "name": "Scutum",
+   "aliases": []
+  },
+  {
+   "name": "Serpens",
+   "aliases": []
+  },
+  {
+   "name": "Sextans",
+   "aliases": []
+  },
+  {
+   "name": "Taurus",
+   "aliases": []
+  },
+  {
+   "name": "Telescopium",
+   "aliases": []
+  },
+  {
+   "name": "Triangulum",
+   "aliases": []
+  },
+  {
+   "name": "Triangulum Australe",
+   "aliases": []
+  },
+  {
+   "name": "Tucana",
+   "aliases": []
+  },
+  {
+   "name": "Ursa Major",
+   "aliases": [
+    "Big Dipper",
+    "Great Bear"
+   ]
+  },
+  {
+   "name": "Ursa Minor",
+   "aliases": [
+    "Little Dipper",
+    "Little Bear"
+   ]
+  },
+  {
+   "name": "Vela",
+   "aliases": []
+  },
+  {
+   "name": "Virgo",
+   "aliases": []
+  },
+  {
+   "name": "Volans",
+   "aliases": []
+  },
+  {
+   "name": "Vulpecula",
+   "aliases": []
+  }
+ ],
+ "questions": [
+  {
+   "id": "constellation-any",
+   "prompt": "Name one of the 88 official constellations."
+  }
+ ]
+}

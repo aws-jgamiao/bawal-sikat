@@ -1,0 +1,108 @@
+{
+ "id": "solar",
+ "category": "science",
+ "sources": [
+  {
+   "title": "IAU: The eight planets and the five recognised dwarf planets",
+   "url": "https://www.iau.org/public/themes/pluto/",
+   "license": "Facts (public domain)"
+  }
+ ],
+ "items": [
+  {
+   "name": "Mercury",
+   "tags": [
+    "planet"
+   ]
+  },
+  {
+   "name": "Venus",
+   "tags": [
+    "planet"
+   ]
+  },
+  {
+   "name": "Earth",
+   "aliases": [
+    "Daigdig",
+    "Mundo"
+   ],
+   "tags": [
+    "planet"
+   ]
+  },
+  {
+   "name": "Mars",
+   "tags": [
+    "planet"
+   ]
+  },
+  {
+   "name": "Jupiter",
+   "tags": [
+    "planet"
+   ]
+  },
+  {
+   "name": "Saturn",
+   "tags": [
+    "planet"
+   ]
+  },
+  {
+   "name": "Uranus",
+   "tags": [
+    "planet"
+   ]
+  },
+  {
+   "name": "Neptune",
+   "tags": [
+    "planet"
+   ]
+  },
+  {
+   "name": "Pluto",
+   "tags": [
+    "dwarf"
+   ]
+  },
+  {
+   "name": "Ceres",
+   "tags": [
+    "dwarf"
+   ]
+  },
+  {
+   "name": "Eris",
+   "tags": [
+    "dwarf"
+   ]
+  },
+  {
+   "name": "Haumea",
+   "tags": [
+    "dwarf"
+   ]
+  },
+  {
+   "name": "Makemake",
+   "tags": [
+    "dwarf"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "solar-planet-or-dwarf",
+   "prompt": "Name a planet or dwarf planet in our solar system."
+  },
+  {
+   "id": "solar-planet",
+   "prompt": "Name a planet in our solar system.",
+   "tags": [
+    "planet"
+   ]
+  }
+ ]
+}

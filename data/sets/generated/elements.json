@@ -1,0 +1,1488 @@
+{
+ "id": "element",
+ "category": "science",
+ "sources": [
+  {
+   "title": "IUPAC Periodic Table of the Elements",
+   "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts (public domain)"
+  }
+ ],
+ "items": [
+  {
+   "name": "Hydrogen",
+   "key": "h",
+   "aliases": [
+    "H"
+   ],
+   "tags": [
+    "group:nonmetal",
+    "first36",
+    "gen"
+   ]
+  },
+  {
+   "name": "Helium",
+   "key": "he",
+   "aliases": [
+    "He"
+   ],
+   "tags": [
+    "group:noble",
+    "first36",
+    "ium"
+   ]
+  },
+  {
+   "name": "Lithium",
+   "key": "li",
+   "aliases": [
+    "Li"
+   ],
+   "tags": [
+    "group:alkali",
+    "metal",
+    "first36",
+    "ium"
+   ]
+  },
+  {
+   "name": "Beryllium",
+   "key": "be",
+   "aliases": [
+    "Be"
+   ],
+   "tags": [
+    "group:alkaline",
+    "metal",
+    "first36",
+    "ium"
+   ]
+  },
+  {
+   "name": "Boron",
+   "key": "b",
+   "aliases": [
+    "B"
+   ],
+   "tags": [
+    "group:metalloid",
+    "first36"
+   ]
+  },
+  {
+   "name": "Carbon",
+   "key": "c",
+   "aliases": [
+    "C"
+   ],
+   "tags": [
+    "group:nonmetal",
+    "first36"
+   ]
+  },
+  {
+   "name": "Nitrogen",
+   "key": "n",
+   "aliases": [
+    "N"
+   ],
+   "tags": [
+    "group:nonmetal",
+    "first36",
+    "gen"
+   ]
+  },
+  {
+   "name": "Oxygen",
+   "key": "o",
+   "aliases": [
+    "O"
+   ],
+   "tags": [
+    "group:nonmetal",
+    "first36",
+    "gen"
+   ]
+  },
+  {
+   "name": "Fluorine",
+   "key": "f",
+   "aliases": [
+    "F"
+   ],
+   "tags": [
+    "group:halogen",
+    "first36"
+   ]
+  },
+  {
+   "name": "Neon",
+   "key": "ne",
+   "aliases": [
+    "Ne"
+   ],
+   "tags": [
+    "group:noble",
+    "first36"
+   ]
+  },
+  {
+   "name": "Sodium",
+   "key": "na",
+   "aliases": [
+    "Na"
+   ],
+   "tags": [
+    "group:alkali",
+    "metal",
+    "first36",
+    "ium"
+   ]
+  },
+  {
+   "name": "Magnesium",
+   "key": "mg",
+   "aliases": [
+    "Mg"
+   ],
+   "tags": [
+    "group:alkaline",
+    "metal",
+    "first36",
+    "ium"
+   ]
+  },
+  {
+   "name": "Aluminium",
+   "key": "al",
+   "aliases": [
+    "Al",
+    "Aluminum"
+   ],
+   "tags": [
+    "group:post",
+    "metal",
+    "first36",
+    "ium"
+   ]
+  },
+  {
+   "name": "Silicon",
+   "key": "si",
+   "aliases": [
+    "Si"
+   ],
+   "tags": [
+    "group:metalloid",
+    "first36"
+   ]
+  },
+  {
+   "name": "Phosphorus",
+   "key": "p",
+   "aliases": [
+    "P"
+   ],
+   "tags": [
+    "group:nonmetal",
+    "first36"
+   ]
+  },
+  {
+   "name": "Sulfur",
+   "key": "s",
+   "aliases": [
+    "S",
+    "Sulphur"
+   ],
+   "tags": [
+    "group:nonmetal",
+    "first36"
+   ]
+  },
+  {
+   "name": "Chlorine",
+   "key": "cl",
+   "aliases": [
+    "Cl"
+   ],
+   "tags": [
+    "group:halogen",
+    "first36"
+   ]
+  },
+  {
+   "name": "Argon",
+   "key": "ar",
+   "aliases": [
+    "Ar"
+   ],
+   "tags": [
+    "group:noble",
+    "first36"
+   ]
+  },
+  {
+   "name": "Potassium",
+   "key": "k",
+   "aliases": [
+    "K"
+   ],
+   "tags": [
+    "group:alkali",
+    "metal",
+    "first36",
+    "ium"
+   ]
+  },
+  {
+   "name": "Calcium",
+   "key": "ca",
+   "aliases": [
+    "Ca"
+   ],
+   "tags": [
+    "group:alkaline",
+    "metal",
+    "first36",
+    "ium"
+   ]
+  },
+  {
+   "name": "Scandium",
+   "key": "sc",
+   "aliases": [
+    "Sc"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "first36",
+    "ium"
+   ]
+  },
+  {
+   "name": "Titanium",
+   "key": "ti",
+   "aliases": [
+    "Ti"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "first36",
+    "ium"
+   ]
+  },
+  {
+   "name": "Vanadium",
+   "key": "v",
+   "aliases": [
+    "V"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "first36",
+    "ium"
+   ]
+  },
+  {
+   "name": "Chromium",
+   "key": "cr",
+   "aliases": [
+    "Cr"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "first36",
+    "ium"
+   ]
+  },
+  {
+   "name": "Manganese",
+   "key": "mn",
+   "aliases": [
+    "Mn"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "first36"
+   ]
+  },
+  {
+   "name": "Iron",
+   "key": "fe",
+   "aliases": [
+    "Fe",
+    "Bakal"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "first36"
+   ]
+  },
+  {
+   "name": "Cobalt",
+   "key": "co",
+   "aliases": [
+    "Co"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "first36"
+   ]
+  },
+  {
+   "name": "Nickel",
+   "key": "ni",
+   "aliases": [
+    "Ni"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "first36"
+   ]
+  },
+  {
+   "name": "Copper",
+   "key": "cu",
+   "aliases": [
+    "Cu",
+    "Tanso"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "first36"
+   ]
+  },
+  {
+   "name": "Zinc",
+   "key": "zn",
+   "aliases": [
+    "Zn"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "first36"
+   ]
+  },
+  {
+   "name": "Gallium",
+   "key": "ga",
+   "aliases": [
+    "Ga"
+   ],
+   "tags": [
+    "group:post",
+    "metal",
+    "first36",
+    "ium"
+   ]
+  },
+  {
+   "name": "Germanium",
+   "key": "ge",
+   "aliases": [
+    "Ge"
+   ],
+   "tags": [
+    "group:metalloid",
+    "first36",
+    "ium"
+   ]
+  },
+  {
+   "name": "Arsenic",
+   "key": "as",
+   "aliases": [
+    "As"
+   ],
+   "tags": [
+    "group:metalloid",
+    "first36"
+   ]
+  },
+  {
+   "name": "Selenium",
+   "key": "se",
+   "aliases": [
+    "Se"
+   ],
+   "tags": [
+    "group:nonmetal",
+    "first36",
+    "ium"
+   ]
+  },
+  {
+   "name": "Bromine",
+   "key": "br",
+   "aliases": [
+    "Br"
+   ],
+   "tags": [
+    "group:halogen",
+    "first36"
+   ]
+  },
+  {
+   "name": "Krypton",
+   "key": "kr",
+   "aliases": [
+    "Kr"
+   ],
+   "tags": [
+    "group:noble",
+    "first36"
+   ]
+  },
+  {
+   "name": "Rubidium",
+   "key": "rb",
+   "aliases": [
+    "Rb"
+   ],
+   "tags": [
+    "group:alkali",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Strontium",
+   "key": "sr",
+   "aliases": [
+    "Sr"
+   ],
+   "tags": [
+    "group:alkaline",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Yttrium",
+   "key": "y",
+   "aliases": [
+    "Y"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Zirconium",
+   "key": "zr",
+   "aliases": [
+    "Zr"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Niobium",
+   "key": "nb",
+   "aliases": [
+    "Nb"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Molybdenum",
+   "key": "mo",
+   "aliases": [
+    "Mo"
+   ],
+   "tags": [
+    "group:transition",
+    "metal"
+   ]
+  },
+  {
+   "name": "Technetium",
+   "key": "tc",
+   "aliases": [
+    "Tc"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Ruthenium",
+   "key": "ru",
+   "aliases": [
+    "Ru"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Rhodium",
+   "key": "rh",
+   "aliases": [
+    "Rh"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Palladium",
+   "key": "pd",
+   "aliases": [
+    "Pd"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Silver",
+   "key": "ag",
+   "aliases": [
+    "Ag",
+    "Pilak"
+   ],
+   "tags": [
+    "group:transition",
+    "metal"
+   ]
+  },
+  {
+   "name": "Cadmium",
+   "key": "cd",
+   "aliases": [
+    "Cd"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Indium",
+   "key": "in",
+   "aliases": [
+    "In"
+   ],
+   "tags": [
+    "group:post",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Tin",
+   "key": "sn",
+   "aliases": [
+    "Sn",
+    "Lata"
+   ],
+   "tags": [
+    "group:post",
+    "metal"
+   ]
+  },
+  {
+   "name": "Antimony",
+   "key": "sb",
+   "aliases": [
+    "Sb"
+   ],
+   "tags": [
+    "group:metalloid"
+   ]
+  },
+  {
+   "name": "Tellurium",
+   "key": "te",
+   "aliases": [
+    "Te"
+   ],
+   "tags": [
+    "group:metalloid",
+    "ium"
+   ]
+  },
+  {
+   "name": "Iodine",
+   "key": "i",
+   "aliases": [
+    "I"
+   ],
+   "tags": [
+    "group:halogen"
+   ]
+  },
+  {
+   "name": "Xenon",
+   "key": "xe",
+   "aliases": [
+    "Xe"
+   ],
+   "tags": [
+    "group:noble"
+   ]
+  },
+  {
+   "name": "Caesium",
+   "key": "cs",
+   "aliases": [
+    "Cs",
+    "Cesium"
+   ],
+   "tags": [
+    "group:alkali",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Barium",
+   "key": "ba",
+   "aliases": [
+    "Ba"
+   ],
+   "tags": [
+    "group:alkaline",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Lanthanum",
+   "key": "la",
+   "aliases": [
+    "La"
+   ],
+   "tags": [
+    "group:lanthanide",
+    "metal"
+   ]
+  },
+  {
+   "name": "Cerium",
+   "key": "ce",
+   "aliases": [
+    "Ce"
+   ],
+   "tags": [
+    "group:lanthanide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Praseodymium",
+   "key": "pr",
+   "aliases": [
+    "Pr"
+   ],
+   "tags": [
+    "group:lanthanide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Neodymium",
+   "key": "nd",
+   "aliases": [
+    "Nd"
+   ],
+   "tags": [
+    "group:lanthanide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Promethium",
+   "key": "pm",
+   "aliases": [
+    "Pm"
+   ],
+   "tags": [
+    "group:lanthanide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Samarium",
+   "key": "sm",
+   "aliases": [
+    "Sm"
+   ],
+   "tags": [
+    "group:lanthanide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Europium",
+   "key": "eu",
+   "aliases": [
+    "Eu"
+   ],
+   "tags": [
+    "group:lanthanide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Gadolinium",
+   "key": "gd",
+   "aliases": [
+    "Gd"
+   ],
+   "tags": [
+    "group:lanthanide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Terbium",
+   "key": "tb",
+   "aliases": [
+    "Tb"
+   ],
+   "tags": [
+    "group:lanthanide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Dysprosium",
+   "key": "dy",
+   "aliases": [
+    "Dy"
+   ],
+   "tags": [
+    "group:lanthanide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Holmium",
+   "key": "ho",
+   "aliases": [
+    "Ho"
+   ],
+   "tags": [
+    "group:lanthanide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Erbium",
+   "key": "er",
+   "aliases": [
+    "Er"
+   ],
+   "tags": [
+    "group:lanthanide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Thulium",
+   "key": "tm",
+   "aliases": [
+    "Tm"
+   ],
+   "tags": [
+    "group:lanthanide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Ytterbium",
+   "key": "yb",
+   "aliases": [
+    "Yb"
+   ],
+   "tags": [
+    "group:lanthanide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Lutetium",
+   "key": "lu",
+   "aliases": [
+    "Lu"
+   ],
+   "tags": [
+    "group:lanthanide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Hafnium",
+   "key": "hf",
+   "aliases": [
+    "Hf"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Tantalum",
+   "key": "ta",
+   "aliases": [
+    "Ta"
+   ],
+   "tags": [
+    "group:transition",
+    "metal"
+   ]
+  },
+  {
+   "name": "Tungsten",
+   "key": "w",
+   "aliases": [
+    "W"
+   ],
+   "tags": [
+    "group:transition",
+    "metal"
+   ]
+  },
+  {
+   "name": "Rhenium",
+   "key": "re",
+   "aliases": [
+    "Re"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Osmium",
+   "key": "os",
+   "aliases": [
+    "Os"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Iridium",
+   "key": "ir",
+   "aliases": [
+    "Ir"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Platinum",
+   "key": "pt",
+   "aliases": [
+    "Pt"
+   ],
+   "tags": [
+    "group:transition",
+    "metal"
+   ]
+  },
+  {
+   "name": "Gold",
+   "key": "au",
+   "aliases": [
+    "Au",
+    "Ginto"
+   ],
+   "tags": [
+    "group:transition",
+    "metal"
+   ]
+  },
+  {
+   "name": "Mercury",
+   "key": "hg",
+   "aliases": [
+    "Hg"
+   ],
+   "tags": [
+    "group:transition",
+    "metal"
+   ]
+  },
+  {
+   "name": "Thallium",
+   "key": "tl",
+   "aliases": [
+    "Tl"
+   ],
+   "tags": [
+    "group:post",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Lead",
+   "key": "pb",
+   "aliases": [
+    "Pb"
+   ],
+   "tags": [
+    "group:post",
+    "metal"
+   ]
+  },
+  {
+   "name": "Bismuth",
+   "key": "bi",
+   "aliases": [
+    "Bi"
+   ],
+   "tags": [
+    "group:post",
+    "metal"
+   ]
+  },
+  {
+   "name": "Polonium",
+   "key": "po",
+   "aliases": [
+    "Po"
+   ],
+   "tags": [
+    "group:post",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Astatine",
+   "key": "at",
+   "aliases": [
+    "At"
+   ],
+   "tags": [
+    "group:halogen"
+   ]
+  },
+  {
+   "name": "Radon",
+   "key": "rn",
+   "aliases": [
+    "Rn"
+   ],
+   "tags": [
+    "group:noble"
+   ]
+  },
+  {
+   "name": "Francium",
+   "key": "fr",
+   "aliases": [
+    "Fr"
+   ],
+   "tags": [
+    "group:alkali",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Radium",
+   "key": "ra",
+   "aliases": [
+    "Ra"
+   ],
+   "tags": [
+    "group:alkaline",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Actinium",
+   "key": "ac",
+   "aliases": [
+    "Ac"
+   ],
+   "tags": [
+    "group:actinide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Thorium",
+   "key": "th",
+   "aliases": [
+    "Th"
+   ],
+   "tags": [
+    "group:actinide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Protactinium",
+   "key": "pa",
+   "aliases": [
+    "Pa"
+   ],
+   "tags": [
+    "group:actinide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Uranium",
+   "key": "u",
+   "aliases": [
+    "U"
+   ],
+   "tags": [
+    "group:actinide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Neptunium",
+   "key": "np",
+   "aliases": [
+    "Np"
+   ],
+   "tags": [
+    "group:actinide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Plutonium",
+   "key": "pu",
+   "aliases": [
+    "Pu"
+   ],
+   "tags": [
+    "group:actinide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Americium",
+   "key": "am",
+   "aliases": [
+    "Am"
+   ],
+   "tags": [
+    "group:actinide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Curium",
+   "key": "cm",
+   "aliases": [
+    "Cm"
+   ],
+   "tags": [
+    "group:actinide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Berkelium",
+   "key": "bk",
+   "aliases": [
+    "Bk"
+   ],
+   "tags": [
+    "group:actinide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Californium",
+   "key": "cf",
+   "aliases": [
+    "Cf"
+   ],
+   "tags": [
+    "group:actinide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Einsteinium",
+   "key": "es",
+   "aliases": [
+    "Es"
+   ],
+   "tags": [
+    "group:actinide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Fermium",
+   "key": "fm",
+   "aliases": [
+    "Fm"
+   ],
+   "tags": [
+    "group:actinide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Mendelevium",
+   "key": "md",
+   "aliases": [
+    "Md"
+   ],
+   "tags": [
+    "group:actinide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Nobelium",
+   "key": "no",
+   "aliases": [
+    "No"
+   ],
+   "tags": [
+    "group:actinide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Lawrencium",
+   "key": "lr",
+   "aliases": [
+    "Lr"
+   ],
+   "tags": [
+    "group:actinide",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Rutherfordium",
+   "key": "rf",
+   "aliases": [
+    "Rf"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Dubnium",
+   "key": "db",
+   "aliases": [
+    "Db"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Seaborgium",
+   "key": "sg",
+   "aliases": [
+    "Sg"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Bohrium",
+   "key": "bh",
+   "aliases": [
+    "Bh"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Hassium",
+   "key": "hs",
+   "aliases": [
+    "Hs"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Meitnerium",
+   "key": "mt",
+   "aliases": [
+    "Mt"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Darmstadtium",
+   "key": "ds",
+   "aliases": [
+    "Ds"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Roentgenium",
+   "key": "rg",
+   "aliases": [
+    "Rg"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Copernicium",
+   "key": "cn",
+   "aliases": [
+    "Cn"
+   ],
+   "tags": [
+    "group:transition",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Nihonium",
+   "key": "nh",
+   "aliases": [
+    "Nh"
+   ],
+   "tags": [
+    "group:post",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Flerovium",
+   "key": "fl",
+   "aliases": [
+    "Fl"
+   ],
+   "tags": [
+    "group:post",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Moscovium",
+   "key": "mc",
+   "aliases": [
+    "Mc"
+   ],
+   "tags": [
+    "group:post",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Livermorium",
+   "key": "lv",
+   "aliases": [
+    "Lv"
+   ],
+   "tags": [
+    "group:post",
+    "metal",
+    "ium"
+   ]
+  },
+  {
+   "name": "Tennessine",
+   "key": "ts",
+   "aliases": [
+    "Ts"
+   ],
+   "tags": [
+    "group:halogen"
+   ]
+  },
+  {
+   "name": "Oganesson",
+   "key": "og",
+   "aliases": [
+    "Og"
+   ],
+   "tags": [
+    "group:noble"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "element-any",
+   "prompt": "Name a chemical element (name or symbol).",
+   "difficulty": "easy"
+  },
+  {
+   "id": "element-first36",
+   "prompt": "Name one of the first 36 elements of the periodic table (hydrogen to krypton).",
+   "tags": [
+    "first36"
+   ]
+  },
+  {
+   "id": "element-metal",
+   "prompt": "Name a metal on the periodic table.",
+   "tags": [
+    "metal"
+   ]
+  },
+  {
+   "id": "element-transition",
+   "prompt": "Name a transition metal.",
+   "tags": [
+    "group:transition"
+   ]
+  },
+  {
+   "id": "element-noble",
+   "prompt": "Name a noble gas.",
+   "tags": [
+    "group:noble"
+   ]
+  },
+  {
+   "id": "element-alkali",
+   "prompt": "Name an alkali metal (Group 1, not hydrogen).",
+   "tags": [
+    "group:alkali"
+   ]
+  },
+  {
+   "id": "element-alkaline",
+   "prompt": "Name an alkaline earth metal (Group 2).",
+   "tags": [
+    "group:alkaline"
+   ]
+  },
+  {
+   "id": "element-halogen",
+   "prompt": "Name a halogen (Group 17).",
+   "tags": [
+    "group:halogen"
+   ]
+  },
+  {
+   "id": "element-lanthanide",
+   "prompt": "Name a lanthanide (rare earth).",
+   "tags": [
+    "group:lanthanide"
+   ]
+  },
+  {
+   "id": "element-actinide",
+   "prompt": "Name an actinide.",
+   "tags": [
+    "group:actinide"
+   ]
+  },
+  {
+   "id": "element-ium",
+   "prompt": "Name a chemical element whose name ends in -ium.",
+   "tags": [
+    "ium"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3033 @@
+{
+ "id": "world-country",
+ "category": "world",
+ "sources": [
+  {
+   "title": "world-countries (mledoze/countries)",
+   "url": "https://github.com/mledoze/countries",
+   "license": "ODbL 1.0"
+  }
+ ],
+ "items": [
+  {
+   "name": "Afghanistan",
+   "key": "country-afg",
+   "aliases": [
+    "Islamic Republic of Afghanistan",
+    "Afġānistān"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Southern Asia",
+    "letter:A",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Angola",
+   "key": "country-ago",
+   "aliases": [
+    "Republic of Angola",
+    "República de Angola",
+    "ʁɛpublika de an'ɡɔla"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa",
+    "letter:A"
+   ]
+  },
+  {
+   "name": "Albania",
+   "key": "country-alb",
+   "aliases": [
+    "Republic of Albania",
+    "Shqipëri",
+    "Shqipëria",
+    "Shqipnia"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Southeast Europe",
+    "letter:A"
+   ]
+  },
+  {
+   "name": "Andorra",
+   "key": "country-and",
+   "aliases": [
+    "Principality of Andorra",
+    "Principality of Andorra",
+    "Principat d'Andorra"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Southern Europe",
+    "letter:A",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "United Arab Emirates",
+   "key": "country-are",
+   "aliases": [
+    "Emirates",
+    "UAE",
+    "Dubai"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia",
+    "letter:U"
+   ]
+  },
+  {
+   "name": "Argentina",
+   "key": "country-arg",
+   "aliases": [
+    "Argentine Republic",
+    "Argentine Republic",
+    "República Argentina"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:South America",
+    "letter:A"
+   ]
+  },
+  {
+   "name": "Armenia",
+   "key": "country-arm",
+   "aliases": [
+    "Republic of Armenia",
+    "Hayastan",
+    "Republic of Armenia",
+    "Հայաստանի Հանրապետություն"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia",
+    "letter:A",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Antigua and Barbuda",
+   "key": "country-atg",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean",
+    "letter:A"
+   ]
+  },
+  {
+   "name": "Australia",
+   "key": "country-aus",
+   "aliases": [
+    "Commonwealth of Australia"
+   ],
+   "tags": [
+    "region:Oceania",
+    "subregion:Australia and New Zealand",
+    "letter:A"
+   ]
+  },
+  {
+   "name": "Austria",
+   "key": "country-aut",
+   "aliases": [
+    "Republic of Austria",
+    "Osterreich",
+    "Oesterreich"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Central Europe",
+    "letter:A",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Azerbaijan",
+   "key": "country-aze",
+   "aliases": [
+    "Republic of Azerbaijan",
+    "Republic of Azerbaijan",
+    "Azərbaycan Respublikası"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia",
+    "letter:A",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Burundi",
+   "key": "country-bdi",
+   "aliases": [
+    "Republic of Burundi",
+    "Republic of Burundi",
+    "Republika y'Uburundi",
+    "République du Burundi"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa",
+    "letter:B",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Belgium",
+   "key": "country-bel",
+   "aliases": [
+    "Kingdom of Belgium",
+    "België",
+    "Belgie",
+    "Belgien",
+    "Belgique",
+    "Kingdom of Belgium",
+    "Koninkrijk België",
+    "Royaume de Belgique",
+    "Königreich Belgien"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Western Europe",
+    "letter:B"
+   ]
+  },
+  {
+   "name": "Benin",
+   "key": "country-ben",
+   "aliases": [
+    "Republic of Benin",
+    "Republic of Benin",
+    "République du Bénin"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa",
+    "letter:B"
+   ]
+  },
+  {
+   "name": "Burkina Faso",
+   "key": "country-bfa",
+   "aliases": [],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa",
+    "letter:B",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Bangladesh",
+   "key": "country-bgd",
+   "aliases": [
+    "People's Republic of Bangladesh",
+    "People's Republic of Bangladesh",
+    "Gônôprôjatôntri Bangladesh"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Southern Asia",
+    "letter:B"
+   ]
+  },
+  {
+   "name": "Bulgaria",
+   "key": "country-bgr",
+   "aliases": [
+    "Republic of Bulgaria",
+    "Republic of Bulgaria",
+    "Република България"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Southeast Europe",
+    "letter:B"
+   ]
+  },
+  {
+   "name": "Bahrain",
+   "key": "country-bhr",
+   "aliases": [
+    "Kingdom of Bahrain",
+    "Kingdom of Bahrain",
+    "Mamlakat al-Baḥrayn"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia",
+    "letter:B"
+   ]
+  },
+  {
+   "name": "Bahamas",
+   "key": "country-bhs",
+   "aliases": [
+    "Commonwealth of the Bahamas",
+    "Commonwealth of the Bahamas"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean",
+    "letter:B"
+   ]
+  },
+  {
+   "name": "Bosnia and Herzegovina",
+   "key": "country-bih",
+   "aliases": [
+    "Bosnia-Herzegovina",
+    "Босна и Херцеговина"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Southeast Europe",
+    "letter:B"
+   ]
+  },
+  {
+   "name": "Belarus",
+   "key": "country-blr",
+   "aliases": [
+    "Republic of Belarus",
+    "Bielaruś",
+    "Republic of Belarus",
+    "Белоруссия",
+    "Республика Белоруссия"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Eastern Europe",
+    "letter:B",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Belize",
+   "key": "country-blz",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Central America",
+    "letter:B"
+   ]
+  },
+  {
+   "name": "Bolivia",
+   "key": "country-bol",
+   "aliases": [
+    "Plurinational State of Bolivia",
+    "Buliwya",
+    "Wuliwya",
+    "Plurinational State of Bolivia",
+    "Estado Plurinacional de Bolivia",
+    "Buliwya Mamallaqta",
+    "Wuliwya Suyu",
+    "Tetã Volívia"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:South America",
+    "letter:B",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Brazil",
+   "key": "country-bra",
+   "aliases": [
+    "Federative Republic of Brazil",
+    "Brasil",
+    "Federative Republic of Brazil",
+    "República Federativa do Brasil"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:South America",
+    "letter:B"
+   ]
+  },
+  {
+   "name": "Barbados",
+   "key": "country-brb",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean",
+    "letter:B"
+   ]
+  },
+  {
+   "name": "Brunei",
+   "key": "country-brn",
+   "aliases": [
+    "Nation of Brunei, Abode of Peace",
+    "Brunei Darussalam",
+    "Nation of Brunei",
+    "the Abode of Peace"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia",
+    "letter:B",
+    "asean"
+   ]
+  },
+  {
+   "name": "Bhutan",
+   "key": "country-btn",
+   "aliases": [
+    "Kingdom of Bhutan",
+    "Kingdom of Bhutan"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Southern Asia",
+    "letter:B",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Botswana",
+   "key": "country-bwa",
+   "aliases": [
+    "Republic of Botswana",
+    "Republic of Botswana",
+    "Lefatshe la Botswana"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Southern Africa",
+    "letter:B",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Central African Republic",
+   "key": "country-caf",
+   "aliases": [
+    "République centrafricaine"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa",
+    "letter:C",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Canada",
+   "key": "country-can",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:North America",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "Switzerland",
+   "key": "country-che",
+   "aliases": [
+    "Swiss Confederation",
+    "Swiss Confederation",
+    "Schweiz",
+    "Suisse",
+    "Svizzera",
+    "Svizra"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Western Europe",
+    "letter:S",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Chile",
+   "key": "country-chl",
+   "aliases": [
+    "Republic of Chile",
+    "Republic of Chile",
+    "República de Chile"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:South America",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "China",
+   "key": "country-chn",
+   "aliases": [
+    "People's Republic of China",
+    "Zhōngguó",
+    "Zhongguo",
+    "Zhonghua",
+    "People's Republic of China",
+    "中华人民共和国",
+    "Zhōnghuá Rénmín Gònghéguó",
+    "Tsina"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Eastern Asia",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "Ivory Coast",
+   "key": "country-civ",
+   "aliases": [
+    "Republic of Côte d'Ivoire",
+    "Côte d'Ivoire",
+    "Cote d'Ivoire",
+    "Republic of Côte d'Ivoire",
+    "République de Côte d'Ivoire",
+    "Cote d'Ivoire"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa",
+    "letter:I"
+   ]
+  },
+  {
+   "name": "Cameroon",
+   "key": "country-cmr",
+   "aliases": [
+    "Republic of Cameroon",
+    "Republic of Cameroon",
+    "République du Cameroun"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "DR Congo",
+   "key": "country-cod",
+   "aliases": [
+    "Democratic Republic of the Congo",
+    "Congo-Kinshasa",
+    "Democratic Republic of Congo",
+    "DRC",
+    "Congo-Kinshasa",
+    "Democratic Republic of the Congo"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa",
+    "letter:D"
+   ]
+  },
+  {
+   "name": "Republic of the Congo",
+   "key": "country-cog",
+   "aliases": [
+    "Congo",
+    "Congo-Brazzaville",
+    "Congo-Brazzaville"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa",
+    "letter:R"
+   ]
+  },
+  {
+   "name": "Colombia",
+   "key": "country-col",
+   "aliases": [
+    "Republic of Colombia",
+    "Republic of Colombia",
+    "República de Colombia"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:South America",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "Comoros",
+   "key": "country-com",
+   "aliases": [
+    "Union of the Comoros",
+    "Union of the Comoros",
+    "Union des Comores",
+    "Udzima wa Komori",
+    "al-Ittiḥād al-Qumurī"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "Cape Verde",
+   "key": "country-cpv",
+   "aliases": [
+    "Republic of Cabo Verde",
+    "Republic of Cabo Verde",
+    "República de Cabo Verde"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "Costa Rica",
+   "key": "country-cri",
+   "aliases": [
+    "Republic of Costa Rica",
+    "Republic of Costa Rica",
+    "República de Costa Rica"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:Central America",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "Cuba",
+   "key": "country-cub",
+   "aliases": [
+    "Republic of Cuba",
+    "Republic of Cuba",
+    "República de Cuba"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "Cyprus",
+   "key": "country-cyp",
+   "aliases": [
+    "Republic of Cyprus",
+    "Kýpros",
+    "Kıbrıs",
+    "Republic of Cyprus",
+    "Κυπριακή Δημοκρατία",
+    "Kıbrıs Cumhuriyeti"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Southern Europe",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "Czechia",
+   "key": "country-cze",
+   "aliases": [
+    "Czech Republic",
+    "Česká republika",
+    "Česko",
+    "Czech Republic"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Central Europe",
+    "letter:C",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Germany",
+   "key": "country-deu",
+   "aliases": [
+    "Federal Republic of Germany",
+    "Federal Republic of Germany",
+    "Bundesrepublik Deutschland"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Western Europe",
+    "letter:G"
+   ]
+  },
+  {
+   "name": "Djibouti",
+   "key": "country-dji",
+   "aliases": [
+    "Republic of Djibouti",
+    "Jabuuti",
+    "Gabuuti",
+    "Republic of Djibouti",
+    "République de Djibouti",
+    "Gabuutih Ummuuno",
+    "Jamhuuriyadda Jabuuti"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa",
+    "letter:D"
+   ]
+  },
+  {
+   "name": "Dominica",
+   "key": "country-dma",
+   "aliases": [
+    "Commonwealth of Dominica",
+    "Dominique",
+    "Commonwealth of Dominica"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean",
+    "letter:D"
+   ]
+  },
+  {
+   "name": "Denmark",
+   "key": "country-dnk",
+   "aliases": [
+    "Kingdom of Denmark",
+    "Danmark",
+    "Kingdom of Denmark",
+    "Kongeriget Danmark"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe",
+    "letter:D"
+   ]
+  },
+  {
+   "name": "Dominican Republic",
+   "key": "country-dom",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean",
+    "letter:D"
+   ]
+  },
+  {
+   "name": "Algeria",
+   "key": "country-dza",
+   "aliases": [
+    "People's Democratic Republic of Algeria",
+    "Dzayer",
+    "Algérie"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Northern Africa",
+    "letter:A"
+   ]
+  },
+  {
+   "name": "Ecuador",
+   "key": "country-ecu",
+   "aliases": [
+    "Republic of Ecuador",
+    "Republic of Ecuador",
+    "República del Ecuador"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:South America",
+    "letter:E"
+   ]
+  },
+  {
+   "name": "Egypt",
+   "key": "country-egy",
+   "aliases": [
+    "Arab Republic of Egypt",
+    "Arab Republic of Egypt"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Northern Africa",
+    "letter:E"
+   ]
+  },
+  {
+   "name": "Eritrea",
+   "key": "country-eri",
+   "aliases": [
+    "State of Eritrea",
+    "State of Eritrea",
+    "ሃገረ ኤርትራ",
+    "Dawlat Iritriyá",
+    "ʾErtrā",
+    "Iritriyā"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa",
+    "letter:E"
+   ]
+  },
+  {
+   "name": "Spain",
+   "key": "country-esp",
+   "aliases": [
+    "Kingdom of Spain",
+    "Kingdom of Spain",
+    "Reino de España"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Southern Europe",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Estonia",
+   "key": "country-est",
+   "aliases": [
+    "Republic of Estonia",
+    "Eesti",
+    "Republic of Estonia",
+    "Eesti Vabariik"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe",
+    "letter:E"
+   ]
+  },
+  {
+   "name": "Ethiopia",
+   "key": "country-eth",
+   "aliases": [
+    "Federal Democratic Republic of Ethiopia",
+    "ʾĪtyōṗṗyā",
+    "Federal Democratic Republic of Ethiopia",
+    "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa",
+    "letter:E",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Finland",
+   "key": "country-fin",
+   "aliases": [
+    "Republic of Finland",
+    "Suomi",
+    "Republic of Finland",
+    "Suomen tasavalta",
+    "Republiken Finland"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe",
+    "letter:F"
+   ]
+  },
+  {
+   "name": "Fiji",
+   "key": "country-fji",
+   "aliases": [
+    "Republic of Fiji",
+    "Viti",
+    "Republic of Fiji",
+    "Matanitu ko Viti",
+    "Fijī Gaṇarājya"
+   ],
+   "tags": [
+    "region:Oceania",
+    "subregion:Melanesia",
+    "letter:F"
+   ]
+  },
+  {
+   "name": "France",
+   "key": "country-fra",
+   "aliases": [
+    "French Republic",
+    "French Republic",
+    "République française"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Western Europe",
+    "letter:F"
+   ]
+  },
+  {
+   "name": "Micronesia",
+   "key": "country-fsm",
+   "aliases": [
+    "Federated States of Micronesia",
+    "Federated States of Micronesia"
+   ],
+   "tags": [
+    "region:Oceania",
+    "subregion:Micronesia",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Gabon",
+   "key": "country-gab",
+   "aliases": [
+    "Gabonese Republic",
+    "Gabonese Republic",
+    "République Gabonaise"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa",
+    "letter:G"
+   ]
+  },
+  {
+   "name": "United Kingdom",
+   "key": "country-gbr",
+   "aliases": [
+    "United Kingdom of Great Britain and Northern Ireland",
+    "Great Britain",
+    "UK",
+    "Britain",
+    "Great Britain",
+    "England"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe",
+    "letter:U"
+   ]
+  },
+  {
+   "name": "Georgia",
+   "key": "country-geo",
+   "aliases": [
+    "Sakartvelo"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia",
+    "letter:G"
+   ]
+  },
+  {
+   "name": "Ghana",
+   "key": "country-gha",
+   "aliases": [
+    "Republic of Ghana"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa",
+    "letter:G"
+   ]
+  },
+  {
+   "name": "Guinea",
+   "key": "country-gin",
+   "aliases": [
+    "Republic of Guinea",
+    "Republic of Guinea",
+    "République de Guinée"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa",
+    "letter:G"
+   ]
+  },
+  {
+   "name": "Gambia",
+   "key": "country-gmb",
+   "aliases": [
+    "Republic of the Gambia",
+    "Republic of the Gambia"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa",
+    "letter:G"
+   ]
+  },
+  {
+   "name": "Guinea-Bissau",
+   "key": "country-gnb",
+   "aliases": [
+    "Republic of Guinea-Bissau",
+    "Republic of Guinea-Bissau",
+    "República da Guiné-Bissau"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa",
+    "letter:G"
+   ]
+  },
+  {
+   "name": "Equatorial Guinea",
+   "key": "country-gnq",
+   "aliases": [
+    "Republic of Equatorial Guinea",
+    "Republic of Equatorial Guinea",
+    "República de Guinea Ecuatorial",
+    "République de Guinée équatoriale",
+    "República da Guiné Equatorial"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa",
+    "letter:E"
+   ]
+  },
+  {
+   "name": "Greece",
+   "key": "country-grc",
+   "aliases": [
+    "Hellenic Republic",
+    "Elláda",
+    "Hellenic Republic",
+    "Ελληνική Δημοκρατία"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Southern Europe",
+    "letter:G"
+   ]
+  },
+  {
+   "name": "Grenada",
+   "key": "country-grd",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean",
+    "letter:G"
+   ]
+  },
+  {
+   "name": "Guatemala",
+   "key": "country-gtm",
+   "aliases": [
+    "Republic of Guatemala"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:Central America",
+    "letter:G"
+   ]
+  },
+  {
+   "name": "Guyana",
+   "key": "country-guy",
+   "aliases": [
+    "Co-operative Republic of Guyana",
+    "Co-operative Republic of Guyana"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:South America",
+    "letter:G"
+   ]
+  },
+  {
+   "name": "Honduras",
+   "key": "country-hnd",
+   "aliases": [
+    "Republic of Honduras",
+    "Republic of Honduras",
+    "República de Honduras"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:Central America",
+    "letter:H"
+   ]
+  },
+  {
+   "name": "Croatia",
+   "key": "country-hrv",
+   "aliases": [
+    "Republic of Croatia",
+    "Hrvatska",
+    "Republic of Croatia",
+    "Republika Hrvatska"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Southeast Europe",
+    "letter:C"
+   ]
+  },
+  {
+   "name": "Haiti",
+   "key": "country-hti",
+   "aliases": [
+    "Republic of Haiti",
+    "Republic of Haiti",
+    "République d'Haïti",
+    "Repiblik Ayiti"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean",
+    "letter:H"
+   ]
+  },
+  {
+   "name": "Hungary",
+   "key": "country-hun",
+   "aliases": [],
+   "tags": [
+    "region:Europe",
+    "subregion:Central Europe",
+    "letter:H",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Indonesia",
+   "key": "country-idn",
+   "aliases": [
+    "Republic of Indonesia",
+    "Republic of Indonesia",
+    "Republik Indonesia"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia",
+    "letter:I",
+    "asean"
+   ]
+  },
+  {
+   "name": "India",
+   "key": "country-ind",
+   "aliases": [
+    "Republic of India",
+    "Bhārat",
+    "Republic of India",
+    "Bharat Ganrajya"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Southern Asia",
+    "letter:I"
+   ]
+  },
+  {
+   "name": "Ireland",
+   "key": "country-irl",
+   "aliases": [
+    "Republic of Ireland",
+    "Éire",
+    "Republic of Ireland",
+    "Poblacht na hÉireann"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe",
+    "letter:I"
+   ]
+  },
+  {
+   "name": "Iran",
+   "key": "country-irn",
+   "aliases": [
+    "Islamic Republic of Iran",
+    "Islamic Republic of Iran",
+    "Jomhuri-ye Eslāmi-ye Irān"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Southern Asia",
+    "letter:I"
+   ]
+  },
+  {
+   "name": "Iraq",
+   "key": "country-irq",
+   "aliases": [
+    "Republic of Iraq",
+    "Republic of Iraq"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia",
+    "letter:I"
+   ]
+  },
+  {
+   "name": "Iceland",
+   "key": "country-isl",
+   "aliases": [
+    "Island",
+    "Republic of Iceland",
+    "Lýðveldið Ísland"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe",
+    "letter:I"
+   ]
+  },
+  {
+   "name": "Israel",
+   "key": "country-isr",
+   "aliases": [
+    "State of Israel",
+    "State of Israel",
+    "Medīnat Yisrā'el"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia",
+    "letter:I"
+   ]
+  },
+  {
+   "name": "Italy",
+   "key": "country-ita",
+   "aliases": [
+    "Italian Republic",
+    "Italian Republic",
+    "Repubblica italiana"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Southern Europe",
+    "letter:I"
+   ]
+  },
+  {
+   "name": "Jamaica",
+   "key": "country-jam",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean",
+    "letter:J"
+   ]
+  },
+  {
+   "name": "Jordan",
+   "key": "country-jor",
+   "aliases": [
+    "Hashemite Kingdom of Jordan",
+    "Hashemite Kingdom of Jordan",
+    "al-Mamlakah al-Urdunīyah al-Hāshimīyah"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia",
+    "letter:J"
+   ]
+  },
+  {
+   "name": "Japan",
+   "key": "country-jpn",
+   "aliases": [
+    "Nippon",
+    "Nihon",
+    "Hapon"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Eastern Asia",
+    "letter:J"
+   ]
+  },
+  {
+   "name": "Kazakhstan",
+   "key": "country-kaz",
+   "aliases": [
+    "Republic of Kazakhstan",
+    "Qazaqstan",
+    "Казахстан",
+    "Republic of Kazakhstan",
+    "Қазақстан Республикасы",
+    "Qazaqstan Respublïkası",
+    "Республика Казахстан",
+    "Respublika Kazakhstan"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Central Asia",
+    "letter:K",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Kenya",
+   "key": "country-ken",
+   "aliases": [
+    "Republic of Kenya",
+    "Republic of Kenya",
+    "Jamhuri ya Kenya"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa",
+    "letter:K"
+   ]
+  },
+  {
+   "name": "Kyrgyzstan",
+   "key": "country-kgz",
+   "aliases": [
+    "Kyrgyz Republic",
+    "Киргизия",
+    "Kyrgyz Republic",
+    "Кыргыз Республикасы",
+    "Kyrgyz Respublikasy"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Central Asia",
+    "letter:K",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Cambodia",
+   "key": "country-khm",
+   "aliases": [
+    "Kingdom of Cambodia",
+    "Kingdom of Cambodia"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia",
+    "letter:C",
+    "asean"
+   ]
+  },
+  {
+   "name": "Kiribati",
+   "key": "country-kir",
+   "aliases": [
+    "Independent and Sovereign Republic of Kiribati",
+    "Republic of Kiribati",
+    "Ribaberiki Kiribati"
+   ],
+   "tags": [
+    "region:Oceania",
+    "subregion:Micronesia",
+    "letter:K"
+   ]
+  },
+  {
+   "name": "Saint Kitts and Nevis",
+   "key": "country-kna",
+   "aliases": [
+    "Federation of Saint Christopher and Nevis",
+    "Federation of Saint Christopher and Nevis"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "South Korea",
+   "key": "country-kor",
+   "aliases": [
+    "Republic of Korea",
+    "Republic of Korea",
+    "Korea",
+    "Korea South"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Eastern Asia",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Kuwait",
+   "key": "country-kwt",
+   "aliases": [
+    "State of Kuwait",
+    "State of Kuwait",
+    "Dawlat al-Kuwait"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia",
+    "letter:K"
+   ]
+  },
+  {
+   "name": "Laos",
+   "key": "country-lao",
+   "aliases": [
+    "Lao People's Democratic Republic",
+    "Lao People's Democratic Republic",
+    "Sathalanalat Paxathipatai Paxaxon Lao"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia",
+    "letter:L",
+    "landlocked",
+    "asean"
+   ]
+  },
+  {
+   "name": "Lebanon",
+   "key": "country-lbn",
+   "aliases": [
+    "Lebanese Republic",
+    "Lebanese Republic",
+    "Al-Jumhūrīyah Al-Libnānīyah"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia",
+    "letter:L"
+   ]
+  },
+  {
+   "name": "Liberia",
+   "key": "country-lbr",
+   "aliases": [
+    "Republic of Liberia",
+    "Republic of Liberia"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa",
+    "letter:L"
+   ]
+  },
+  {
+   "name": "Libya",
+   "key": "country-lby",
+   "aliases": [
+    "State of Libya",
+    "State of Libya",
+    "Dawlat Libya"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Northern Africa",
+    "letter:L"
+   ]
+  },
+  {
+   "name": "Saint Lucia",
+   "key": "country-lca",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Liechtenstein",
+   "key": "country-lie",
+   "aliases": [
+    "Principality of Liechtenstein",
+    "Principality of Liechtenstein",
+    "Fürstentum Liechtenstein"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Western Europe",
+    "letter:L",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Sri Lanka",
+   "key": "country-lka",
+   "aliases": [
+    "Democratic Socialist Republic of Sri Lanka",
+    "ilaṅkai",
+    "Democratic Socialist Republic of Sri Lanka"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Southern Asia",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Lesotho",
+   "key": "country-lso",
+   "aliases": [
+    "Kingdom of Lesotho",
+    "Kingdom of Lesotho",
+    "Muso oa Lesotho"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Southern Africa",
+    "letter:L",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Lithuania",
+   "key": "country-ltu",
+   "aliases": [
+    "Republic of Lithuania",
+    "Republic of Lithuania",
+    "Lietuvos Respublika"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe",
+    "letter:L"
+   ]
+  },
+  {
+   "name": "Luxembourg",
+   "key": "country-lux",
+   "aliases": [
+    "Grand Duchy of Luxembourg",
+    "Grand Duchy of Luxembourg",
+    "Grand-Duché de Luxembourg",
+    "Großherzogtum Luxemburg",
+    "Groussherzogtum Lëtzebuerg"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Western Europe",
+    "letter:L",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Latvia",
+   "key": "country-lva",
+   "aliases": [
+    "Republic of Latvia",
+    "Republic of Latvia",
+    "Latvijas Republika"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe",
+    "letter:L"
+   ]
+  },
+  {
+   "name": "Morocco",
+   "key": "country-mar",
+   "aliases": [
+    "Kingdom of Morocco",
+    "Kingdom of Morocco",
+    "Al-Mamlakah al-Maġribiyah"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Northern Africa",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Monaco",
+   "key": "country-mco",
+   "aliases": [
+    "Principality of Monaco",
+    "Principality of Monaco",
+    "Principauté de Monaco"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Western Europe",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Moldova",
+   "key": "country-mda",
+   "aliases": [
+    "Republic of Moldova",
+    "Republic of Moldova",
+    "Republica Moldova"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Eastern Europe",
+    "letter:M",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Madagascar",
+   "key": "country-mdg",
+   "aliases": [
+    "Republic of Madagascar",
+    "Republic of Madagascar",
+    "Repoblikan'i Madagasikara",
+    "République de Madagascar"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Maldives",
+   "key": "country-mdv",
+   "aliases": [
+    "Republic of the Maldives",
+    "Maldive Islands",
+    "Republic of the Maldives",
+    "Dhivehi Raajjeyge Jumhooriyya"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Southern Asia",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Mexico",
+   "key": "country-mex",
+   "aliases": [
+    "United Mexican States",
+    "Mexicanos",
+    "United Mexican States",
+    "Estados Unidos Mexicanos"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:North America",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Marshall Islands",
+   "key": "country-mhl",
+   "aliases": [
+    "Republic of the Marshall Islands",
+    "Republic of the Marshall Islands"
+   ],
+   "tags": [
+    "region:Oceania",
+    "subregion:Micronesia",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "North Macedonia",
+   "key": "country-mkd",
+   "aliases": [
+    "Republic of North Macedonia",
+    "The former Yugoslav Republic of Macedonia",
+    "Republic of North Macedonia",
+    "Република Северна Македонија",
+    "Macedonia",
+    "Macedonia"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Southeast Europe",
+    "letter:N",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Mali",
+   "key": "country-mli",
+   "aliases": [
+    "Republic of Mali",
+    "Republic of Mali",
+    "République du Mali"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa",
+    "letter:M",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Malta",
+   "key": "country-mlt",
+   "aliases": [
+    "Republic of Malta",
+    "Republic of Malta",
+    "Repubblika ta' Malta"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Southern Europe",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Myanmar",
+   "key": "country-mmr",
+   "aliases": [
+    "Republic of the Union of Myanmar",
+    "Burma",
+    "Republic of the Union of Myanmar",
+    "Pyidaunzu Thanmăda Myăma Nainngandaw",
+    "Burma"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia",
+    "letter:M",
+    "asean"
+   ]
+  },
+  {
+   "name": "Montenegro",
+   "key": "country-mne",
+   "aliases": [
+    "Crna Gora"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Southeast Europe",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Mongolia",
+   "key": "country-mng",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Eastern Asia",
+    "letter:M",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Mozambique",
+   "key": "country-moz",
+   "aliases": [
+    "Republic of Mozambique",
+    "Republic of Mozambique",
+    "República de Moçambique"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Mauritania",
+   "key": "country-mrt",
+   "aliases": [
+    "Islamic Republic of Mauritania",
+    "Islamic Republic of Mauritania",
+    "al-Jumhūriyyah al-ʾIslāmiyyah al-Mūrītāniyyah"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Mauritius",
+   "key": "country-mus",
+   "aliases": [
+    "Republic of Mauritius",
+    "Republic of Mauritius",
+    "République de Maurice"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa",
+    "letter:M"
+   ]
+  },
+  {
+   "name": "Malawi",
+   "key": "country-mwi",
+   "aliases": [
+    "Republic of Malawi",
+    "Republic of Malawi"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa",
+    "letter:M",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Malaysia",
+   "key": "country-mys",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia",
+    "letter:M",
+    "asean"
+   ]
+  },
+  {
+   "name": "Namibia",
+   "key": "country-nam",
+   "aliases": [
+    "Republic of Namibia",
+    "Namibië",
+    "Republic of Namibia"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Southern Africa",
+    "letter:N"
+   ]
+  },
+  {
+   "name": "Niger",
+   "key": "country-ner",
+   "aliases": [
+    "Republic of Niger",
+    "Nijar"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa",
+    "letter:N",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Nigeria",
+   "key": "country-nga",
+   "aliases": [
+    "Federal Republic of Nigeria",
+    "Nijeriya",
+    "Naíjíríà",
+    "Federal Republic of Nigeria"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa",
+    "letter:N"
+   ]
+  },
+  {
+   "name": "Nicaragua",
+   "key": "country-nic",
+   "aliases": [
+    "Republic of Nicaragua",
+    "Republic of Nicaragua",
+    "República de Nicaragua"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:Central America",
+    "letter:N"
+   ]
+  },
+  {
+   "name": "Netherlands",
+   "key": "country-nld",
+   "aliases": [
+    "Kingdom of the Netherlands",
+    "Holland",
+    "Nederland",
+    "The Netherlands",
+    "Holland"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Western Europe",
+    "letter:N"
+   ]
+  },
+  {
+   "name": "Norway",
+   "key": "country-nor",
+   "aliases": [
+    "Kingdom of Norway",
+    "Norge",
+    "Noreg",
+    "Kingdom of Norway",
+    "Kongeriket Norge",
+    "Kongeriket Noreg"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe",
+    "letter:N"
+   ]
+  },
+  {
+   "name": "Nepal",
+   "key": "country-npl",
+   "aliases": [
+    "Federal Democratic Republic of Nepal",
+    "Federal Democratic Republic of Nepal",
+    "Loktāntrik Ganatantra Nepāl"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Southern Asia",
+    "letter:N",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Nauru",
+   "key": "country-nru",
+   "aliases": [
+    "Republic of Nauru",
+    "Naoero",
+    "Pleasant Island",
+    "Republic of Nauru",
+    "Ripublik Naoero"
+   ],
+   "tags": [
+    "region:Oceania",
+    "subregion:Micronesia",
+    "letter:N"
+   ]
+  },
+  {
+   "name": "New Zealand",
+   "key": "country-nzl",
+   "aliases": [
+    "Aotearoa"
+   ],
+   "tags": [
+    "region:Oceania",
+    "subregion:Australia and New Zealand",
+    "letter:N"
+   ]
+  },
+  {
+   "name": "Oman",
+   "key": "country-omn",
+   "aliases": [
+    "Sultanate of Oman",
+    "Sultanate of Oman",
+    "Salṭanat ʻUmān"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia",
+    "letter:O"
+   ]
+  },
+  {
+   "name": "Pakistan",
+   "key": "country-pak",
+   "aliases": [
+    "Islamic Republic of Pakistan",
+    "Pākistān",
+    "Islamic Republic of Pakistan",
+    "Islāmī Jumhūriya'eh Pākistān"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Southern Asia",
+    "letter:P"
+   ]
+  },
+  {
+   "name": "Panama",
+   "key": "country-pan",
+   "aliases": [
+    "Republic of Panama",
+    "Republic of Panama",
+    "República de Panamá"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:Central America",
+    "letter:P"
+   ]
+  },
+  {
+   "name": "Peru",
+   "key": "country-per",
+   "aliases": [
+    "Republic of Peru",
+    "Republic of Peru",
+    "República del Perú"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:South America",
+    "letter:P"
+   ]
+  },
+  {
+   "name": "Philippines",
+   "key": "country-phl",
+   "aliases": [
+    "Republic of the Philippines",
+    "Republic of the Philippines",
+    "Repúblika ng Pilipinas",
+    "Pilipinas"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia",
+    "letter:P",
+    "asean"
+   ]
+  },
+  {
+   "name": "Palau",
+   "key": "country-plw",
+   "aliases": [
+    "Republic of Palau",
+    "Republic of Palau",
+    "Beluu er a Belau"
+   ],
+   "tags": [
+    "region:Oceania",
+    "subregion:Micronesia",
+    "letter:P"
+   ]
+  },
+  {
+   "name": "Papua New Guinea",
+   "key": "country-png",
+   "aliases": [
+    "Independent State of Papua New Guinea",
+    "Independent State of Papua New Guinea",
+    "Independen Stet bilong Papua Niugini"
+   ],
+   "tags": [
+    "region:Oceania",
+    "subregion:Melanesia",
+    "letter:P"
+   ]
+  },
+  {
+   "name": "Poland",
+   "key": "country-pol",
+   "aliases": [
+    "Republic of Poland",
+    "Republic of Poland",
+    "Rzeczpospolita Polska"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Central Europe",
+    "letter:P"
+   ]
+  },
+  {
+   "name": "North Korea",
+   "key": "country-prk",
+   "aliases": [
+    "Democratic People's Republic of Korea",
+    "Democratic People's Republic of Korea",
+    "DPRK",
+    "조선민주주의인민공화국",
+    "Chosŏn Minjujuŭi Inmin Konghwaguk"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Eastern Asia",
+    "letter:N"
+   ]
+  },
+  {
+   "name": "Portugal",
+   "key": "country-prt",
+   "aliases": [
+    "Portuguese Republic",
+    "Portuguesa",
+    "Portuguese Republic",
+    "República Portuguesa"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Southern Europe",
+    "letter:P"
+   ]
+  },
+  {
+   "name": "Paraguay",
+   "key": "country-pry",
+   "aliases": [
+    "Republic of Paraguay",
+    "Republic of Paraguay",
+    "República del Paraguay",
+    "Tetã Paraguái"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:South America",
+    "letter:P",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Palestine",
+   "key": "country-pse",
+   "aliases": [
+    "State of Palestine",
+    "State of Palestine",
+    "Dawlat Filasṭin"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia",
+    "letter:P"
+   ]
+  },
+  {
+   "name": "Qatar",
+   "key": "country-qat",
+   "aliases": [
+    "State of Qatar",
+    "State of Qatar",
+    "Dawlat Qaṭar"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia",
+    "letter:Q"
+   ]
+  },
+  {
+   "name": "Romania",
+   "key": "country-rou",
+   "aliases": [
+    "Rumania",
+    "Roumania",
+    "România"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Southeast Europe",
+    "letter:R"
+   ]
+  },
+  {
+   "name": "Russia",
+   "key": "country-rus",
+   "aliases": [
+    "Russian Federation",
+    "Russian Federation",
+    "Российская Федерация"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Eastern Europe",
+    "letter:R"
+   ]
+  },
+  {
+   "name": "Rwanda",
+   "key": "country-rwa",
+   "aliases": [
+    "Republic of Rwanda",
+    "Republic of Rwanda",
+    "Repubulika y'u Rwanda",
+    "République du Rwanda"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa",
+    "letter:R",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Saudi Arabia",
+   "key": "country-sau",
+   "aliases": [
+    "Kingdom of Saudi Arabia",
+    "Saudi",
+    "Kingdom of Saudi Arabia"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Sudan",
+   "key": "country-sdn",
+   "aliases": [
+    "Republic of the Sudan",
+    "Republic of the Sudan",
+    "Jumhūrīyat as-Sūdān"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Northern Africa",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Senegal",
+   "key": "country-sen",
+   "aliases": [
+    "Republic of Senegal",
+    "Republic of Senegal",
+    "République du Sénégal"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Singapore",
+   "key": "country-sgp",
+   "aliases": [
+    "Republic of Singapore",
+    "Singapura",
+    "Republik Singapura",
+    "新加坡共和国"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia",
+    "letter:S",
+    "asean"
+   ]
+  },
+  {
+   "name": "Solomon Islands",
+   "key": "country-slb",
+   "aliases": [],
+   "tags": [
+    "region:Oceania",
+    "subregion:Melanesia",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Sierra Leone",
+   "key": "country-sle",
+   "aliases": [
+    "Republic of Sierra Leone",
+    "Republic of Sierra Leone"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "El Salvador",
+   "key": "country-slv",
+   "aliases": [
+    "Republic of El Salvador",
+    "Republic of El Salvador",
+    "República de El Salvador"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:Central America",
+    "letter:E"
+   ]
+  },
+  {
+   "name": "San Marino",
+   "key": "country-smr",
+   "aliases": [
+    "Most Serene Republic of San Marino",
+    "Republic of San Marino",
+    "Repubblica di San Marino"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Southern Europe",
+    "letter:S",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Somalia",
+   "key": "country-som",
+   "aliases": [
+    "Federal Republic of Somalia",
+    "aṣ-Ṣūmāl",
+    "Federal Republic of Somalia",
+    "Jamhuuriyadda Federaalka Soomaaliya",
+    "Jumhūriyyat aṣ-Ṣūmāl al-Fiderāliyya"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Serbia",
+   "key": "country-srb",
+   "aliases": [
+    "Republic of Serbia",
+    "Srbija",
+    "Republika Srbija",
+    "Србија",
+    "Република Србија",
+    "Republic of Serbia"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Southeast Europe",
+    "letter:S",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "South Sudan",
+   "key": "country-ssd",
+   "aliases": [
+    "Republic of South Sudan"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa",
+    "letter:S",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "São Tomé and Príncipe",
+   "key": "country-stp",
+   "aliases": [
+    "Democratic Republic of São Tomé and Príncipe",
+    "Democratic Republic of São Tomé and Príncipe",
+    "Sao Tome and Principe",
+    "República Democrática de São Tomé e Príncipe"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Suriname",
+   "key": "country-sur",
+   "aliases": [
+    "Republic of Suriname",
+    "Sarnam",
+    "Sranangron",
+    "Republic of Suriname",
+    "Republiek Suriname"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:South America",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Slovakia",
+   "key": "country-svk",
+   "aliases": [
+    "Slovak Republic",
+    "Slovak Republic",
+    "Slovenská republika"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Central Europe",
+    "letter:S",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Slovenia",
+   "key": "country-svn",
+   "aliases": [
+    "Republic of Slovenia",
+    "Republic of Slovenia",
+    "Republika Slovenija"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Central Europe",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Sweden",
+   "key": "country-swe",
+   "aliases": [
+    "Kingdom of Sweden",
+    "Kingdom of Sweden",
+    "Konungariket Sverige"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Northern Europe",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Eswatini",
+   "key": "country-swz",
+   "aliases": [
+    "Kingdom of Eswatini",
+    "Swaziland",
+    "weSwatini",
+    "Swatini",
+    "Ngwane",
+    "Kingdom of Eswatini",
+    "Umbuso weSwatini",
+    "Swaziland"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Southern Africa",
+    "letter:E",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Seychelles",
+   "key": "country-syc",
+   "aliases": [
+    "Republic of Seychelles",
+    "Republic of Seychelles",
+    "Repiblik Sesel",
+    "République des Seychelles"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Syria",
+   "key": "country-syr",
+   "aliases": [
+    "Syrian Arab Republic",
+    "Syrian Arab Republic",
+    "Al-Jumhūrīyah Al-ʻArabīyah As-Sūrīyah"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Chad",
+   "key": "country-tcd",
+   "aliases": [
+    "Republic of Chad",
+    "Tchad",
+    "Republic of Chad",
+    "République du Tchad"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Middle Africa",
+    "letter:C",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Togo",
+   "key": "country-tgo",
+   "aliases": [
+    "Togolese Republic",
+    "Togolese",
+    "Togolese Republic",
+    "République Togolaise"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Western Africa",
+    "letter:T"
+   ]
+  },
+  {
+   "name": "Thailand",
+   "key": "country-tha",
+   "aliases": [
+    "Kingdom of Thailand",
+    "Prathet",
+    "Thai",
+    "Kingdom of Thailand",
+    "Ratcha Anachak Thai"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia",
+    "letter:T",
+    "asean"
+   ]
+  },
+  {
+   "name": "Tajikistan",
+   "key": "country-tjk",
+   "aliases": [
+    "Republic of Tajikistan",
+    "Toçikiston",
+    "Republic of Tajikistan",
+    "Ҷумҳурии Тоҷикистон",
+    "Çumhuriyi Toçikiston"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Central Asia",
+    "letter:T",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Turkmenistan",
+   "key": "country-tkm",
+   "aliases": [],
+   "tags": [
+    "region:Asia",
+    "subregion:Central Asia",
+    "letter:T",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Timor-Leste",
+   "key": "country-tls",
+   "aliases": [
+    "Democratic Republic of Timor-Leste",
+    "East Timor",
+    "Timor",
+    "Democratic Republic of Timor-Leste",
+    "República Democrática de Timor-Leste",
+    "Repúblika Demokrátika Timór-Leste",
+    "Timór Lorosa'e",
+    "Timor Lorosae",
+    "East Timor",
+    "Timor Leste"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia",
+    "letter:T",
+    "asean"
+   ]
+  },
+  {
+   "name": "Tonga",
+   "key": "country-ton",
+   "aliases": [
+    "Kingdom of Tonga"
+   ],
+   "tags": [
+    "region:Oceania",
+    "subregion:Polynesia",
+    "letter:T"
+   ]
+  },
+  {
+   "name": "Trinidad and Tobago",
+   "key": "country-tto",
+   "aliases": [
+    "Republic of Trinidad and Tobago",
+    "Republic of Trinidad and Tobago"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean",
+    "letter:T"
+   ]
+  },
+  {
+   "name": "Tunisia",
+   "key": "country-tun",
+   "aliases": [
+    "Tunisian Republic",
+    "Republic of Tunisia",
+    "al-Jumhūriyyah at-Tūnisiyyah"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Northern Africa",
+    "letter:T"
+   ]
+  },
+  {
+   "name": "Türkiye",
+   "key": "country-tur",
+   "aliases": [
+    "Republic of Türkiye",
+    "Turkiye",
+    "Republic of Turkey",
+    "Türkiye Cumhuriyeti",
+    "Turkey",
+    "Turkiye"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia",
+    "letter:T"
+   ]
+  },
+  {
+   "name": "Tuvalu",
+   "key": "country-tuv",
+   "aliases": [],
+   "tags": [
+    "region:Oceania",
+    "subregion:Polynesia",
+    "letter:T"
+   ]
+  },
+  {
+   "name": "Tanzania",
+   "key": "country-tza",
+   "aliases": [
+    "United Republic of Tanzania",
+    "United Republic of Tanzania",
+    "Jamhuri ya Muungano wa Tanzania"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa",
+    "letter:T"
+   ]
+  },
+  {
+   "name": "Uganda",
+   "key": "country-uga",
+   "aliases": [
+    "Republic of Uganda",
+    "Republic of Uganda",
+    "Jamhuri ya Uganda"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa",
+    "letter:U",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Ukraine",
+   "key": "country-ukr",
+   "aliases": [
+    "Ukrayina"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Eastern Europe",
+    "letter:U"
+   ]
+  },
+  {
+   "name": "Uruguay",
+   "key": "country-ury",
+   "aliases": [
+    "Oriental Republic of Uruguay",
+    "Oriental Republic of Uruguay",
+    "República Oriental del Uruguay"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:South America",
+    "letter:U"
+   ]
+  },
+  {
+   "name": "United States",
+   "key": "country-usa",
+   "aliases": [
+    "United States of America",
+    "United States of America",
+    "America",
+    "USA",
+    "US",
+    "United States of America",
+    "Amerika",
+    "Estados Unidos"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:North America",
+    "letter:U"
+   ]
+  },
+  {
+   "name": "Uzbekistan",
+   "key": "country-uzb",
+   "aliases": [
+    "Republic of Uzbekistan",
+    "Republic of Uzbekistan",
+    "Ўзбекистон Республикаси"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Central Asia",
+    "letter:U",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Vatican City",
+   "key": "country-vat",
+   "aliases": [
+    "Vatican City State",
+    "Vatican City State",
+    "Vatican",
+    "Stato della Città del Vaticano",
+    "Vatican",
+    "Holy See"
+   ],
+   "tags": [
+    "region:Europe",
+    "subregion:Southern Europe",
+    "letter:V",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Saint Vincent and the Grenadines",
+   "key": "country-vct",
+   "aliases": [],
+   "tags": [
+    "region:Americas",
+    "subregion:Caribbean",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Venezuela",
+   "key": "country-ven",
+   "aliases": [
+    "Bolivarian Republic of Venezuela",
+    "Bolivarian Republic of Venezuela",
+    "República Bolivariana de Venezuela"
+   ],
+   "tags": [
+    "region:Americas",
+    "subregion:South America",
+    "letter:V"
+   ]
+  },
+  {
+   "name": "Vietnam",
+   "key": "country-vnm",
+   "aliases": [
+    "Socialist Republic of Vietnam",
+    "Socialist Republic of Vietnam",
+    "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+    "Viet Nam"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:South-Eastern Asia",
+    "letter:V",
+    "asean"
+   ]
+  },
+  {
+   "name": "Vanuatu",
+   "key": "country-vut",
+   "aliases": [
+    "Republic of Vanuatu",
+    "Republic of Vanuatu",
+    "Ripablik blong Vanuatu",
+    "République de Vanuatu"
+   ],
+   "tags": [
+    "region:Oceania",
+    "subregion:Melanesia",
+    "letter:V"
+   ]
+  },
+  {
+   "name": "Samoa",
+   "key": "country-wsm",
+   "aliases": [
+    "Independent State of Samoa",
+    "Independent State of Samoa",
+    "Malo Saʻoloto Tutoʻatasi o Sāmoa"
+   ],
+   "tags": [
+    "region:Oceania",
+    "subregion:Polynesia",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Yemen",
+   "key": "country-yem",
+   "aliases": [
+    "Republic of Yemen",
+    "Yemeni Republic",
+    "al-Jumhūriyyah al-Yamaniyyah"
+   ],
+   "tags": [
+    "region:Asia",
+    "subregion:Western Asia",
+    "letter:Y"
+   ]
+  },
+  {
+   "name": "South Africa",
+   "key": "country-zaf",
+   "aliases": [
+    "Republic of South Africa",
+    "Suid-Afrika",
+    "Republic of South Africa"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Southern Africa",
+    "letter:S"
+   ]
+  },
+  {
+   "name": "Zambia",
+   "key": "country-zmb",
+   "aliases": [
+    "Republic of Zambia",
+    "Republic of Zambia"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa",
+    "letter:Z",
+    "landlocked"
+   ]
+  },
+  {
+   "name": "Zimbabwe",
+   "key": "country-zwe",
+   "aliases": [
+    "Republic of Zimbabwe",
+    "Republic of Zimbabwe"
+   ],
+   "tags": [
+    "region:Africa",
+    "subregion:Eastern Africa",
+    "letter:Z",
+    "landlocked"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "world-country-any",
+   "prompt": "Name a country in the world."
+  },
+  {
+   "id": "world-country-landlocked",
+   "prompt": "Name a landlocked country (no coastline).",
+   "tags": [
+    "landlocked"
+   ]
+  },
+  {
+   "id": "world-country-asean",
+   "prompt": "Name a member country of ASEAN.",
+   "tags": [
+    "asean"
+   ]
+  },
+  {
+   "id": "world-country-africa",
+   "prompt": "Name a country in Africa.",
+   "tags": [
+    "region:Africa"
+   ]
+  },
+  {
+   "id": "world-country-asia",
+   "prompt": "Name a country in Asia.",
+   "tags": [
+    "region:Asia"
+   ]
+  },
+  {
+   "id": "world-country-europe",
+   "prompt": "Name a country in Europe.",
+   "tags": [
+    "region:Europe"
+   ]
+  },
+  {
+   "id": "world-country-americas",
+   "prompt": "Name a country in North, Central or South America (including the Caribbean).",
+   "tags": [
+    "region:Americas"
+   ]
+  },
+  {
+   "id": "world-country-oceania",
+   "prompt": "Name a country in Oceania.",
+   "tags": [
+    "region:Oceania"
+   ]
+  },
+  {
+   "id": "world-country-sub-south-eastern-asia",
+   "prompt": "Name a country in Southeast Asia.",
+   "tags": [
+    "subregion:South-Eastern Asia"
+   ]
+  },
+  {
+   "id": "world-country-sub-eastern-asia",
+   "prompt": "Name a country in East Asia.",
+   "tags": [
+    "subregion:Eastern Asia"
+   ]
+  },
+  {
+   "id": "world-country-sub-southern-asia",
+   "prompt": "Name a country in South Asia.",
+   "tags": [
+    "subregion:Southern Asia"
+   ]
+  },
+  {
+   "id": "world-country-sub-western-asia",
+   "prompt": "Name a country in the Middle East / Western Asia.",
+   "tags": [
+    "subregion:Western Asia"
+   ]
+  },
+  {
+   "id": "world-country-sub-south-america",
+   "prompt": "Name a country in South America.",
+   "tags": [
+    "subregion:South America"
+   ]
+  },
+  {
+   "id": "world-country-sub-caribbean",
+   "prompt": "Name a country in the Caribbean.",
+   "tags": [
+    "subregion:Caribbean"
+   ]
+  },
+  {
+   "id": "world-country-sub-eastern-africa",
+   "prompt": "Name a country in East Africa.",
+   "tags": [
+    "subregion:Eastern Africa"
+   ]
+  },
+  {
+   "id": "world-country-sub-western-africa",
+   "prompt": "Name a country in West Africa.",
+   "tags": [
+    "subregion:Western Africa"
+   ]
+  },
+  {
+   "id": "world-country-sub-northern-africa",
+   "prompt": "Name a country in North Africa.",
+   "tags": [
+    "subregion:Northern Africa"
+   ]
+  },
+  {
+   "id": "world-country-sub-middle-africa",
+   "prompt": "Name a country in Central Africa.",
+   "tags": [
+    "subregion:Middle Africa"
+   ]
+  },
+  {
+   "id": "world-country-sub-northern-europe",
+   "prompt": "Name a country in Northern Europe.",
+   "tags": [
+    "subregion:Northern Europe"
+   ]
+  },
+  {
+   "id": "world-country-sub-western-europe",
+   "prompt": "Name a country in Western Europe.",
+   "tags": [
+    "subregion:Western Europe"
+   ]
+  },
+  {
+   "id": "world-country-letter-A",
+   "prompt": "Name a country that starts with the letter A.",
+   "tags": [
+    "letter:A"
+   ]
+  },
+  {
+   "id": "world-country-letter-B",
+   "prompt": "Name a country that starts with the letter B.",
+   "tags": [
+    "letter:B"
+   ]
+  },
+  {
+   "id": "world-country-letter-C",
+   "prompt": "Name a country that starts with the letter C.",
+   "tags": [
+    "letter:C"
+   ]
+  },
+  {
+   "id": "world-country-letter-G",
+   "prompt": "Name a country that starts with the letter G.",
+   "tags": [
+    "letter:G"
+   ]
+  },
+  {
+   "id": "world-country-letter-M",
+   "prompt": "Name a country that starts with the letter M.",
+   "tags": [
+    "letter:M"
+   ]
+  },
+  {
+   "id": "world-country-letter-N",
+   "prompt": "Name a country that starts with the letter N.",
+   "tags": [
+    "letter:N"
+   ]
+  },
+  {
+   "id": "world-country-letter-P",
+   "prompt": "Name a country that starts with the letter P.",
+   "tags": [
+    "letter:P"
+   ]
+  },
+  {
+   "id": "world-country-letter-S",
+   "prompt": "Name a country that starts with the letter S.",
+   "tags": [
+    "letter:S"
+   ]
+  },
+  {
+   "id": "world-country-letter-T",
+   "prompt": "Name a country that starts with the letter T.",
+   "tags": [
+    "letter:T"
+   ]
+  }
+ ]
+}

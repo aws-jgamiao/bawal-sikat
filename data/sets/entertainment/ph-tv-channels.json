@@ -1,0 +1,331 @@
+{
+ "id": "ph-tv",
+ "category": "entertainment",
+ "sources": [
+  {
+   "title": "Television in the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Television_in_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "items": [
+  {
+   "name": "GMA Network",
+   "aliases": [
+    "GMA",
+    "GMA 7",
+    "Channel 7",
+    "Kapuso"
+   ],
+   "tags": [
+    "fta"
+   ]
+  },
+  {
+   "name": "GTV",
+   "aliases": [
+    "GMA News TV",
+    "Channel 27"
+   ],
+   "tags": [
+    "fta"
+   ]
+  },
+  {
+   "name": "TV5",
+   "aliases": [
+    "TV5 Network",
+    "Kapatid",
+    "Channel 5"
+   ],
+   "tags": [
+    "fta"
+   ]
+  },
+  {
+   "name": "RPTV",
+   "aliases": [],
+   "tags": [
+    "fta"
+   ]
+  },
+  {
+   "name": "IBC",
+   "aliases": [
+    "Intercontinental Broadcasting Corporation",
+    "IBC 13",
+    "Channel 13"
+   ],
+   "tags": [
+    "fta"
+   ]
+  },
+  {
+   "name": "PTV",
+   "aliases": [
+    "People's Television Network",
+    "PTV 4",
+    "Channel 4"
+   ],
+   "tags": [
+    "fta"
+   ]
+  },
+  {
+   "name": "RPN",
+   "aliases": [
+    "Radio Philippines Network",
+    "RPN 9"
+   ],
+   "tags": [
+    "fta"
+   ]
+  },
+  {
+   "name": "Aliw Channel 23",
+   "aliases": [
+    "Aliw 23"
+   ],
+   "tags": [
+    "fta"
+   ]
+  },
+  {
+   "name": "BEAM TV",
+   "aliases": [
+    "BEAM"
+   ],
+   "tags": [
+    "fta"
+   ]
+  },
+  {
+   "name": "Net 25",
+   "aliases": [
+    "Net25"
+   ],
+   "tags": [
+    "fta"
+   ]
+  },
+  {
+   "name": "RJTV",
+   "aliases": [],
+   "tags": [
+    "fta"
+   ]
+  },
+  {
+   "name": "UNTV",
+   "aliases": [],
+   "tags": [
+    "fta"
+   ]
+  },
+  {
+   "name": "Kapamilya Channel",
+   "aliases": [
+    "ABS-CBN",
+    "ABS CBN",
+    "Kapamilya",
+    "Channel 2"
+   ],
+   "tags": [
+    "cable"
+   ]
+  },
+  {
+   "name": "A2Z",
+   "aliases": [
+    "A2Z Channel 11"
+   ],
+   "tags": [
+    "fta"
+   ]
+  },
+  {
+   "name": "All TV",
+   "aliases": [
+    "AllTV"
+   ],
+   "tags": [
+    "fta"
+   ]
+  },
+  {
+   "name": "ABS-CBN News Channel",
+   "aliases": [
+    "ANC"
+   ],
+   "tags": [
+    "cable"
+   ]
+  },
+  {
+   "name": "Bilyonaryo News Channel",
+   "aliases": [
+    "BNC"
+   ],
+   "tags": [
+    "cable"
+   ]
+  },
+  {
+   "name": "Cine Mo!",
+   "aliases": [
+    "Cinemo"
+   ],
+   "tags": [
+    "cable"
+   ]
+  },
+  {
+   "name": "Cinema One",
+   "aliases": [],
+   "tags": [
+    "cable"
+   ]
+  },
+  {
+   "name": "DepEd TV",
+   "aliases": [],
+   "tags": [
+    "fta"
+   ]
+  },
+  {
+   "name": "TeleRadyo",
+   "aliases": [
+    "DZMM TeleRadyo",
+    "DZMM"
+   ],
+   "tags": [
+    "cable"
+   ]
+  },
+  {
+   "name": "DZRH News Television",
+   "aliases": [
+    "DZRH"
+   ],
+   "tags": [
+    "cable"
+   ]
+  },
+  {
+   "name": "Heart of Asia",
+   "aliases": [],
+   "tags": [
+    "fta"
+   ]
+  },
+  {
+   "name": "I Heart Movies",
+   "aliases": [],
+   "tags": [
+    "fta"
+   ]
+  },
+  {
+   "name": "Jeepney TV",
+   "aliases": [],
+   "tags": [
+    "cable"
+   ]
+  },
+  {
+   "name": "Knowledge Channel",
+   "aliases": [],
+   "tags": [
+    "cable"
+   ]
+  },
+  {
+   "name": "Metro Channel",
+   "aliases": [],
+   "tags": [
+    "cable"
+   ]
+  },
+  {
+   "name": "MYX",
+   "aliases": [
+    "Myx"
+   ],
+   "tags": [
+    "cable"
+   ]
+  },
+  {
+   "name": "One PH",
+   "aliases": [],
+   "tags": [
+    "cable"
+   ]
+  },
+  {
+   "name": "One Sports",
+   "aliases": [],
+   "tags": [
+    "cable"
+   ]
+  },
+  {
+   "name": "Asianovela Channel",
+   "aliases": [],
+   "tags": [
+    "cable"
+   ]
+  },
+  {
+   "name": "O Shopping",
+   "aliases": [],
+   "tags": [
+    "cable"
+   ]
+  },
+  {
+   "name": "INC TV",
+   "aliases": [],
+   "tags": [
+    "fta"
+   ]
+  },
+  {
+   "name": "Light TV",
+   "aliases": [],
+   "tags": [
+    "fta"
+   ]
+  },
+  {
+   "name": "TV Maria",
+   "aliases": [],
+   "tags": [
+    "cable"
+   ]
+  },
+  {
+   "name": "Congress TV",
+   "aliases": [],
+   "tags": [
+    "cable"
+   ]
+  },
+  {
+   "name": "Hope Channel Philippines",
+   "aliases": [
+    "Hope Channel"
+   ],
+   "tags": [
+    "fta"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "ph-tv-any",
+   "prompt": "Name a Philippine TV network or local TV channel."
+  }
+ ]
+}

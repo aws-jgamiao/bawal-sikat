@@ -1,0 +1,22 @@
+{
+ "id": "ph-olympian",
+ "category": "sports",
+ "sources": [{"title": "List of Olympic medalists for the Philippines (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_Olympic_medalists_for_the_Philippines", "license": "CC BY-SA 4.0"}],
+ "items": [
+  ["Teófilo Yldefonso", "Teofilo Yldefonso", "Yldefonso"],
+  ["Simeon Toribio", "Toribio"],
+  ["José Villanueva", "Jose Villanueva"],
+  ["Miguel White"],
+  ["Anthony Villanueva"],
+  ["Leopoldo Serantes", "Serantes"],
+  ["Roel Velasco"],
+  ["Mansueto Velasco", "Onyok Velasco", "Onyok"],
+  ["Hidilyn Diaz", "Hidilyn", "Hidilyn Diaz-Naranjo"],
+  ["Nesthy Petecio", "Petecio"],
+  ["Carlo Paalam", "Paalam"],
+  ["Eumir Marcial", "Marcial"],
+  ["Carlos Yulo", "Caloy Yulo", "Caloy", "Yulo"],
+  ["Aira Villegas"]
+ ],
+ "questions": [{"id": "ph-olympian-any", "prompt": "Name a Filipino Olympic medalist (Summer Olympics).", "difficulty": "hard"}]
+}

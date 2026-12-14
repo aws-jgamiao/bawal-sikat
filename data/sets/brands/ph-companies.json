@@ -1,0 +1,590 @@
+{
+ "id": "ph-co",
+ "category": "brands",
+ "sources": [
+  {
+   "title": "List of banks in the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/List_of_banks_in_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "List of airlines of the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/List_of_airlines_of_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "title": "Telecommunications in the Philippines (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Telecommunications_in_the_Philippines",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "items": [
+  {
+   "name": "BDO Unibank",
+   "aliases": [
+    "BDO",
+    "Banco de Oro"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Bank of the Philippine Islands",
+   "aliases": [
+    "BPI"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Metrobank",
+   "aliases": [
+    "Metropolitan Bank and Trust Company",
+    "Metropolitan Bank"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Land Bank of the Philippines",
+   "aliases": [
+    "Landbank",
+    "LBP"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Philippine National Bank",
+   "aliases": [
+    "PNB"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Security Bank",
+   "aliases": [],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "China Banking Corporation",
+   "aliases": [
+    "Chinabank",
+    "China Bank"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Rizal Commercial Banking Corporation",
+   "aliases": [
+    "RCBC"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "UnionBank of the Philippines",
+   "aliases": [
+    "UnionBank",
+    "Union Bank"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Development Bank of the Philippines",
+   "aliases": [
+    "DBP"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "East West Banking Corporation",
+   "aliases": [
+    "EastWest",
+    "EastWest Bank"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Asia United Bank",
+   "aliases": [
+    "AUB"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Bank of Commerce",
+   "aliases": [],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Philippine Bank of Communications",
+   "aliases": [
+    "PBCom"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Philippine Veterans Bank",
+   "aliases": [
+    "Veterans Bank",
+    "PVB"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Philippine Trust Company",
+   "aliases": [
+    "Philtrust",
+    "Philtrust Bank"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Maybank Philippines",
+   "aliases": [
+    "Maybank"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "CIMB Bank Philippines",
+   "aliases": [
+    "CIMB"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Citibank",
+   "aliases": [
+    "Citi"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "HSBC",
+   "aliases": [],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Al-Amanah Islamic Bank",
+   "aliases": [
+    "Al-Amanah"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Philippine Savings Bank",
+   "aliases": [
+    "PSBank",
+    "PS Bank"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "City Savings Bank",
+   "aliases": [
+    "CitySavings"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Producers Bank",
+   "aliases": [
+    "Producers Savings Bank"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Philippine Business Bank",
+   "aliases": [
+    "PBB"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Sterling Bank of Asia",
+   "aliases": [
+    "Sterling Bank"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Overseas Filipino Bank",
+   "aliases": [
+    "OFBank"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "BPI BanKo",
+   "aliases": [
+    "BanKo"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Bank of Makati",
+   "aliases": [],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Malayan Savings Bank",
+   "aliases": [
+    "Malayan Bank"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Luzon Development Bank",
+   "aliases": [],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Yuanta Savings Bank",
+   "aliases": [
+    "Yuanta"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Maya Bank",
+   "aliases": [
+    "Maya",
+    "PayMaya"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "GoTyme Bank",
+   "aliases": [
+    "GoTyme"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Tonik",
+   "aliases": [
+    "Tonik Bank"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "UnionDigital Bank",
+   "aliases": [
+    "UnionDigital"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "UNO Digital Bank",
+   "aliases": [
+    "UNO Bank"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "MariBank",
+   "aliases": [
+    "Maribank"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "CARD Bank",
+   "aliases": [
+    "CARD SME Bank"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Cebuana Lhuillier Bank",
+   "aliases": [
+    "Cebuana Lhuillier Rural Bank"
+   ],
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "name": "Philippine Airlines",
+   "aliases": [
+    "PAL",
+    "Flag carrier"
+   ],
+   "tags": [
+    "airline"
+   ]
+  },
+  {
+   "name": "Cebu Pacific",
+   "aliases": [
+    "Ceb Pac",
+    "CebuPac"
+   ],
+   "tags": [
+    "airline"
+   ]
+  },
+  {
+   "name": "Philippines AirAsia",
+   "aliases": [
+    "AirAsia",
+    "Air Asia"
+   ],
+   "tags": [
+    "airline"
+   ]
+  },
+  {
+   "name": "PAL Express",
+   "aliases": [
+    "Airphil Express"
+   ],
+   "tags": [
+    "airline"
+   ]
+  },
+  {
+   "name": "Cebgo",
+   "aliases": [
+    "SEAir",
+    "Tigerair Philippines"
+   ],
+   "tags": [
+    "airline"
+   ]
+  },
+  {
+   "name": "Royal Air Philippines",
+   "aliases": [
+    "Royal Air"
+   ],
+   "tags": [
+    "airline"
+   ]
+  },
+  {
+   "name": "Air Juan",
+   "aliases": [],
+   "tags": [
+    "airline"
+   ]
+  },
+  {
+   "name": "SkyJet Airlines",
+   "aliases": [
+    "SkyJet"
+   ],
+   "tags": [
+    "airline"
+   ]
+  },
+  {
+   "name": "Sunlight Air",
+   "aliases": [],
+   "tags": [
+    "airline"
+   ]
+  },
+  {
+   "name": "Sky Pasada",
+   "aliases": [],
+   "tags": [
+    "airline"
+   ]
+  },
+  {
+   "name": "Globe Telecom",
+   "aliases": [
+    "Globe"
+   ],
+   "tags": [
+    "telco"
+   ]
+  },
+  {
+   "name": "Smart Communications",
+   "aliases": [
+    "Smart"
+   ],
+   "tags": [
+    "telco"
+   ]
+  },
+  {
+   "name": "DITO Telecommunity",
+   "aliases": [
+    "DITO"
+   ],
+   "tags": [
+    "telco"
+   ]
+  },
+  {
+   "name": "TNT",
+   "aliases": [
+    "Talk 'N Text"
+   ],
+   "tags": [
+    "telco"
+   ]
+  },
+  {
+   "name": "TM",
+   "aliases": [
+    "Touch Mobile"
+   ],
+   "tags": [
+    "telco"
+   ]
+  },
+  {
+   "name": "Sun Cellular",
+   "aliases": [
+    "Sun"
+   ],
+   "tags": [
+    "telco"
+   ]
+  },
+  {
+   "name": "PLDT",
+   "aliases": [
+    "Philippine Long Distance Telephone Company"
+   ],
+   "tags": [
+    "telco"
+   ]
+  },
+  {
+   "name": "Converge ICT",
+   "aliases": [
+    "Converge"
+   ],
+   "tags": [
+    "telco"
+   ]
+  },
+  {
+   "name": "Sky Fiber",
+   "aliases": [
+    "Sky Cable",
+    "SkyBroadband"
+   ],
+   "tags": [
+    "telco"
+   ]
+  },
+  {
+   "name": "Globe At Home",
+   "aliases": [],
+   "tags": [
+    "telco"
+   ]
+  },
+  {
+   "name": "GOMO",
+   "aliases": [],
+   "tags": [
+    "telco"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "ph-bank",
+   "prompt": "Name a bank operating in the Philippines.",
+   "tags": [
+    "bank"
+   ]
+  },
+  {
+   "id": "ph-airline",
+   "prompt": "Name an airline based in the Philippines.",
+   "tags": [
+    "airline"
+   ]
+  },
+  {
+   "id": "ph-telco",
+   "prompt": "Name a Philippine telco or internet provider brand.",
+   "tags": [
+    "telco"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,319 @@
+{
+ "id": "opm-singer",
+ "category": "opm",
+ "sources": [
+  {
+   "title": "Pinoy pop (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pinoy_pop",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "items": [
+  {
+   "name": "Rey Valera",
+   "aliases": []
+  },
+  {
+   "name": "Freddie Aguilar",
+   "aliases": [
+    "Ka Freddie"
+   ]
+  },
+  {
+   "name": "Basil Valdez",
+   "aliases": []
+  },
+  {
+   "name": "Rico J. Puno",
+   "aliases": [
+    "Rico Puno"
+   ]
+  },
+  {
+   "name": "Hajji Alejandro",
+   "aliases": []
+  },
+  {
+   "name": "Sharon Cuneta",
+   "aliases": [
+    "Megastar",
+    "Shawie"
+   ]
+  },
+  {
+   "name": "Leah Navarro",
+   "aliases": []
+  },
+  {
+   "name": "Ryan Cayabyab",
+   "aliases": [
+    "Mr. C"
+   ]
+  },
+  {
+   "name": "Jose Mari Chan",
+   "aliases": [
+    "JMC"
+   ]
+  },
+  {
+   "name": "Pilita Corrales",
+   "aliases": [
+    "Asia's Queen of Songs"
+   ]
+  },
+  {
+   "name": "Nora Aunor",
+   "aliases": [
+    "Ate Guy",
+    "Superstar"
+   ]
+  },
+  {
+   "name": "Claire dela Fuente",
+   "aliases": []
+  },
+  {
+   "name": "Imelda Papin",
+   "aliases": []
+  },
+  {
+   "name": "Eva Eugenio",
+   "aliases": []
+  },
+  {
+   "name": "Anthony Castelo",
+   "aliases": []
+  },
+  {
+   "name": "Edgar Mortiz",
+   "aliases": [
+    "Bodjie"
+   ]
+  },
+  {
+   "name": "Victor Wood",
+   "aliases": []
+  },
+  {
+   "name": "Martin Nievera",
+   "aliases": [
+    "Concert King"
+   ]
+  },
+  {
+   "name": "Ric Segreto",
+   "aliases": []
+  },
+  {
+   "name": "Roel Cortez",
+   "aliases": []
+  },
+  {
+   "name": "Lea Salonga",
+   "aliases": []
+  },
+  {
+   "name": "Zsa Zsa Padilla",
+   "aliases": [
+    "Divine Diva"
+   ]
+  },
+  {
+   "name": "Kuh Ledesma",
+   "aliases": []
+  },
+  {
+   "name": "Donna Cruz",
+   "aliases": []
+  },
+  {
+   "name": "Joey Albert",
+   "aliases": []
+  },
+  {
+   "name": "Raymond Lauchengco",
+   "aliases": []
+  },
+  {
+   "name": "Gary Valenciano",
+   "aliases": [
+    "Gary V",
+    "Mr. Pure Energy"
+   ]
+  },
+  {
+   "name": "Nina",
+   "aliases": [
+    "Nina Girado",
+    "Soul Siren"
+   ]
+  },
+  {
+   "name": "Juris",
+   "aliases": [
+    "Juris Fernandez"
+   ]
+  },
+  {
+   "name": "Aiza Seguerra",
+   "aliases": [
+    "Ice Seguerra"
+   ]
+  },
+  {
+   "name": "Kitchie Nadal",
+   "aliases": []
+  },
+  {
+   "name": "Barbie Almalbis",
+   "aliases": []
+  },
+  {
+   "name": "Rico Blanco",
+   "aliases": []
+  },
+  {
+   "name": "Regine Velasquez",
+   "aliases": [
+    "Asia's Songbird",
+    "Regine",
+    "Songbird"
+   ]
+  },
+  {
+   "name": "Rachel Alejandro",
+   "aliases": []
+  },
+  {
+   "name": "Ogie Alcasid",
+   "aliases": []
+  },
+  {
+   "name": "Ariel Rivera",
+   "aliases": []
+  },
+  {
+   "name": "Rodel Naval",
+   "aliases": []
+  },
+  {
+   "name": "Jaya",
+   "aliases": []
+  },
+  {
+   "name": "Jessa Zaragoza",
+   "aliases": []
+  },
+  {
+   "name": "Carol Banawa",
+   "aliases": []
+  },
+  {
+   "name": "Jolina Magdangal",
+   "aliases": [
+    "Jolens"
+   ]
+  },
+  {
+   "name": "Kyla",
+   "aliases": []
+  },
+  {
+   "name": "Jay R",
+   "aliases": []
+  },
+  {
+   "name": "Toni Gonzaga",
+   "aliases": []
+  },
+  {
+   "name": "Moira Dela Torre",
+   "aliases": [
+    "Moira"
+   ]
+  },
+  {
+   "name": "Yeng Constantino",
+   "aliases": []
+  },
+  {
+   "name": "Sarah Geronimo",
+   "aliases": [
+    "Sarah G",
+    "Popstar Royalty"
+   ]
+  },
+  {
+   "name": "Jake Zyrus",
+   "aliases": [
+    "Charice",
+    "Charice Pempengco"
+   ]
+  },
+  {
+   "name": "Morissette",
+   "aliases": [
+    "Morissette Amon"
+   ]
+  },
+  {
+   "name": "Alden Richards",
+   "aliases": []
+  },
+  {
+   "name": "Abby Trinidad",
+   "aliases": []
+  },
+  {
+   "name": "Zack Tabudlo",
+   "aliases": []
+  },
+  {
+   "name": "Arthur Nery",
+   "aliases": []
+  },
+  {
+   "name": "Dionela",
+   "aliases": []
+  },
+  {
+   "name": "Nadine Lustre",
+   "aliases": []
+  },
+  {
+   "name": "James Reid",
+   "aliases": []
+  },
+  {
+   "name": "Maymay Entrata",
+   "aliases": [
+    "Maymay"
+   ]
+  },
+  {
+   "name": "KZ Tandingan",
+   "aliases": [
+    "KZ"
+   ]
+  },
+  {
+   "name": "Iñigo Pascual",
+   "aliases": []
+  },
+  {
+   "name": "Maki",
+   "aliases": []
+  },
+  {
+   "name": "Sampaguita",
+   "aliases": []
+  }
+ ],
+ "questions": [
+  {
+   "id": "opm-singer-any",
+   "prompt": "Name an OPM solo singer."
+  }
+ ]
+}

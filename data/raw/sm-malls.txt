@@ -1,0 +1,108 @@
+# Source: https://en.wikipedia.org/wiki/SM_Supermalls (CC BY-SA 4.0), retrieved 2026-12-14.
+# name | city
+SM North EDSA | Quezon City
+SM City Santa Mesa | Quezon City
+SM Megamall | Mandaluyong
+SM City Cebu | Cebu City
+SM Southmall | Las Piñas
+SM City Bacoor | Bacoor
+SM City Fairview | Quezon City
+SM City Iloilo | Iloilo City
+SM City Manila | Manila
+SM City Pampanga | San Fernando
+SM City Sucat | Parañaque
+SM City Davao | Davao City
+SM City CDO Uptown | Cagayan de Oro
+SM City Bicutan | Parañaque
+SM City Lucena | Lucena
+SM City Baguio | Baguio
+SM City Marilao | Marilao
+SM City Dasmariñas | Dasmariñas
+SM City Batangas | Batangas City
+SM City San Lazaro | Manila
+SM City Valenzuela | Valenzuela
+SM City Molino | Bacoor
+SM City Santa Rosa | Santa Rosa
+SM City Clark | Angeles
+SM Mall of Asia | Pasay
+SM Center Pasig | Pasig
+SM City Lipa | Lipa
+SM City Bacolod | Bacolod
+SM City Taytay | Taytay
+SM Center Muntinlupa | Muntinlupa
+SM City Marikina | Marikina
+SM City Rosales | Rosales
+SM City Baliwag | Baliuag
+SM City Naga | Naga
+SM Center Las Piñas | Las Piñas
+SM City Rosario | Rosario
+SM City Tarlac | Tarlac City
+SM City San Pablo | San Pablo
+SM City Calamba | Calamba
+SM City Novaliches | Quezon City
+SM City Masinag | Antipolo
+SM City Olongapo Downtown | Olongapo
+SM City Consolacion | Consolacion
+SM City San Fernando Downtown | San Fernando
+SM City General Santos | General Santos
+SM Lanang | Davao City
+SM Aura | Taguig
+SM City BF Parañaque | Parañaque
+SM City Cauayan | Cauayan
+SM Center Angono | Angono
+SM Megacenter Cabanatuan | Cabanatuan
+SM City San Mateo | San Mateo
+SM City Cabanatuan | Cabanatuan
+SM Center Shaw | Mandaluyong
+SM Center Sangandaan | Caloocan
+SM Seaside City | Cebu City
+SM City San Jose del Monte | San Jose del Monte
+SM City Trece Martires | Trece Martires
+S Maison | Pasay
+SM Center Congressional | Quezon City
+SM City East Ortigas | Pasig
+SM CDO Downtown | Cagayan de Oro
+SM Center Antipolo Downtown | Antipolo
+SM City Puerto Princesa | Puerto Princesa
+SM Center Tuguegarao Downtown | Tuguegarao
+SM Center Pulilan | Pulilan
+SM Center Lemery | Lemery
+SM Center Imus | Imus
+SM City Urdaneta Central | Urdaneta
+SM City Telabastagan | San Fernando
+SM City Legazpi | Legazpi
+SM Center Ormoc | Ormoc
+SM City Olongapo Central | Olongapo
+SM Center Dagupan | Dagupan
+SM City Butuan | Butuan
+SM City Mindpro | Zamboanga City
+SM City Daet | Daet
+SM City Grand Central | Caloocan
+SM City Roxas | Roxas City
+SM City Tanza | Tanza
+SM City Sorsogon | Sorsogon City
+SM City Tuguegarao | Tuguegarao
+SM City Bataan | Balanga
+SM Center San Pedro | San Pedro
+SM City Santo Tomas | Santo Tomas
+SM City Caloocan | Caloocan
+SM J Mall | Mandaue
+SM City Laoag | Laoag
+SM City La Union | San Fernando
+SM City Zamboanga | Zamboanga City
+SM Quiapo | Manila
+SM Makati | Makati
+SM Delgado | Iloilo City
+SM Araneta City | Quezon City
+The Podium | Mandaluyong
+SM by the Bay | Pasay
+SM Nuvali | Santa Rosa
+SM City General Trias | General Trias
+SM City Tagum | Tagum
+SM City Iligan | Iligan
+SM Harrison Park | Manila
+SM City Tagbilaran | Tagbilaran
+SM City Koronadal | Koronadal
+SM Malolos | Malolos
+SM Carmona | Carmona
+SM Pasay | Pasay

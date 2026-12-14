@@ -1,0 +1,180 @@
+{
+ "id": "ph-region",
+ "category": "ph-geography",
+ "sources": [
+  {
+   "title": "Philippine Standard Geographic Code (PSGC), Philippine Statistics Authority",
+   "url": "https://psa.gov.ph/classification/psgc",
+   "license": "Philippine government open data"
+  },
+  {
+   "title": "psgc-areas npm package",
+   "url": "https://www.npmjs.com/package/psgc-areas",
+   "license": "MIT"
+  }
+ ],
+ "items": [
+  {
+   "name": "National Capital Region (NCR)",
+   "key": "region-13",
+   "aliases": [
+    "NCR",
+    "Metro Manila",
+    "National Capital Region"
+   ]
+  },
+  {
+   "name": "Cordillera Administrative Region (CAR)",
+   "key": "region-14",
+   "aliases": [
+    "CAR",
+    "Cordillera",
+    "Cordillera Administrative Region"
+   ]
+  },
+  {
+   "name": "Region I (Ilocos Region)",
+   "key": "region-01",
+   "aliases": [
+    "Region 1",
+    "Region I",
+    "Ilocos Region",
+    "Ilocos"
+   ]
+  },
+  {
+   "name": "Region II (Cagayan Valley)",
+   "key": "region-02",
+   "aliases": [
+    "Region 2",
+    "Region II",
+    "Cagayan Valley"
+   ]
+  },
+  {
+   "name": "Region III (Central Luzon)",
+   "key": "region-03",
+   "aliases": [
+    "Region 3",
+    "Region III",
+    "Central Luzon"
+   ]
+  },
+  {
+   "name": "Region IV-A (CALABARZON)",
+   "key": "region-04",
+   "aliases": [
+    "Region 4A",
+    "Region IV-A",
+    "CALABARZON"
+   ]
+  },
+  {
+   "name": "MIMAROPA Region",
+   "key": "region-17",
+   "aliases": [
+    "Region 4B",
+    "Region IV-B",
+    "MIMAROPA",
+    "Southwestern Tagalog Region"
+   ]
+  },
+  {
+   "name": "Region V (Bicol Region)",
+   "key": "region-05",
+   "aliases": [
+    "Region 5",
+    "Region V",
+    "Bicol",
+    "Bicol Region"
+   ]
+  },
+  {
+   "name": "Region VI (Western Visayas)",
+   "key": "region-06",
+   "aliases": [
+    "Region 6",
+    "Region VI",
+    "Western Visayas"
+   ]
+  },
+  {
+   "name": "Region VII (Central Visayas)",
+   "key": "region-07",
+   "aliases": [
+    "Region 7",
+    "Region VII",
+    "Central Visayas"
+   ]
+  },
+  {
+   "name": "Region VIII (Eastern Visayas)",
+   "key": "region-08",
+   "aliases": [
+    "Region 8",
+    "Region VIII",
+    "Eastern Visayas"
+   ]
+  },
+  {
+   "name": "Region IX (Zamboanga Peninsula)",
+   "key": "region-09",
+   "aliases": [
+    "Region 9",
+    "Region IX",
+    "Zamboanga Peninsula"
+   ]
+  },
+  {
+   "name": "Region X (Northern Mindanao)",
+   "key": "region-10",
+   "aliases": [
+    "Region 10",
+    "Region X",
+    "Northern Mindanao"
+   ]
+  },
+  {
+   "name": "Region XI (Davao Region)",
+   "key": "region-11",
+   "aliases": [
+    "Region 11",
+    "Region XI",
+    "Davao Region"
+   ]
+  },
+  {
+   "name": "Region XII (SOCCSKSARGEN)",
+   "key": "region-12",
+   "aliases": [
+    "Region 12",
+    "Region XII",
+    "SOCCSKSARGEN"
+   ]
+  },
+  {
+   "name": "Region XIII (Caraga)",
+   "key": "region-16",
+   "aliases": [
+    "Region 13",
+    "Region XIII",
+    "Caraga"
+   ]
+  },
+  {
+   "name": "Bangsamoro Autonomous Region In Muslim Mindanao (BARMM)",
+   "key": "region-19",
+   "aliases": [
+    "BARMM",
+    "Bangsamoro",
+    "ARMM"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "ph-region-any",
+   "prompt": "Name an administrative region of the Philippines."
+  }
+ ]
+}
